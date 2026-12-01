@@ -1,0 +1,311 @@
+,76e,0,0,1,0,0,,1001,5001,ff,StartDiagnosticSession.Default,
+,76e,0,0,1,0,0,,1003,5003,ff,StartDiagnosticSession.Extended,
+,76e,24,31,1,0,0,,221000,621000,ff,Wrong_Config_reason,"0:Gear mode set at 0;1:APA.Activation, DID $2060 configured as PushButton;2:Reserved;3:DriverInLoopType, DID $2060 is configured as PushButton;4:APA is configured for 4/6/8/10 channel system;5:Automatic transmission is not configured for HFPB/APK/FAPK;6:relation between APAVariant and APASwitchMode is not consistent;7:AD2, DID$3200 is configured with for 4/6/8/10 channel system"
+,76e,24,24,1,0,0,,222002,622002,ff,cfg.DetectionState.RearDetectionState,0:Off;1:On
+,76e,25,25,1,0,0,,222002,622002,ff,cfg.DetectionState.FrontDetectionState,0:Off;1:On
+,76e,26,26,1,0,0,,222002,622002,ff,cfg.DetectionState.SideDetectionState,0:Off;1:On
+,76e,24,26,1,0,0,,222004,622004,ff,cfg.APA_Switchmode.APA,"0:None;1:HFP;2:HFPB;3:Not used;4:FAPK, APK;5:RPK"
+,76e,25,25,1,0,0,,222006,622006,ff,cfg.SoundConfigurationFlags.ContinuousTone,0:PingPong Rear Front;1:Rear priority
+,76e,26,26,1,0,0,,222006,622006,ff,cfg.SoundConfigurationFlags.DetectionBeep,0:No;1:Yes
+,76e,27,27,1,0,0,,222006,622006,ff,cfg.SoundConfigurationFlags.ErrorBeep,0:No;1:Yes
+,76e,28,28,1,0,0,,222006,622006,ff,cfg.SoundConfigurationFlags.ErrorBeepCount,0:Every Time Reverse gear engaged;1:Only once in Power ON cycle
+,76e,30,30,1,0,0,,222006,622006,ff,cfg.SoundConfigurationFlags.RogerBeep,0:No;1:Yes
+,76e,33,33,1,0,0,,222006,622006,ff,cfg.SoundConfigurationFlags.UPAObstacle.UpdateUPAObstacleZoneInAllMode,0:Off (Renault as default);1:On (Nissan as default) UPA + FKP
+,76e,34,34,1,0,0,,222006,622006,ff,cfg.SoundConfigurationFlags.RogerBeepSoundPriority,0:Priority for obstacle over Roger Beep;1:Priority for Roger Beep over Obstacle
+,76e,24,24,1,0,0,,222007,622007,ff,ConfigurationFlag.CornerSwitchOffFunction,0:No;1:Yes
+,76e,25,25,1,0,0,,222007,622007,ff,ConfigurationFlag.DepartSwitchOffFunction,0:No;1:Yes
+,76e,24,31,1,0,0,cm,22200D,62200D,ff,cfg.TrailerHookDetectionZone,
+,76e,24,31,1,0,0,,22200E,62200E,ff,cfg.UPASystemType,0:Rear UPA;1:Rear and Front UPA;2:Unavailable;3:Rear and Front UPA+FKP;255:no UPA
+,76e,24,31,1,0,0,,22200F,62200F,ff,cfg.NumberOfSensors.FrontSensors,0:no front sensors;68:2 sensors;84:3 sensors;108:UPA 4 sensors;238:all 6 front sensors;255:Unavailable
+,76e,32,39,1,0,0,,22200F,62200F,ff,cfg.NumberOfSensors.RearSensors,0:no rear sensors;68:2 sensors;84:3 sensors;108:UPA 4 sensors;238:all 6 rear sensors;255:Unavailable
+,76e,24,31,1,0,0,s,222010,622010,ff,cfg.TempoValue,
+,76e,24,31,1,0,0,km/h,222011,622011,ff,cfg.VehicleSpeedThresholdForAutomaticActivation,
+,76e,24,31,1,0,0,km/h,222012,622012,ff,cfg.VehicleSpeedThresholdForAutomaticDeactivation,
+,76e,24,31,0.1,0,1,s,222013,622013,ff,cfg.TempoWhenRearGearIsEngaged,
+,76e,24,31,0.1,0,1,s,222014,622014,ff,cfg.TempoForDisplayCarDisappearAfterObstacleDisappear,
+,76e,24,31,0.1,0,1,s,222015,622015,ff,cfg.TempoForTransitionBetweenDifferentTypesOfDisplayCars,
+,76e,24,31,1,0,0,cm,222016,622016,ff,cfg.HysteresisForTransitionBetweenDifferentColorSquares,
+,76e,24,31,1,0,0,cm,222017,622017,ff,RearSensorGeometry.Distance between external and central sensors,
+,76e,32,39,1,0,0,cm,222017,622017,ff,RearSensorGeometry.Distance between central sensors,
+,76e,40,47,1,0,0,cm,222017,622017,ff,RearSensorGeometry.Distance between external and side sensors,
+,76e,48,55,1,0,0,cm,222017,622017,ff,RearSensorGeometry.Distance between side and side central sensors,
+,76e,24,31,1,0,0,cm,222018,622018,ff,FrontSensorGeometry.Distance between external and central sensors,
+,76e,32,39,1,0,0,cm,222018,622018,ff,FrontSensorGeometry.Distance between central sensors,
+,76e,40,47,1,0,0,cm,222018,622018,ff,FrontSensorGeometry.Distance between external and side sensors,
+,76e,48,55,1,0,0,cm,222018,622018,ff,FrontSensorGeometry.Distance between side and side central sensors,
+,76e,24,31,1,0,0,cm,22201E,62201E,ff,cfg.DetectionRangeOfRearSensors.ContinuousTone,
+,76e,32,39,1,0,0,cm,22201E,62201E,ff,cfg.DetectionRangeOfRearSensors.InnerSensorsVisualStart,
+,76e,40,47,1,0,0,cm,22201E,62201E,ff,cfg.DetectionRangeOfRearSensors.OuterSensorsVisualStart,
+,76e,24,31,1,0,0,cm,22201F,62201F,ff,cfg.DetectionRangeOfFrontSensors.ContinuousTone,
+,76e,32,39,1,0,0,cm,22201F,62201F,ff,cfg.DetectionRangeOfFrontSensors.InnerSensorsVisualStart,
+,76e,40,47,1,0,0,cm,22201F,62201F,ff,cfg.DetectionRangeOfFrontSensors.OuterSensorsVisualStart,
+,76e,24,31,1,0,0,,222021,622021,ff,cfg.GearModeGearMode,0:Not Configured;1:Manual GearBox;2:Automatic GearBox;3:Automatic GearBox GearLeverPosition_v2
+,76e,24,24,1,0,0,,222022,622022,ff,cfg.AutomaticReactivationScheme.ReverseGear,0:No;1:Yes
+,76e,25,25,1,0,0,,222022,622022,ff,cfg.AutomaticReactivationScheme.SwitchShortPush,0:No;1:Yes
+,76e,26,26,1,0,0,,222022,622022,ff,cfg.AutomaticReactivationScheme.SystemPower,0:No;1:Yes
+,76e,27,27,1,0,0,,222022,622022,ff,cfg.AutomaticReactivationScheme.VehicleSpeed,0:No;1:Yes
+,76e,24,24,1,0,0,,222023,622023,ff,cfg.BCPadaptation.EAP,0:Inactive;1:Active
+,76e,25,25,1,0,0,,222023,622023,ff,cfg.BCPadaptation.DistanceDisplayRequest,0:Inactive;1:Active
+,76e,26,26,1,0,0,,222023,622023,ff,cfg.BCPadaptation.DisplayRequest,0:Inactive;1:Active
+,76e,27,27,1,0,0,,222023,622023,ff,cfg.BCPadaptation.CenterDisplayRequest,0:Inactive;1:Active
+,76e,28,28,1,0,0,,222023,622023,ff,cfg.BCPadaptation.MeterSettingAvailability,0:Unavailable;1:Available
+,76e,31,31,1,0,0,,222023,622023,ff,cfg.BCPadaptation.ITMAvailability,0:Inactive;1:Active
+,76e,24,31,1,0,0,km/h,222025,622025,1ff,RAEB_SpeedActivation.SonarActivation_speed_min,
+,76e,32,39,1,0,0,km/h,222025,622025,ff,RAEB_SpeedActivation.SonarActivation_speed_max,
+,76e,24,31,1,0,0,km/h,222026,622026,ff,cfg.Rear_VehicleSpeed.ThresholdForAutomaticActivation,
+,76e,32,39,1,0,0,km/h,222026,622026,ff,cfg.Rear_VehicleSpeed.ThresholdForAutomaticDeactivation,
+,76e,24,39,0.01,0,2,km/h,222030,622030,ff,VehicleSpeed,
+,76e,24,31,0.1,0,1,V,222031,622031,ff,ECUvoltage,
+,76e,24,31,1,0,0,,222033,622033,ff,UPA_SystemState,0:Maneuver;1:Normal;2:Standby;3:Error
+,76e,24,31,1,0,0,cm,222035,622035,ff,CalculatedDistance.RearCalculatedDistance,
+,76e,24,31,1,0,0,cm,222036,622036,ff,CalculatedDistance.FrontCalculatedDistance,
+,76e,24,31,2,0,0,cm,222037,622037,ff,RearDistancesMeasurement.RearSideLeft,
+,76e,32,39,2,0,0,cm,222037,622037,ff,RearDistancesMeasurement.RearSideLeftToRearOuterLeft,
+,76e,40,47,2,0,0,cm,222037,622037,ff,RearDistancesMeasurement.RearOuterLeftToRearSideLeft,
+,76e,48,55,2,0,0,cm,222037,622037,ff,RearDistancesMeasurement.RearOuterLeft,
+,76e,56,63,2,0,0,cm,222037,622037,ff,RearDistancesMeasurement.RearOuterLeftToRearInnerLeft,
+,76e,64,71,2,0,0,cm,222037,622037,ff,RearDistancesMeasurement.RearInnerLeftToRearOuterLeft,
+,76e,72,79,2,0,0,cm,222037,622037,ff,RearDistancesMeasurement.RearInnerLeft,
+,76e,80,87,2,0,0,cm,222037,622037,ff,RearDistancesMeasurement.RearInnerLeftToRearInnerRight,
+,76e,88,95,2,0,0,cm,222037,622037,ff,RearDistancesMeasurement.RearInnerRightToRearInnerLeft,
+,76e,96,103,2,0,0,cm,222037,622037,ff,RearDistancesMeasurement.RearInnerRight,
+,76e,104,111,2,0,0,cm,222037,622037,ff,RearDistancesMeasurement.RearOuterRightToRearInnerRight,
+,76e,112,119,2,0,0,cm,222037,622037,ff,RearDistancesMeasurement.RearOuterRight,
+,76e,120,127,2,0,0,cm,222037,622037,ff,RearDistancesMeasurement.RearOuterRightToRearSideRight,
+,76e,128,135,2,0,0,cm,222037,622037,ff,RearDistancesMeasurement.RearSideRightToRearOuterRight,
+,76e,136,143,2,0,0,cm,222037,622037,ff,RearDistancesMeasurement.RearSideRight,
+,76e,144,151,2,0,0,cm,222037,622037,ff,RearDistancesMeasurement.RearInnerRightToRearOuterRight,
+,76e,24,31,2,0,0,cm,222038,622038,ff,FrontDistancesMeasurement.FrontSideLeft,
+,76e,32,39,2,0,0,cm,222038,622038,ff,FrontDistancesMeasurement.FrontSideLeftToFrontOuterLeft,
+,76e,40,47,2,0,0,cm,222038,622038,ff,FrontDistancesMeasurement.FrontOuterLeftToFrontSideLeft,
+,76e,48,55,2,0,0,cm,222038,622038,ff,FrontDistancesMeasurement.FrontOuterLeft,
+,76e,56,63,2,0,0,cm,222038,622038,ff,FrontDistancesMeasurement.FrontOuterLeftToFrontInnerLeft,
+,76e,64,71,2,0,0,cm,222038,622038,ff,FrontDistancesMeasurement.FrontInnerLeftToFrontOuterLeft,
+,76e,72,79,2,0,0,cm,222038,622038,ff,FrontDistancesMeasurement.FrontInnerLeft,
+,76e,80,87,2,0,0,cm,222038,622038,ff,FrontDistancesMeasurement.FrontInnerLeftToFrontInnerRight,
+,76e,88,95,2,0,0,cm,222038,622038,ff,FrontDistancesMeasurement.FrontInnerRightToFrontInnerLeft,
+,76e,96,103,2,0,0,cm,222038,622038,ff,FrontDistancesMeasurement.FrontInnerRight,
+,76e,104,111,2,0,0,cm,222038,622038,ff,FrontDistancesMeasurement.FrontInnerRightToFrontOuterRIght,
+,76e,112,119,2,0,0,cm,222038,622038,ff,FrontDistancesMeasurement.FrontOuterRightToFrontInnerRight,
+,76e,120,127,2,0,0,cm,222038,622038,ff,FrontDistancesMeasurement.FrontOuterRight,
+,76e,128,135,2,0,0,cm,222038,622038,ff,FrontDistancesMeasurement.FrontOuterRightToFrontSideRight,
+,76e,136,143,2,0,0,cm,222038,622038,ff,FrontDistancesMeasurement.FrontSideRightToFrontOuterRight,
+,76e,144,151,2,0,0,cm,222038,622038,ff,FrontDistancesMeasurement.FrontSideRight,
+,76e,24,31,1e-05,0,2,s,222039,622039,ff,RearAttenuationTime.RearSideLeft,
+,76e,32,39,1e-05,0,2,s,222039,622039,ff,RearAttenuationTime.RearSideRight,
+,76e,40,47,1e-05,0,2,s,222039,622039,ff,RearAttenuationTime.RearOuterLeft,
+,76e,48,55,1e-05,0,2,s,222039,622039,ff,RearAttenuationTime.RearOuterRight,
+,76e,56,63,1e-05,0,2,s,222039,622039,ff,RearAttenuationTime.RearInnerLeft,
+,76e,64,71,1e-05,0,2,s,222039,622039,ff,RearAttenuationTime.RearInnerRight,
+,76e,24,31,1e-05,0,2,s,22203A,62203A,ff,FrontAttenuationTime.FrontSideLeft,
+,76e,32,39,1e-05,0,2,s,22203A,62203A,ff,FrontAttenuationTime.FrontOuterLeft,
+,76e,40,47,1e-05,0,2,s,22203A,62203A,ff,FrontAttenuationTime.FrontInnerLeft,
+,76e,48,55,1e-05,0,2,s,22203A,62203A,ff,FrontAttenuationTime.FrontInnerRight,
+,76e,56,63,1e-05,0,2,s,22203A,62203A,ff,FrontAttenuationTime.FrontOuterRight,
+,76e,64,71,1e-05,0,2,s,22203A,62203A,ff,FrontAttenuationTime.FrontSideRight,
+,76e,25,26,1,0,0,,22203F,62203F,ff,cfg.APA.Diverside,0:Unavailable;1:Left side;2:Right side;3:Not used
+,76e,24,31,1,0,0,,222040,622040,ff,calib_config.calib_config,0:Calibration;85:Configuration;255:Default value
+,76e,32,39,1,0,0,,222040,622040,ff,calib_config.Vehicle_Type,0:P33A;1:P33B;2:PZ1A;3:HHN;4:XDD;5:BCB GSR TCO;6:JFC;7:5A45;8:B13B;9:HCB;10:HJBph2;11:DHN;12:DJB;13:ECHO;14:4EVER;15:BCB GSR Sporty Look;16:HHN GSR;17:RHN GSR
+,76e,40,47,1,0,0,,222040,622040,ff,calib_config.NumberOfSensors,0:0 sensor;1:4 sensors (rear only);2:6 sensors (rear only);3:8 sensors (front and rear);4:10 sensors (4 front and 6 rear);5:12 sensors (6 front and 6 rear)
+,76e,24,24,1,0,0,,222042,622042,ff,cfg.APA.4WS_VehicleEquipped,0:Off;1:On
+,76e,24,10239,1,0,0,,222043,622043,4ff,cfg.SupplierData1,
+,76e,24,16383,1,0,0,,222044,622044,2ff,cfg.SupplierData2,
+,76e,24,191,1,0,0,,222045,622045,4ff,CalibrationNumber,
+,76e,24,31,0.1,0,1,s,222046,622046,ff,cfg.TempoWhenRearNeutralGearTransitions,
+,76e,24,4823,1,0,0,,222047,622047,4ff,SupplierData_Sonar_LL_part1,
+,76e,24,5439,1,0,0,,222048,622048,4ff,SupplierData_Sonar_LL_part2,
+,76e,24,29,1,0,0,°,222049,622049,ff,cfg.DistDrivingTube.DTLimitAngle,
+,76e,32,37,1,0,0,°,222049,622049,ff,cfg.DistDrivingTube.DTLimitAngleHysteresis,
+,76e,40,45,1,0,0,cm,222049,622049,ff,cfg.DistDrivingTube.HighAngle,
+,76e,48,53,1,0,0,cm,222049,622049,ff,cfg.DistDrivingTube.LowAngle,
+,76e,24,24,1,0,0,,22204B,62204B,ff,cfg.UPA_CloseAuthorization,0:Not Authorized;1:Authorized
+,76e,24,27,1,0,0,s,22204C,62204C,ff,cfg.DisplayInterruptTempo,
+,76e,24,24,1,0,0,,22204E,62204E,ff,cfg.DisplayInterrupt,0:No;1:Yes
+,76e,24,27,1,0,0,,22204F,62204F,ff,VehicleState,0:Sleeping;2:CutoffPending;3:AutoACC  - BatTempoLevel;5:IgnitionLevel;6:StartingInProgress;7:PowertrainRunning;8:AutoStart;9:EngineSystemStop;15:Unavailable
+,76e,24,25,1,0,0,,222060,622060,ff,cfg.APA.APAActivation,2:PhysicalButton;3:SWButton
+,76e,26,27,1,0,0,,222060,622060,ff,cfg.APA.AutomaticDetection,0:Off;1:On
+,76e,28,29,1,0,0,,222060,622060,ff,cfg.APA.DefaultManeuverType,1:Parallel;3:Perpendicular
+,76e,32,33,1,0,0,,222060,622060,ff,cfg.APA.ShiftControl,0:Auto;1:Driver
+,76e,34,35,1,0,0,,222060,622060,ff,cfg.APA.DriverInLoopType,0:None;1:AccelPedal;2:PhysicalButton
+,76e,36,37,1,0,0,,222060,622060,ff,cfg.APA.LongiControl,0:Auto;1:Driver
+,76e,24,26,1,0,0,,222061,622061,ff,cfg.APA.EventMaskIndex,
+,76e,24,39,1,0,0,cm,222068,622068,ff,cfg.VehicleOverallLength,
+,76e,24,39,1,0,0,mm,22206B,62206B,ff,Wheel_circumference.Wheel_circumference_front,
+,76e,40,55,1,0,0,mm,22206B,62206B,ff,Wheel_circumference.Wheel_circumference_rear,
+,76e,24,95,1,0,0,,222090,622090,4ff,dm.FrontSensorGeometry,
+,76e,24,95,1,0,0,,222091,622091,4ff,dm.RearSensorGeometry,
+,76e,24,24,1,0,0,,222098,622098,ff,cfg.FAPKConfigurationFlags.NeutralParkingGear,0:Inactive;1:Active
+,76e,24,39,1,0,0,,222099,622099,ff,cfg.DevCANFrameActivation,0:No Dev CAN Frames emitted;1:APA + PLC Dev Frames enabled;3:Activated (All functions)
+,76e,24,39,1,0,0,cm,2220B1,6220B1,1ff,dm.InternalODOMETRYValue.InternalODOMETRYValue_X,
+,76e,40,55,1,0,0,cm,2220B1,6220B1,1ff,dm.InternalODOMETRYValue.InternalODOMETRYValue_Y,
+,76e,56,71,1,-1,0,°,2220B1,6220B1,ff,dm.InternalODOMETRYValue.InternalODOMETRYValue_Yaw,
+,76e,24,31,1,0,0,cm,222101,622101,ff,cfg.DetectionRangeOfSideSensors.Continuous,
+,76e,32,39,1,0,0,cm,222101,622101,ff,cfg.DetectionRangeOfSideSensors.DiscontinuousFar,
+,76e,40,47,1,0,0,cm,222101,622101,ff,cfg.DetectionRangeOfSideSensors.DiscontinuousNear,
+,76e,48,55,1,0,0,cm,222101,622101,ff,cfg.DetectionRangeOfSideSensors.MaxRangeInNormalMode,
+,76e,24,27,30,0,0,s,222102,622102,ff,cfg.timeoutForScanZones,
+,76e,24,24,1,0,0,,222204,622204,ff,APA_StartOfMission,0:not the start of mission (Park in);1:start of mission (Park out)
+,76e,24,28,1,0,0,cm,222208,622208,ff,APA_calib1.APA.APAFullWarningDist,
+,76e,32,38,1,0,0,cm,222208,622208,ff,APA_calib1.APA.BackSafetyDistance,
+,76e,40,46,1,0,0,cm,222208,622208,ff,APA_calib1.APA.CrossNearObstacleDistance,
+,76e,48,54,1,0,0,cm,222208,622208,ff,APA_calib1.APA.FinalParallelLongPositionToFrontObject,
+,76e,56,62,1,0,0,cm,222208,622208,ff,APA_calib1.FrontSafetyDistance,
+,76e,64,71,1,0,0,cm,222208,622208,ff,APA_calib1.APA.MaxDistanceAnchorPoint,
+,76e,72,76,1,0,0,cm,222208,622208,ff,APA_calib1.APA.minAutomaticMoveDistance,
+,76e,80,87,1,0,0,cm,222208,622208,ff,APA_calib1.APA.minDiagonalSlotExtraLength,
+,76e,88,95,1,0,0,cm,222208,622208,ff,APA_calib1.APA.minParallelSlotExtraLength,
+,76e,96,103,1,0,0,cm,222208,622208,ff,APA_calib1.APA.minPerpendicularSlotExtraLength,
+,76e,104,110,1,0,0,cm,222208,622208,ff,APA_calib1.APA.ObstacleOnPathSafetyDistance,
+,76e,112,116,1,0,0,cm,222208,622208,ff,APA_calib1.APA.StopDistToleranceForNextMove,
+,76e,120,123,1,0,0,cm,222208,622208,ff,APA_calib1.APA.StopDistThresholdFor100perc,
+,76e,124,127,1,0,0,cm,222208,622208,ff,APA_calib1.APA.RemainingDistanceMaxError,
+,76e,128,132,10,0,0,cm,222208,622208,ff,APA_calib1.APA.backwardMoveForMMIOff,
+,76e,24,27,0.5,0,1,m,222209,622209,ff,APA_calib2.APA.maxCrossForwardMoveDistance,
+,76e,32,38,0.1,0,1,m,222209,622209,ff,APA_calib2.APA.maxFrontObjectDistForPO,
+,76e,40,47,0.1,0,1,m,222209,622209,ff,APA_calib2.APA.negativeMemorizationDistance,
+,76e,48,54,0.01,0,2,m,222209,622209,ff,APA_calib2.APA.PO_DistanceToObstacleFor1stSteer,
+,76e,56,62,0.1,0,1,m,222209,622209,ff,APA_calib2.APA.PO_MaxBackwardMoveDistance,
+,76e,64,69,1,0,0,m,222209,622209,ff,APA_calib2.APA.MemorizationDistance,
+,76e,24,31,0.1,0,1,m,222210,622210,ff,cfg.APA_OffCondition.MaxMoveInWrongDirection,
+,76e,24,30,1,0,0,cm,222211,622211,ff,doorOpeningClearance,
+,76e,24,26,1,0,0,km/h,222216,622216,ff,APA_calib3.APA.Cross1stMoveMaxSpeed,
+,76e,27,29,1,0,0,km/h,222216,622216,ff,APA_calib3.APA.Cross1stMoveReducedSpeed,
+,76e,32,34,1,0,0,km/h,222216,622216,ff,APA_calib3.APA.CrossLowSpeed,
+,76e,35,37,1,0,0,km/h,222216,622216,ff,APA_calib3.APA.CrossNearObstacleSpeed,
+,76e,40,45,1,0,0,km/h,222216,622216,ff,APA_calib3.APA.MaxScanSpeed,
+,76e,48,51,1,0,0,km/h,222216,622216,ff,APA_calib3.APA.MaxScanSpeedHysteresis,
+,76e,52,54,1,0,0,km/h,222216,622216,ff,APA_calib3.APA.Parallel1stMoveInsideSpeed,
+,76e,56,58,1,0,0,km/h,222216,622216,ff,APA_calib3.APA.Parallel1stMoveOutsideSpeed,
+,76e,59,61,1,0,0,km/h,222216,622216,ff,APA_calib3.APA.Parallel1stMoveTurnSpeed,
+,76e,64,66,1,0,0,km/h,222216,622216,ff,APA_calib3.APA.ParallelLowSpeed,
+,76e,67,70,1,0,0,km/h,222216,622216,ff,APA_calib3.APA.SpeedThresholdForExitingStartOfMission,
+,76e,72,75,1,0,0,km/h,222216,622216,ff,APA_calib3.APA.SpeedThresholdForStartingManeuver,
+,76e,76,79,1,0,0,km/h,222216,622216,ff,APA_calib3.APA.SpeedThresholdForStoppingManeuver,
+,76e,80,84,1,0,0,km/h,222216,622216,ff,APA_calib3.APA.maxSpeedForTakeControlAlert,
+,76e,24,29,0.1,0,1,m,222311,622311,ff,USSL.USS_FSL.DistanceToObject,
+,76e,32,37,0.1,0,1,m,222311,622311,ff,USSL.USS_RSL.DistanceToObject,
+,76e,24,29,0.1,0,1,m,222312,622312,ff,USSR.USS_FSR.DistanceToObject,
+,76e,32,37,0.1,0,1,m,222312,622312,ff,USSR.USS_RSR.DistanceToObject,
+,76e,24,27,10,0,0,%,222320,622320,ff,APA_UPAFKP_PSM_SwitchLEDCommand,
+,76e,24,127,1,0,0,,222350,622350,4ff,cfg.SensorsThreshold.RearSideSensorThreshold,
+,76e,24,127,1,0,0,,222351,622351,4ff,cfg.SensorsThreshold.FrontSideSensorThreshold,
+,76e,24,31,1,0,0,,222403,622403,ff,GADE,"0:Sleep or Crank fault, Disable DiagMuxDTC;1:AutoACC fault, Disable DiagMuxDTC;2:ALL fault, Disable DiagMuxDTC;3:ALL fault, Enable DiagMuxDTC"
+,76e,24,29,0.5,-2,1,m/s²,222501,622501,ff,APA_calib4.APA.DecelThresholdForStopInstr,
+,76e,32,37,5,0,0,s,222501,622501,ff,APA_calib4.APA.TimeoutForResume,
+,76e,40,43,0.5,0,1,s,222501,622501,ff,APA_calib4.APA.TimetoGetHandsOffWheel,
+,76e,44,46,1,0,0,s,222501,622501,ff,APA_calib4.APA.TimeoutForShifterError,
+,76e,48,57,1,0,0,s,222501,622501,ff,APA_calib4.APA.standstillTimeBeforeDeactivation,
+,76e,64,70,0.1,0,1,s,222501,622501,ff,APA_calib4.APA.OffTimeAfterEngineStartup,
+,76e,72,75,1,0,0,s,222501,622501,ff,APA_calib4.APA.MinAlertDuration,
+,76e,76,79,1,0,0,s,222501,622501,ff,APA_calib4.APA.TakeControlAlertTimeout,
+,76e,80,84,5,0,0,s,222501,622501,ff,APA_calib4.APA.TimeoutForPopup,
+,76e,88,89,1,0,0,s,222501,622501,ff,APA_calib4.APA.StartAuto_maxReactionTime,
+,76e,90,92,1,0,0,s,222501,622501,ff,APA_calib4.APA.GearShift_maxReactionTime,
+,76e,96,101,1,0,0,s,222501,622501,ff,APA_calib4.APA.POHandovertimeout,
+,76e,24,30,10,-50,0,ms,222503,622503,ff,APA_calib5.APA.4WS_MaxReactionTime,
+,76e,32,38,10,-50,0,ms,222503,622503,ff,APA_calib5.APA.EPS_MaxReactionTime,
+,76e,40,45,10,0,0,ms,222503,622503,ff,APA_calib5.APA.TJP_maxReactionTime,
+,76e,48,54,100,-500,0,ms,222503,622503,ff,APA_calib5.APA.EPKB_maxReactionTime,
+,76e,24,28,1,0,0,%,222505,622505,ff,APA_calib6.APA.maxRoadSlope,
+,76e,32,42,0.1,0,1,%,222505,622505,ff,APA_calib6.APA.RawSensorKickDownThreshold,
+,76e,48,54,0.1,0,1,%,222505,622505,ff,APA_calib6.APA.RawSensorNotPressedThreshold,
+,76e,56,61,0.1,0,1,%,222505,622505,ff,APA_calib6.APA.SlopeCalculationOffset,
+,76e,64,70,0.1,0,1,%,222505,622505,ff,APA_calib6.APA.RawSensorPressedThreshold,
+,76e,72,82,0.1,0,1,%,222505,622505,ff,APA_calib6.EventMask[i].AccelPedalThreshold,
+,76e,24,33,1,0,0,°,222506,622506,ff,APA_calib7.APA.maxSWARequest,
+,76e,40,45,10,-180,0,°/s,222506,622506,ff,APA_calib7.APA.maxSWARSpeedWhenMoving,
+,76e,48,54,1,0,0,°,222506,622506,ff,APA_calib7.APA.PO_maxAngleAllowed,
+,76e,56,64,1,0,0,°/s,222506,622506,ff,APA_calib7.APA.SWAPerSecondStandStill,
+,76e,24,31,0.01,-1,2,,222507,622507,ff,APA_calib8.APA.SlopeCalculationFactor,
+,76e,32,35,1,-1,0,,222507,622507,ff,APA_calib8.APA.SoundRequestDuration,
+,76e,36,38,1,-1,0,,222507,622507,ff,APA_calib8.APA.GearRequestDuration,
+,76e,24,31,1,0,0,,22250A,62250A,ff,EventMaski.TooFarFromTraj,0:Recoverable;1:Unrecoverable;2:NoError
+,76e,32,39,1,0,0,,22250A,62250A,ff,EventMaski.TooManyManeuvers,0:Recoverable;1:Unrecoverable;2:NoError
+,76e,40,47,1,0,0,,22250A,62250A,ff,EventMaski.ABS,0:Recoverable;1:Unrecoverable;2:NoError
+,76e,48,55,1,0,0,,22250A,62250A,ff,EventMaski.ASR,0:Recoverable;1:Unrecoverable;2:NoError
+,76e,56,63,1,0,0,,22250A,62250A,ff,EventMaski.MSR,0:Recoverable;1:Unrecoverable;2:NoError
+,76e,64,71,1,0,0,,22250A,62250A,ff,EventMaski.AEB,0:Recoverable;1:Unrecoverable;2:NoError
+,76e,72,79,1,0,0,,22250A,62250A,ff,EventMaski.TrailerPresence,0:Recoverable;1:Unrecoverable;2:NoError
+,76e,80,87,1,0,0,,22250A,62250A,ff,EventMaski.DriverDoorOpen,0:Recoverable;1:Unrecoverable;2:NoError
+,76e,88,95,1,0,0,,22250A,62250A,ff,EventMaski.PassengerDoorOpen,0:Recoverable;1:Unrecoverable;2:NoError
+,76e,96,103,1,0,0,,22250A,62250A,ff,EventMaski.RearLeftDoorOpen,0:Recoverable;1:Unrecoverable;2:NoError
+,76e,104,111,1,0,0,,22250A,62250A,ff,EventMaski.RearRightDoorOpen,0:Recoverable;1:Unrecoverable;2:NoError
+,76e,112,119,1,0,0,,22250A,62250A,ff,EventMaski.TrunkOpen,0:Recoverable;1:Unrecoverable;2:NoError
+,76e,120,127,1,0,0,,22250A,62250A,ff,EventMaski.DriverSafetyBelt,0:Recoverable;1:Unrecoverable;2:NoError
+,76e,128,135,1,0,0,,22250A,62250A,ff,EventMaski.DriverDoorOpenAndSafetyBelt,0:Recoverable;1:Unrecoverable;2:NoError
+,76e,136,143,1,0,0,,22250A,62250A,ff,EventMaski.EngineOff,0:Recoverable;1:Unrecoverable;2:NoError
+,76e,144,151,1,0,0,,22250A,62250A,ff,EventMaski.EngineAutoStop,0:Recoverable;1:Unrecoverable;2:NoError
+,76e,152,159,1,0,0,,22250A,62250A,ff,EventMaski.EPKBTightened,0:Recoverable;1:Unrecoverable;2:NoError
+,76e,160,167,1,0,0,,22250A,62250A,ff,EventMaski.StandbyForTooLong,0:Recoverable;1:Unrecoverable;2:NoError
+,76e,168,175,1,0,0,,22250A,62250A,ff,EventMaski.StandstillForTooLong,0:Recoverable;1:Unrecoverable;2:NoError
+,76e,176,183,1,0,0,,22250A,62250A,ff,EventMaski.SlopeTooHigh,0:Recoverable;1:Unrecoverable;2:NoError
+,76e,184,191,1,0,0,,22250A,62250A,ff,EventMaski.Reserved Bit_1,0:Recoverable;1:Unrecoverable;2:NoError
+,76e,192,199,1,0,0,,22250A,62250A,ff,EventMaski.SteeringSpeed,0:Recoverable;1:Unrecoverable;2:NoError
+,76e,200,207,1,0,0,,22250A,62250A,ff,EventMaski.AccelPedalPressed,0:Recoverable;1:Unrecoverable;2:NoError
+,76e,208,215,1,0,0,,22250A,62250A,ff,EventMaski.Reserved Bit,0:Recoverable;1:Unrecoverable;2:NoError
+,76e,216,223,1,0,0,,22250A,62250A,ff,EventMaski.DriverActionOnGearCommandinMovePause,0:Recoverable;1:Unrecoverable;2:NoError
+,76e,224,231,1,0,0,,22250A,62250A,ff,EventMaski.DriverActionOnGearCommandNOTinMovePause,0:Recoverable;1:Unrecoverable;2:NoError
+,76e,232,239,1,0,0,,22250A,62250A,ff,EventMaski.DriverHandsOnWheel,0:Recoverable;1:Unrecoverable;2:NoError
+,76e,240,247,1,0,0,,22250A,62250A,ff,EventMaski.ObstacleOnPath,0:Recoverable;1:Unrecoverable;2:NoError
+,76e,248,255,1,0,0,,22250A,62250A,ff,EventMaski.DriverInLoopNotPressed,0:Recoverable;1:Unrecoverable;2:NoError
+,76e,256,263,1,0,0,,22250A,62250A,ff,EventMaski.DriverEngagePGear,0:Recoverable;1:Unrecoverable;2:NoError
+,76e,24,27,1,0,0,,22250B,62250B,ff,APA_calib9.APA.MaxManeuver.Cycles,
+,76e,32,38,1,0,0,,22250B,62250B,ff,APA_calib9.APA.AccelPedal.Threshold,
+,76e,24,29,0.1,0,1,,22250C,62250C,ff,APA.BigSlotThreshold,
+,76e,24,24,1,0,0,,22254D,62254D,ff,cfg.DiagAddonEnable,0:disable;1:enable
+,76e,24,39,10,0,0,ms,222550,622550,1ff,cfg.APA_PLC_maxReactionTime,
+,76e,24,31,1,0,0,,223001,623001,ff,APA_Status,0:off;1:Slot detection;2:Waiting move;3:In regulation;4:suspended;5:Cancelled;6:Finished
+,76e,24,55,1,0,0,,223003,623003,1ff,MAC_AR_Counter_snapshot,
+,76e,24,31,1,0,0,,223004,623004,ff,ECU_Reset.ResetReason0,0:Unknown reason;1:Reset Reason 1;2:Reset Reason 2;3:Reset Reason 3;4:Reset Reason 4;5:Reset Reason 5;255:No Reset
+,76e,32,47,1,0,0,,223004,623004,ff,ECU_Reset.ResetCounter0,
+,76e,48,55,1,0,0,,223004,623004,ff,ECU_Reset.ResetReason1,0:Unknown reason;1:Reset Reason 1;2:Reset Reason 2;3:Reset Reason 3;4:Reset Reason 4;5:Reset Reason 5;255:No Reset
+,76e,56,71,1,0,0,,223004,623004,ff,ECU_Reset.ResetCounter1,
+,76e,72,79,1,0,0,,223004,623004,ff,ECU_Reset.ResetReason2,0:Unknown reason;1:Reset Reason 1;2:Reset Reason 2;3:Reset Reason 3;4:Reset Reason 4;5:Reset Reason 5;255:No Reset
+,76e,80,95,1,0,0,,223004,623004,ff,ECU_Reset.ResetCounter2,
+,76e,96,103,1,0,0,,223004,623004,ff,ECU_Reset.ResetReason3,0:Unknown reason;1:Reset Reason 1;2:Reset Reason 2;3:Reset Reason 3;4:Reset Reason 4;5:Reset Reason 5;255:No Reset
+,76e,104,119,1,0,0,,223004,623004,ff,ECU_Reset.ResetCounter3,
+,76e,120,127,1,0,0,,223004,623004,ff,ECU_Reset.ResetReason4,0:Unknown reason;1:Reset Reason 1;2:Reset Reason 2;3:Reset Reason 3;4:Reset Reason 4;5:Reset Reason 5;255:No Reset
+,76e,128,143,1,0,0,,223004,623004,ff,ECU_Reset.ResetCounter4,
+,76e,24,24,1,0,0,,223005,623005,ff,cfg.UPA_GSR2RectanglePresence,0:absence;1:presence
+,76e,24,24,1,0,0,,223043,623043,ff,cfg.iBoosterPresence,0:vehicle without iBooster;1:vehicle with iBooster
+,76e,24,31,1,0,0,,223044,623044,ff,APA_StateMachine.APK_StateMachine,0:Not used;1:1 - HFP Off;2:2 - HFP On;3:2.1 - PSM;4:2.1.1 - No MMI;5:2.1.2 - Pre guidance;6:2.1.2.1 - Park in slot selection;7:2.1.2.1.1 - No side selected;8:2.1.2.1.3 - Side selected;9:2.1.2.1.3.1 - Vehicle positioning;10:2.1.2.1.3.1.1 - No slot detected;11:2.1.2.1.3.1.2 - slot selected;12:2.1.2.1.3.3 - slot ready / vehicle MOVING;13:2.1.2.1.3.4 - slot ready / vehicle stopped;14:2.1.2.1.3.4.1 - Brake pedal not pressed;15:2.1.2.1.3.4.2 - Brake pedal pressed;16:2.1.2.1.3.4.3 - PI confirmation in progress;17:2.1.2.1.3.4.4 - PI impossible;18:2.1.2.2 - Park - out confirmation;19:2.1.2.2.1 - No side selected;20:2.1.2.2.2 - Side selected;21:2.1.2.2.2.1 - Brake pedal not pressed;22:2.1.2.2.2.2 - Brake pedal pressed;23:2.1.2.2.2.3 - PO confirmation in progress;24:2.1.2.2.2.4 - PO impossible;25:2.1.2.2.3 - Vehicle moving;26:2.1.3 - Error message  -  RGE;27:2.1.4 - Error message  -  TJP active;28:2.2 - Actuators under control;29:2.2.1 - Actuators initialization;30:2.2.1.1 - VMC initialization;31:2.2.1.2 - Lateral actuators initialization;32:2.2.1.2.1 - HandsOnWheel;33:2.2.1.2.2 - EPS handshake;34:2.2.1.3 - Gear selection;35:2.2.2 - Wait brake pedal release;36:2.2.3 - Guidance;37:2.2.3.1 - Wait Traj instruction;38:2.2.3.2 - Engage R gear;39:2.2.3.3 - Engage D gea;40:2.2.3.4 - Bwd move activation;41:2.2.3.5 - Bwd move ongoing;42:2.2.3.6 - Fwd move activation;43:2.2.3.7 - Fwd move ongoing;44:2.2.3.8 - Move finished;45:2.3 - Standby;46:2.3.1 - Standby / braking to standstill;47:2.3.2 - Standby / in standstill;48:2.3.2.1 - Recovery conditions NOK;49:2.3.2.2 - Recovery conditions OK;50:2.3.2.2.1 - Brake pedal not pressed;51:2.3.2.2.2 - Brake pedal pressed;52:2.3.2.2.3 - Resume confirmation in progress;53:2.4 - End of maneuver;54:2.4.1 - Maneuver impossible / actuators not ready;55:2.4.5 - Canceled;56:2.4.6 - Canceled / driver override;57:2.5 - Maneuver Finalisation;58:2.5.1 - PI finalisation;59:2.5.2 - PO finalisation;60:2.6 - Maneuver successful;61:2.6.1 - PI successful / button pressed;63:2.6.3 - PO sucessful / wait driver override;65:2.7.1 - Cancellation / braking to standstill;66:2.72 - Cancellation finalisation;67:3 - Error message  -  speed conditions;73:9.1 - SS1 / No warning;75:9.21 - Impossible message;76:9.22 - Cancel message;79:9.3.2 - SS8 - 2 / gas pedal inhibition
+,76e,24,24,1,0,0,,223050,623050,ff,cfg.APA.TJPPresence,0:Not Present;1:Present
+,76e,24,24,1,0,0,,223051,623051,ff,cfg.AudioAmpPresence,0:Audio Amp unavailable;1:Audio Amp available
+,76e,24,25,1,0,0,,223052,623052,ff,cfg.CAN_CLKCRC_DTC,0:No CLK & CRC DTC Rise;1:Rise CLK & CRC DTC;2:Rise CLK DTC only;3:Rise CRC DTC only
+,76e,24,24,1,0,0,,223095,623095,ff,cfg.APA.SidewalkMgmtActivated,0:OFF;1:ON
+,76e,24,24,1,0,0,,223097,623097,ff,cfg.RAEB.Activation,0:RAEB module deactivated;1:RAEB module activated
+,76e,24,25,1,0,0,,223099,623099,ff,cfg.IVI_Presence,0:IVI and METER absent;1:IVI present and METER absent;2:IVI absent and METER present;3:IVI and METER present
+,76e,24,24,1,0,0,,22311D,62311D,ff,AVMPresence,0:AVM Cam not present;1:AVM Cam present
+,76e,24,31,1,0,0,,22311E,62311E,ff,cfg.APA.Variant,0:APA AVM;1:APA SONAR;255:None
+,76e,24,24,1,0,0,,223200,623200,ff,AD2.AD2_Activation,0:AD2 deactivated;1:AD2 activated
+,76e,31,39,10,0,0,ms,223201,623201,1ff,cfg_TimingUSFailure,
+,76e,24,24,1,0,0,,223202,623202,ff,cfg_BrakeType,0:vgen_iBooster;1:vgen_Hydraulic
+,76e,24,103,1,0,0,,22F011,62F011,2ff,IndexSrvData,
+,76e,24,103,1,0,0,,22F012,62F012,2ff,OperationalReference,
+,76e,24,119,1,0,0,,22F014,62F014,2ff,MAC_error_log_for.ECM,
+,76e,24,119,1,0,0,,22F015,62F015,2ff,MAC_error_log_for.AT/CVT/DCT,
+,76e,24,119,1,0,0,,22F016,62F016,2ff,MAC_error_log_for.CDM,
+,76e,24,119,1,0,0,,22F017,62F017,2ff,MAC_error_log_for.BCM,
+,76e,24,119,1,0,0,,22F018,62F018,2ff,MAC_error_log_for.ADAS_ITS1_FD_CH,
+,76e,24,119,1,0,0,,22F019,62F019,2ff,MAC_error_log_for.ADAS_ITS4_FD_CH,
+,76e,24,119,1,0,0,,22F020,62F020,2ff,MAC_error_log_for.AVM_ITS4_FD_CH,
+,76e,24,119,1,0,0,,22F022,62F022,2ff,MAC_error_log_for.HEVC,
+,76e,24,119,1,0,0,,22F023,62F023,2ff,MAC_error_log_for.AVM_ITS1_FD_CH,
+,76e,24,119,1,0,0,,22F024,62F024,2ff,MAC_error_log_for.Reserved,
+,76e,24,119,1,0,0,,22F054,62F054,2ff,MAC_error_log_for.Reserved_1,
+,76e,24,31,1,0,0,,22F0A5,62F0A5,ff,cfg.FotarestCancelCounter,
+,76e,24,47,1,0,0,km,22F0D0,62F0D0,ff,Mileage,
+,76e,24,31,1,0,0,,22F0D1,62F0D1,ff,DTCOccurrenceCounter,
+,76e,24,271,1,0,0,,22F180,62F180,4ff,BootVersion,
+,76e,24,103,1,0,0,,22F187,62F187,2ff,vehicleManufacturerSparePartNumber,
+,76e,24,103,1,0,0,,22F188,62F188,2ff,vehicleManufacturerECUSoftwareNumber,
+,76e,24,535,1,0,0,,22F18A,62F18A,2ff,systemSupplierIdentifier,
+,76e,24,183,1,0,0,,22F18C,62F18C,2ff,ECUSerialNumber,
+,76e,24,159,1,0,0,,22F190,62F190,2ff,VIN,
+,76e,24,103,1,0,0,,22F191,62F191,2ff,vehicleManufacturerECUHardwareNumber,
+,76e,24,279,1,0,0,,22F192,62F192,2ff,systemSupplierECUHardwareNumber,
+,76e,24,279,1,0,0,,22F194,62F194,2ff,systemSupplierECUSoftwareNumber,
+,76e,24,279,1,0,0,,22F195,62F195,2ff,systemSupplierECUSoftwareVersionNumber,
+,76e,24,31,1,0,0,,22F1A0,62F1A0,ff,diagnosticVersion,
+,76e,24,103,1,0,0,,22F1A1,62F1A1,2ff,VehicleManufacturerSparePartNumber_N,
+,76e,24,103,1,0,0,,22F1A2,62F1A2,2ff,ConfigurationDataReferenceAfterConfigurationProcess,

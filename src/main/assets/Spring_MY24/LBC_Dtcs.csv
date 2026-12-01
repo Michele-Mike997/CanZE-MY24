@@ -1,0 +1,108 @@
+1b00,Low voltage supply input
+1b01,Cell input lines
+1b02,Battery pack voltage
+1b03,Current sensor input
+1b04,Few module thermistors in failure
+1b05,Many module thermistors in failure
+1b06,All module thermistors in failure
+1b07,Cooling thermistor input
+1b08,FAN speed input
+1b09,FAN control output
+1b0a,Main relay control output
+1b0b,Precharge relay control output
+1b0c,Battery pack temperature
+1b0d,Internal memory RAM/ROM
+1b0f,Analog to Digital Converter
+1b10,Master CPU/Slave Communication
+1b12,Main ASSP
+1b14,Relay 3 control output
+1b15,Temp 2 thermistor input
+1b16,MCPU/PCB temperature sensor
+1b17,Air/Ambient thermistor input
+1b18,Interlock1
+1b19,Interlock2
+1b1a,Interlock3
+1b1b,Interlock4
+1b1c,Busbar
+1b1d,Current sensor 5V supply
+1b1e,Current sensor 12V supply
+1b1f,CAN current sensor (MCPU)
+1b20,Relay 4 control output
+1b21,Flash memory failure (FOTA)
+1b30,Module thermistor 1
+1b31,Module thermistor 2
+1b32,Module thermistor 3
+1b33,Module thermistor 4
+1b34,Module thermistor 5
+1b35,Module thermistor 6
+1b36,Module thermistor 7
+1b37,Module thermistor 8
+1b38,Module thermistor 9
+1b39,Module thermistor 10
+1b3a,Module thermistor 11
+1b3b,Module thermistor 12
+1b3c,Module thermistor 13
+1b3d,Module thermistor 14
+1b3e,Module thermistor 15
+1b3f,Module thermistor 16
+1b40,Module thermistor 17
+1b41,Module thermistor 18
+1b42,Module thermistor 19
+1b43,Module thermistor 20
+1b44,Module thermistor 21
+1b45,Module thermistor 22
+1b46,Module thermistor 23
+1b47,Module thermistor 24
+1b48,Module thermistor 25
+1b49,Module thermistor 26
+1b4a,Module thermistor 27
+1b4b,Module thermistor 28
+1b4c,Module thermistor 29
+1b4d,Module thermistor 30
+1b4e,Module thermistor 31
+1b4f,Module thermistor 32
+1b60,Cell sensing lines - Module 1
+1b61,Cell sensing lines - Module 2
+1b62,Cell sensing lines - Module 3
+1b63,Cell sensing lines - Module 4
+1b64,Cell sensing lines - Module 5
+1b65,Cell sensing lines - Module 6
+1b66,Cell sensing lines - Module 7
+1b67,Cell sensing lines - Module 8
+1b68,Cell sensing lines - Module 9
+1b69,Cell sensing lines - Module 10
+1b6a,Cell sensing lines - Module 11
+1b6b,Cell sensing lines - Module 12
+1b6c,Cell sensing lines - Module 13
+1b6d,Cell sensing lines - Module 14
+1b6e,Cell sensing lines - Module 15
+1b6f,Cell sensing lines - Module 16
+1b70,Cell sensing lines - Module 17
+1b71,Cell sensing lines - Module 18
+1b72,Cell sensing lines - Module 19
+1b73,Cell sensing lines - Module 20
+1b74,Cell sensing lines - Module 21
+1b80,State of Charge Estimation
+1b81,State of Health Estimation
+1b82,Available Power
+1b83,Cell SOHP
+1ba0,Low voltage supply input (SCPU)
+1ba1,Cell input lines (SCPU)
+1ba2,Insulation Resistance measurement circuit
+1ba3,SCPU/PCB temperature sensor
+1ba4,Current sensor input1
+1bad,Internal memory RAM/ROM (SCPU)
+1bae,"External NV memory (EEPROM, FLASH)1"
+1baf,CAN current sensor (SCPU)
+1bb1,Safety CPU/Slave Communication
+1bb2,ASIC (redundancy)
+1bb3,Hot Spot (SPARE) sensor
+1bb4,Pack module temperature sensor (SCPU)
+1bb5,CAN current sensor (SCPU)1
+1bb6,Flash memory failure (FOTA) (SCPU)
+e140,CAN from HECM
+e142,CAN from Inverter
+e143,CAN from EVC/HEVC
+ea0d,CAN controller (MCPU)
+fd00,FOTA : SW bloc
+fd01,FOTA : Calibration bloc

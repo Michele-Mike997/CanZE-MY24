@@ -1,0 +1,893 @@
+,7da,0,0,1,0,0,,1001,5001,ff,StartDiagnosticSession.Default,
+,7da,0,0,1,0,0,,1003,5003,ff,StartDiagnosticSession.Extended,
+,7da,24,31,1,0,0,,220100,620100,ff,Ethernet/USB connected input line,0:Not connected;1:Connected or alimented;2:Undefined
+,7da,24,279,1,0,0,,220101,620101,2ff,Application parameters.Name,
+,7da,280,535,1,0,0,,220101,620101,2ff,Application parameters.Company,
+,7da,536,791,1,0,0,,220101,620101,2ff,Application parameters.Version,
+,7da,24,31,1,0,0,,220102,620102,ff,Number of satellites,
+,7da,24,31,0.1,0,1,%,220103,620103,ff,GSM reception Level,
+,7da,24,343,1,0,0,,220104,620104,2ff,Communication network name.name,
+,7da,344,423,1,0,0,,220104,620104,2ff,Communication network name.ID,
+,7da,24,143,1,0,0,,220106,620106,2ff,IMEI,
+,7da,24,31,1,0,0,,220107,620107,ff,RSSI,0:(< -113 dBm) No Signal;1:(-111dBm) Very Poor Signal;2:(-109 dBm) Very Poor Signal;3:(-107 dBm) Poor Signal;4:(-105 dBm) Poor Signal;5:(-103 dBm) Poor Signal;6:(-101dBm) Poor Signal;7:(-99 dBm) Fair Signal;8:(-97 dBm) Fair Signal;9:(-95 dBm) Fair Signal;10:(-93 dBm) Fair Signal;11:(-91 dBm) Fair Signal;12:(-89 dBm) Fair Signal;13:(-87 dBm) Fair Signal;14:(-85 dBm) Good Signal;15:(-83 dBm) Good Signal;16:(-81 dBm) Good Signal;17:(-79 dBm) Good Signal;18:(-77 dBm) Good Signal;19:(-75 dBm) Good Signal;20:(-73 dBm) Good Signal;21:(-71 dBm) Good Signal;22:(-69 dBm) Excellent Signal;23:(-67 dBm) Excellent Signal;24:(-65 dBm) Excellent Signal;25:(-63 dBm) Excellent Signal;26:(-61 dBm) Excellent Signal;27:(-59 dBm) Excellent Signal;28:(-57 dBm) Excellent Signal;29:(-55 dBm) Excellent Signal;30:(-53 dBm) Excellent Signal;31:(> -51 dBm) Excellent Signal;255:Not known or not detectable
+,7da,24,31,1,0,0,,220108,620108,ff,GNSS Sensing,
+,7da,24,47,1,0,0,,220109,620109,ff,GNSS Params Status.Latitude position,
+,7da,48,55,1,0,0,,220109,620109,2ff,GNSS Params Status.Latitude orientation,
+,7da,56,79,1,0,0,,220109,620109,ff,GNSS Params Status.Longitude position,
+,7da,80,87,1,0,0,,220109,620109,2ff,GNSS Params Status.Longitude orientation,
+,7da,88,103,1,0,0,wk,220109,620109,ff,GNSS Params Status.Week_Number,
+,7da,104,135,1,0,0,s,220109,620109,1ff,GNSS Params Status.Week_Seconds,
+,7da,136,143,1,0,0,,220109,620109,2ff,GNSS Params Status.Lack,
+,7da,24,31,1,0,0,,22010A,62010A,ff,A-IVC_State,0:St On;1:StOnRFOff;2:StOnSwap;3:StDisc;4:StDrx;5:StDrxDisc;6:StOffSms;7:StOffData;8:StOff;9:StOffRFOff;10:StOffSwap;11:StFota;12:StECall;13:StCallBack;14:StReprog;15:StOnInit;16:StOnError;17:StOffInit
+,7da,24,279,1,0,0,,22010E,62010E,2ff,Ecall Change Log_SMS fallback number.Old_Number,
+,7da,280,535,1,0,0,,22010E,62010E,2ff,Ecall Change Log_SMS fallback number.New_Number,
+,7da,536,791,1,0,0,,22010E,62010E,2ff,Ecall Change Log_SMS fallback number.Request_From,
+,7da,792,1047,1,0,0,,22010E,62010E,2ff,Ecall Change Log_SMS fallback number.Timestamp,
+,7da,24,279,1,0,0,,22010F,62010F,2ff,Ecall Change Log_Test number.Old_Number,
+,7da,280,535,1,0,0,,22010F,62010F,2ff,Ecall Change Log_Test number.New_Number,
+,7da,536,791,1,0,0,,22010F,62010F,2ff,Ecall Change Log_Test number.Request_From,
+,7da,792,1047,1,0,0,,22010F,62010F,2ff,Ecall Change Log_Test number.Timestamp,
+,7da,24,31,1,0,0,%,220119,620119,ff,BER,
+,7da,24,31,1,0,0,,22011A,62011A,ff,SIM Status.SIM _lock_status,0:SIM lock;1:SIM unlock
+,7da,32,191,1,0,0,,22011A,62011A,2ff,SIM Status.SIM CCID,
+,7da,192,311,1,0,0,,22011A,62011A,2ff,SIM Status.SIM identification(IMSI),
+,7da,24,31,1,0,0,,22011B,62011B,ff,Data channel,0:Not connected;1:2G channel open;2:3G channel open;3:4G channel open;4:5G channel open;255:Unknown
+,7da,24,31,1,0,0,,22011C,62011C,ff,IP address - APN1.status,0:IP address not available;1:IPV4 address available;2:IPV6 address available
+,7da,32,159,1,0,0,,22011C,62011C,4ff,IP address - APN1.address,
+,7da,24,39,1,0,0,°,220121,620121,ff,GNSS_VEHICLE_DIRECTION,
+,7da,24,175,1,0,0,,220123,620123,2ff,NETWORK_MONITORING.NOKtoOK,
+,7da,176,327,1,0,0,,220123,620123,2ff,NETWORK_MONITORING.OKtoNOK,
+,7da,24,1143,1,0,0,,220124,620124,4ff,GET_ENCODED_MSD,
+,7da,24,175,1,0,0,,220125,620125,2ff,LAST_CRASH_DETECTED,
+,7da,24,31,1,40,0,°C,220126,620126,1ff,BUB_INTERNAL_TEMPERATURE,
+,7da,24,39,1,0,0,mV,220127,620127,ff,BUB_OUTPUT_VOLTAGE,
+,7da,24,31,1,0,0,,220129,620129,ff,BUB_CALCULATED_SOH,0:End of Life of the Battery;1:Battery not End of Life
+,7da,24,39,1,0,0,d,22012A,62012A,ff,BUB_AGE,
+,7da,24,31,1,0,0,,22012B,62012B,ff,Automatic eCall memorization state,0:No automatic eCall has ever been detected before;1:In progress;2:Sucessful violent Automatic eCall end;3:Successful medium Automatic eCall end;4:Failure automatic eCall end
+,7da,24,31,0.1,0,1,V,22012D,62012D,ff,A-IVC input voltage,
+,7da,24,39,1,0,0,,22012E,62012E,1ff,GET_ACCELEROMETER_AXIS_VALUES.Xaxis,
+,7da,40,55,1,0,0,,22012E,62012E,1ff,GET_ACCELEROMETER_AXIS_VALUES.Yaxis,
+,7da,56,71,1,0,0,,22012E,62012E,1ff,GET_ACCELEROMETER_AXIS_VALUES.Zaxis,
+,7da,24,39,1,0,0,mg,22012F,62012F,ff,GET_ACCELEROMETER_THRESOLD_VALUES.rolloverzthreshold,
+,7da,40,55,1,0,0,,22012F,62012F,ff,GET_ACCELEROMETER_THRESOLD_VALUES.endpositionzthreshold,
+,7da,24,31,1,0,0,,220130,620130,ff,Conf_Monitoring,0:De Activated;1:Activated
+,7da,24,39,1,0,0,s,220131,620131,ff,Conf Monitoring Upload Period IGN-ON,
+,7da,24,31,1,0,0,h,220132,620132,ff,ConfMonitoring Upload Period IGN-OFF,
+,7da,24,39,1,0,0,min,220133,620133,ff,ConfTracking Upload Period IGN-ON,
+,7da,24,39,1,0,0,min,220134,620134,ff,ConfTracking Upload Period IGN-OFF,
+,7da,24,31,1,0,0,,220135,620135,ff,Conf Tdp Extra Data,0:De Activated;1:Activated
+,7da,24,31,1,0,0,,220137,620137,ff,Service activation status (SVT),0:De Activated;1:Activated
+,7da,24,31,1,0,0,,220138,620138,ff,AT+CREG,"0:Not registered, MS is not currently searching for a new operator;1:Registered, home network;2:Not registered, MS currently searching for a base station;3:Registration denied;4:unknown;5:Registered, roaming"
+,7da,24,31,1,0,0,,220139,620139,ff,AT+CGREG,"0:Not registered, MS is not currently searching for a new operator;1:Registered, home network;2:Not registered, MS currently searching for a base station;3:Registration denied;4:unknown;5:Registered, roaming"
+,7da,24,151,1,0,0,,220140,620140,4ff,[OutPut1] Remote order frame,
+,7da,24,151,1,0,0,,220141,620141,4ff,[Input2] vehicle ACK frame,
+,7da,24,31,1,0,0,,220145,620145,ff,eUICC STATUS.PIN used,0:PIN code activated;1:PIN code deactivated
+,7da,32,287,1,0,0,,220145,620145,2ff,eUICC STATUS.EID,
+,7da,288,447,1,0,0,,220145,620145,2ff,eUICC STATUS.ICCID,
+,7da,448,567,1,0,0,,220145,620145,2ff,eUICC STATUS.IMSI,
+,7da,568,687,1,0,0,,220145,620145,2ff,eUICC STATUS.MSISDN,
+,7da,24,31,1,0,0,,220146,620146,ff,IP address - APN5.status,0:IP address not available;1:IPV4 address available;2:IPV6 address available
+,7da,32,159,1,0,0,,220146,620146,4ff,IP address - APN5.address,
+,7da,24,31,1,0,0,,220147,620147,ff,IP address - APN6.status,0:IP address not available;1:IPV4 address available;2:IPV6 address available
+,7da,32,159,1,0,0,,220147,620147,4ff,IP address - APN6.address,
+,7da,24,31,1,0,0,,220148,620148,ff,IP address - APN7.status,0:IP address not available;1:IPV4 address available;2:IPV6 address available
+,7da,32,159,1,0,0,,220148,620148,4ff,IP address - APN7.address,
+,7da,24,31,1,0,0,,220149,620149,ff,IP address - APN8.status,0:IP address not available;1:IPV4 address available;2:IPV6 address available
+,7da,32,159,1,0,0,,220149,620149,4ff,IP address - APN8.address,
+,7da,24,31,1,0,0,Wh,22014A,62014A,ff,EMPC Budget,
+,7da,24,39,1,0,0,min,22014B,62014B,ff,TimerDRX,
+,7da,24,31,1,0,0,,22014C,62014C,ff,Remote Charging Activation status,0:Activated;1:Deactivated
+,7da,24,31,1,0,0,,22014E,62014E,ff,BUB_CALCULATED_SOC_B,0:Not available;1:Fully charged (>95%);2:In charge;3:Low charge (<=5%)
+,7da,24,119,1,0,0,,22014F,62014F,4ff,eUICCC Version,
+,7da,24,151,1,0,0,,220150,620150,4ff,eUICC SPN,
+,7da,24,111,1,0,0,,220151,620151,2ff,SIM REF NUMBER,
+,7da,24,31,1,0,0,s,220152,620152,ff,TimeBeforeEngineStatusCheck,
+,7da,24,31,1,0,0,,220153,620153,ff,TimeToSwichToAppliedState,0:Deactivated;1:Activated
+,7da,24,31,1,0,0,,220154,620154,ff,Key_Storage_Status,0:Request pending;1:Requested;2:Stored
+,7da,24,31,1,0,0,,220155,620155,ff,CALL_SWITCH_STATUS,0:OFF;1:ON
+,7da,24,39,1,0,0,,220156,620156,2ff,SW components version part1.SOP version,
+,7da,40,103,1,0,0,,220156,620156,2ff,SW components version part1.VUC Version,
+,7da,104,167,1,0,0,,220156,620156,2ff,SW components version part1.SOC version,
+,7da,168,231,1,0,0,,220156,620156,2ff,SW components version part1.DCM Version,
+,7da,232,295,1,0,0,,220156,620156,2ff,SW components version part1.UCD Version,
+,7da,296,359,1,0,0,,220156,620156,2ff,SW components version part1.MDD Version,
+,7da,360,423,1,0,0,,220156,620156,2ff,SW components version part1.TCU.DAL XX.YY.ZZ,
+,7da,424,439,1,0,0,,220156,620156,2ff,SW components version part1.TCU.CUSTOM-SERVICE,
+,7da,440,535,1,0,0,,220156,620156,2ff,SW components version part1.Padding $20,
+,7da,24,87,1,0,0,,220157,620157,2ff,SW components version part2.Whitelist version,
+,7da,88,151,1,0,0,,220157,620157,2ff,SW components version part2.TriggerContext,
+,7da,152,215,1,0,0,,220157,620157,2ff,SW components version part2.FunctionDB version,
+,7da,216,279,1,0,0,,220157,620157,2ff,SW components version part2.MqttTopicConfig version,
+,7da,280,343,1,0,0,,220157,620157,2ff,SW components version part2.AivcConfig version,
+,7da,344,407,1,0,0,,220157,620157,4ff,SW components version part2.TCU.DAL XX.YY.ZZ,
+,7da,408,423,1,0,0,,220157,620157,ff,SW components version part2.TCU.CUSTOM-SERVICE,
+,7da,424,535,1,0,0,,220157,620157,2ff,SW components version part2.Padding $20,
+,7da,24,31,1,0,0,,220158,620158,ff,Reprogramming Fota by USB (through IVI),0:IVC not ready for FOTA Activation;1:IVC ready for FOTA Activation
+,7da,24,311,1,0,0,,220333,620333,4ff,ICCID Era-Glonass,
+,7da,24,31,1,0,0,,220334,620334,ff,Part Authentication Status.Part authentication state,0:PA_STATE_NOT_STARTED;1:PA_STATE_IN_PROGRESS;2:PA_STATE_IN_RETRY;3:PA_STATE_SUSPENDED;4:PA_STATE_FAILED;5:PA_STATE_COMPLETED
+,7da,32,39,1,0,0,,220334,620334,ff,Part Authentication Status.Part authentication progress,0:PA_PROGRESS_NONE;1:PA_PROGRESS_WAITING_FOR_STARTING_CONDITIONS;2:PA_PROGRESS_GET_CERTIFICATE;3:PA_PROGRESS_AUTODECLARE;4:PA_PROGRESS_GET_REGION;5:PA_PROGRESS_GET_PARTITION;6:PA_PROGRESS_URL_CONNECTIONT_TEST;7:PA_PROGRESS_CERT_INSTALL_INDICATION
+,7da,40,55,1,0,0,,220334,620334,ff,Part Authentication Status.Part authentication Error,0:no error;256:fail to establish one way TLS connection with Avnext master;512:GET_CERTIFICATED request failed;768:invalid received certificate;1024:fail to establish mutual authentication TLS connection with  Avnext master;1280:fail to store certificate;1536:certificate burnt;1792:AUTODECLARE request failed;2048:AUTODECLARE request rejected;2304:GET_REGION request failed;2560:invalid received region;2816:fail to store region;3072:fail to establish mutual authentication TLS connection with Avnext region;3328:GET_PARTITION request failed;3584:invalid received partition;3840:fail to store partition;4096:fail to establish MQTT connection;4352:fail to establish FOTA connection;4608:internal error;4864:network communication error;5120:unexpected error
+,7da,24,31,1,0,0,,224000,624000,ff,Architecture Definition,0:Virgin A-IVC;1:C1A ICE;2:C1A xEV;3:T4VS ICE;4:T4VS xEV;5:GEN5 ICE;6:GEN5 xEV;7:GEN3 ICE;8:GEN3 xEV;9:x07;10:G1;11:C1A-HS ICE;12:C1A-HS xEV;13:C1A-HS Evo ICE;14:C1A-HS Evo xEV;15:FACEasy (only for MYF3)
+,7da,24,71,1,0,0,,224005,624005,2ff,HPLMN profile 1,
+,7da,24,527,1,0,0,,224006,624006,2ff,APN1 parameters Profile 1.APN1,
+,7da,528,783,1,0,0,,224006,624006,2ff,APN1 parameters Profile 1.APN1UID,
+,7da,784,1039,1,0,0,,224006,624006,2ff,APN1 parameters Profile 1.APN1PWD,
+,7da,24,39,1,0,0,min,224007,624007,ff,DRX mode duration,
+,7da,24,31,1,0,0,,224008,624008,ff,Ecall Vehicle Type,0:Passenger Vehicle (Class M1);1:Buses and Coaches (Class M2);2:Buses and Coaches (Class M3);3:Light Commercial Vehicles (Class N1);4:Heavy Duty Vehicles (Class N2);5:Heavy Duty Vehicles (Class N3);6:Motorcycles (Class L1e);7:Motorcycles (Class L2e);8:Motorcycles (Class L3e);9:Motorcycles (Class L4e);10:Motorcycles (Class L5e);11:Motorcycles (Class L6e);12:Motorcycles (Class L7e);13:Light passenger vehicle ( Classe K1)
+,7da,25,25,1,0,0,,224009,624009,ff,Ecall Vehicle Propulsion Storage.otherPropulsion,0:Not present;1:Present
+,7da,26,26,1,0,0,,224009,624009,ff,Ecall Vehicle Propulsion Storage.hydrogen,0:Not present;1:Present
+,7da,27,27,1,0,0,,224009,624009,ff,Ecall Vehicle Propulsion Storage.electricEnergy,0:Not present;1:Present
+,7da,28,28,1,0,0,,224009,624009,ff,Ecall Vehicle Propulsion Storage.liquidPropaneGas,0:Not Present;1:Present
+,7da,29,29,1,0,0,,224009,624009,ff,Ecall Vehicle Propulsion Storage.compressedNaturalGas,0:Not present;1:Present
+,7da,30,30,1,0,0,,224009,624009,ff,Ecall Vehicle Propulsion Storage.dieselTank,0:Not present;1:Present
+,7da,31,31,1,0,0,,224009,624009,ff,Ecall Vehicle Propulsion Storage.gasolineTank,0:Not Present;1:Present
+,7da,24,151,1,0,0,,22400D,62400D,2ff,Ecall Number_Operational,
+,7da,24,151,1,0,0,,22400E,62400E,2ff,Ecall Number_Life cycle Test,
+,7da,24,31,1,0,0,,22400F,62400F,ff,Priv_Ecall_Manual_Function_Activation,0:Priv Ecall Manual deactivated;1:Priv Ecall Manual activated
+,7da,24,31,1,0,0,,224010,624010,ff,Priv Ecall Auto Activation.ACN,0:Priv Eecall auto ACN deactivated;1:Priv Ecall auto ACN activated
+,7da,32,39,1,0,0,,224010,624010,ff,Priv Ecall Auto Activation.AACN,0:Priv Ecall auto AACN deactivated;1:Priv Ecall auto AACN activated
+,7da,24,279,1,0,0,,224013,624013,2ff,SIM PIN Code Profile 1,
+,7da,24,31,1,0,0,,224014,624014,ff,SIM PIN Used Profile 1,0:Deactivated;1:Activated
+,7da,24,31,1,0,0,,224016,624016,ff,A-IVC Activation Status,1:A-IVC activated;2:A-IVC deactivated;3:Not Available
+,7da,24,31,1,0,0,,22401C,62401C,ff,Output Definition,0:AIVCHW;1:AIVI;2:Cluster
+,7da,24,31,1,0,0,,22401D,62401D,ff,Ecall Activation Status,0:Reg Ecall deactivated;1:Reg Ecall activated
+,7da,24,151,1,0,0,,22401E,62401E,2ff,ECALL_SMS_FALLBACK_NUMBER,
+,7da,24,31,1,0,0,,22401F,62401F,ff,Ecall ZONE,0:Europe;1:Russia;2:China Renault;3:Japan;4:NAM;5:China Nissan;6:China Infiniti;7:Latam;8:Korea;9:Austraria;10:MMC China;99:Master
+,7da,24,31,1,0,0,,224020,624020,ff,ECALL_NO_AUTOMATIC_TRIGGERING,0:False (Reg Auto Ecall activated);1:True (Reg Auto Ecall deactivated)
+,7da,24,31,1,0,0,,224022,624022,ff,ECALL_ABORT_ALLOWED,0:FALSE;1:TRUE
+,7da,24,31,1,0,0,,224023,624023,ff,Ecall H_ENTRIES_NUMBER,
+,7da,24,31,1,0,0,,224024,624024,ff,MODIFICATIONS_NUMBER,
+,7da,24,31,1,0,0,min,224025,624025,ff,Ecall CLEARDOWN_TIMEOUT,
+,7da,24,39,1,0,0,min,224026,624026,ff,Ecall CALL-BACK_TIMEOUT,
+,7da,24,31,1,0,0,,224027,624027,ff,Ecall VOICE_REQ_NO_RECEIVED_TIMEOUT,
+,7da,24,31,1,0,0,min,224028,624028,ff,Ecall INT MEM TRANSMIT INTERVAL,
+,7da,24,31,1,0,0,,224029,624029,ff,Ecall INT MEM TRANSMIT ATTEMPT,
+,7da,24,31,1,0,0,s,22402A,62402A,ff,STOP_MSD_TIMEOUT,
+,7da,24,39,1,0,0,min,22402B,62402B,ff,NAD_DEREGISTRATION_TIME,
+,7da,24,39,1,0,0,s,22402C,62402C,ff,Ecall DIAL DURATION,
+,7da,24,31,1,0,0,,22402D,62402D,ff,Ecall AUTO DIAL ATTEMPTS,
+,7da,24,31,1,0,0,,22402E,62402E,ff,Ecall MANUAL DIAL ATTEMPTS,
+,7da,24,31,1,0,0,,22402F,62402F,ff,MSD_SEND_BY_SMS_IF_NOT_ACK,0:FALSE;1:TRUE
+,7da,24,31,1,0,0,s,224030,624030,ff,SEND_MSD_NO_RECEIVED_TIMEOUT,
+,7da,24,39,1,0,0,s,224032,624032,ff,Ecall TEST REGISTRATION PERIOD,
+,7da,24,39,1,0,0,m,224033,624033,ff,Ecall TEST MODE END DISTANCE,
+,7da,24,31,1,0,0,Hz,224034,624034,ff,Ecall F FAST,
+,7da,24,31,1,0,0,Hz,224035,624035,ff,Ecall F SLOW,
+,7da,24,31,1,0,0,s,224036,624036,ff,Ecall DURATION LED ON AT START,
+,7da,24,31,1,0,0,s,224037,624037,ff,ECALL T LONG PUSH,
+,7da,24,31,1,0,0,%,224038,624038,ff,Ecall HMI LUMINOSITY GREEN MIN,
+,7da,24,31,1,0,0,%,224039,624039,ff,Ecall HMI LUMINOSITY GREEN MAX,
+,7da,24,31,1,0,0,%,22403A,62403A,ff,Ecall HMI LUMINOSITY GREEN DAY,
+,7da,24,31,1,0,0,%,22403B,62403B,ff,Ecall HMI LUMINOSITY GREEN NIGHT,
+,7da,24,31,1,0,0,%,22403C,62403C,ff,Ecall HMI LUMINOSITY RED MIN,
+,7da,24,31,1,0,0,%,22403D,62403D,ff,Ecall HMI LUMINOSITY RED MAX,
+,7da,24,31,1,0,0,%,22403E,62403E,ff,Ecall HMI LUMINOSITY RED DAY,
+,7da,24,31,1,0,0,%,22403F,62403F,ff,Ecall HMI LUMINOSITY RED NIGHT,
+,7da,24,31,1,0,0,%,224040,624040,ff,Ecall HMI LUMINOSITY BACKLIGHT MIN,
+,7da,24,31,1,0,0,%,224041,624041,ff,Ecall HMI LUMINOSITY BACKLIGHT MAX,
+,7da,24,31,1,0,0,%,224042,624042,ff,Ecall HMI LUMINOSITY BACKLIGHT DEFAULT,
+,7da,24,31,1,0,0,%,224043,624043,ff,HMI_LUMINOSITY_BACKLIGHT_DAY,
+,7da,24,31,1,0,0,s,224044,624044,ff,Ecall T_HYSTERESIS,
+,7da,24,31,1,0,0,,224045,624045,ff,Ecall REMOTE_CALL_BACK_REQUEST,0:False (callback request by sms is not allowed);1:True (callback request by sms is allowed)
+,7da,24,31,1,0,0,,224047,624047,ff,Ecall MSD_REQUEST_BY_SMS,0:FALSE;1:TRUE
+,7da,24,31,1,0,0,,224048,624048,ff,Ecall TEST_MODE_AVAILABLE,0:False (Test Mode NOTavailable);1:True (Test Mode available)
+,7da,24,31,1,0,0,,224050,624050,ff,PPP Reconnection Configuration.ConnectionRetry,
+,7da,32,47,1,0,0,s,224050,624050,ff,PPP Reconnection Configuration.FailureTimeout,
+,7da,48,63,1,0,0,s,224050,624050,ff,PPP Reconnection Configuration.DisconnectionTimeout,
+,7da,64,71,1,0,0,,224050,624050,ff,PPP Reconnection Configuration.RejectionRetry,0:No retry until next ON cycle;1:Retry as PPP sequence timeout
+,7da,24,31,1,0,0,,224051,624051,ff,IVC_Internal_Log_Enabling,0:the IVC will not save the logs in a file;1:the IVC shall append its internal logs in a log file saved at a specific path
+,7da,24,31,1,0,0,,224052,624052,ff,UCDMsgExtendedStorage,0:Deactivated;1:Activated
+,7da,24,31,1,0,0,s,224053,624053,ff,PPPInitdiscTime,
+,7da,24,29,1,0,0,,224054,624054,ff,Default A-IVC time.Year,
+,7da,30,33,1,0,0,Month,224054,624054,ff,Default A-IVC time.Month,
+,7da,34,38,1,0,0,d,224054,624054,ff,Default A-IVC time.Day,
+,7da,39,43,1,0,0,h,224054,624054,ff,Default A-IVC time.Hour,
+,7da,44,49,1,0,0,min,224054,624054,ff,Default A-IVC time.Minute,
+,7da,50,55,1,0,0,s,224054,624054,ff,Default A-IVC time.Seconds,
+,7da,24,31,1,0,0,s,224055,624055,ff,EthResyncGap,
+,7da,24,31,1,0,0,s,224059,624059,ff,DRX notification time,
+,7da,24,39,1,0,0,s,22405D,62405D,ff,PPP reconnection time,
+,7da,24,31,1,0,0,,22405E,62405E,ff,Max SMS treated,
+,7da,24,31,1,0,0,,22405F,62405F,ff,Time Synchro activation status,0:Deactivated;1:Activated
+,7da,24,39,1,0,0,s,224060,624060,ff,UTN Time out,
+,7da,24,39,1,0,0,s,224061,624061,ff,Sync Latch up,
+,7da,24,31,1,0,0,,224062,624062,ff,RNQ Transmission Mode,0:Transmission Mode 1;1:Transmission Mode 2;2:Transmission Mode 3
+,7da,24,55,1,0,0,,224063,624063,1ff,SMS Counter 1,
+,7da,24,31,1,0,0,,224065,624065,ff,MUTE_BY_CAN,0:mute by wire;1:mute by CAN
+,7da,24,31,1,0,0,,224069,624069,ff,SIMULATE_A-IVC_RADIO_MUTE,0:Radio not muted;1:Radio muted
+,7da,24,31,1,0,0,,22406B,62406B,ff,MULTIPROFILE_MANAGEMENT,0:commercial use (ECALL + Services);1:Glonass Union (ECALL only)
+,7da,24,31,1,0,0,,22406E,62406E,ff,ECALL_INPUT_TYPE,0:Renault Configuration;1:Nissan Configuration
+,7da,24,31,1,0,0,,22406F,62406F,ff,ECALL_OUTPUT_TYPE,0:Renault Configuration;1:Nissan Configuration
+,7da,24,31,1,0,0,s,224070,624070,ff,CANCEL_CALL_PUSH_DURATION,
+,7da,24,39,1,0,0,min,224079,624079,ff,StOffDataMaxT2,
+,7da,24,31,1,0,0,,22407C,62407C,ff,CLEAR_DIAG_ECALL,0:No reset requested;1:Reset requested
+,7da,24,39,1,0,0,°,22407E,62407E,ff,A-IVC Mount Angle.MountAngle_X,
+,7da,40,55,1,0,0,°,22407E,62407E,ff,A-IVC Mount Angle.MountAngle_Y,
+,7da,56,71,1,0,0,°,22407E,62407E,ff,A-IVC Mount Angle.MountAngle_Z,
+,7da,24,31,1,0,0,°,224081,624081,ff,SET_ROLLOVER_THRESHOLD_ANGLE,
+,7da,24,31,1,0,0,km/h,224082,624082,ff,SET_VEHICLE_SPEED_LIMIT,
+,7da,24,31,100,0,0,ms,224083,624083,ff,SET_MIN_ROTATION_DETECTED_TIME,
+,7da,24,31,1,0,0,,22408C,62408C,ff,Service activation status (Geofencing),0:De Activated;1:Activated
+,7da,24,31,1,0,0,,22408E,62408E,ff,Detect Stop Infringement For Time Limit,0:De Activated;1:Activated
+,7da,24,39,1,0,0,s,22408F,62408F,ff,Time To Confim Start Infringement For Time Limit,
+,7da,24,39,1,0,0,s,224090,624090,ff,Time To Confirm Stop Infringement For Time Limit,
+,7da,24,31,1,0,0,,224091,624091,ff,Detect Stop Infringement For Speed Limit,0:De Activated;1:Activated
+,7da,24,39,1,0,0,s,224092,624092,ff,Time To Confim Start Infringement For Speed Limit,
+,7da,24,39,1,0,0,s,224093,624093,ff,Time To Confirm Stop Infringement For Speed Limit,
+,7da,24,31,1,0,0,,224094,624094,ff,Detect Stop Infringement For Area Limit,0:De Activated;1:Activated
+,7da,24,39,1,0,0,s,224095,624095,ff,Time To Confim StartInfringement For Area Limit,
+,7da,24,39,1,0,0,s,224096,624096,ff,Time To Confirm Stop Infringement For Area Limit,
+,7da,24,31,1,0,0,,224097,624097,ff,Tow_Service Activation Status,0:Disabled;1:Enabled
+,7da,24,39,1,0,0,mg,224098,624098,ff,Tow_MinVibrationMovDetectAcc,
+,7da,24,39,1,0,0,s,224099,624099,ff,Tow_ParkedDelayConfirmation,
+,7da,24,31,1,0,0,,22409A,62409A,ff,Burglar_Service Activation Status,0:De Activated;1:Activated
+,7da,24,39,100,0,0,ms,22409B,62409B,ff,Burglar_ConfirmationDelay,
+,7da,24,31,1,0,0,,2240A6,6240A6,ff,MQTTsessType,0:Always Connected;1:On demand
+,7da,24,39,1,0,0,s,2240A7,6240A7,ff,MQTTTkeepAlive,
+,7da,24,39,1,0,0,s,2240A8,6240A8,ff,MQTTsessionTimeout,
+,7da,24,31,1,0,0,,2240AA,6240AA,ff,MQTTpayloadCompression,0:Compression disable;1:Compression enable
+,7da,24,31,1,0,0,s,2240AB,6240AB,ff,MQTTRetryCONNECTInterval,
+,7da,24,31,1,0,0,,2240B1,6240B1,ff,VoLTE activation flag,0:voLTE deactivated;1:voLTE activated
+,7da,24,31,1,0,0,°,2240B5,6240B5,ff,GNSS_MIN_ELEVATION,
+,7da,24,39,1,0,0,,2240B6,6240B6,ff,CELLULAR NUMBER OF DATA Rx.Number of datas,
+,7da,24,39,1,0,0,,2240B7,6240B7,ff,CELLULAR NUMBER OF DATA Tx.Number of datas,
+,7da,25,25,1,0,0,,2240B8,6240B8,ff,Conf_Vehicle_WakeUp_timeout.no time/infinite time,
+,7da,26,31,1,0,0,s,2240B8,6240B8,ff,Conf_Vehicle_WakeUp_timeout.Time configuration,
+,7da,24,24,1,0,0,,2240B9,6240B9,ff,Param_Pin_Code_need.byte0.Stop_Engine,0:Code not needed;1:Code needed
+,7da,25,25,1,0,0,,2240B9,6240B9,ff,Param_Pin_Code_need.byte0.Start_Engine,0:Code not needed;1:Code needed
+,7da,26,26,1,0,0,,2240B9,6240B9,ff,Param_Pin_Code_need.byte0.Forbid_Charge,0:Code not needed;1:Code needed
+,7da,27,27,1,0,0,,2240B9,6240B9,ff,Param_Pin_Code_need.byte0.Allow_Charge,0:Code not needed;1:Code needed
+,7da,28,28,1,0,0,,2240B9,6240B9,ff,Param_Pin_Code_need.byte0.Configure_without_Protect_Unprotect,0:Code not needed;1:Code needed
+,7da,29,29,1,0,0,,2240B9,6240B9,ff,Param_Pin_Code_need.byte0.Configure_with_Protect_Unprotect,0:Code not needed;1:Code needed
+,7da,30,30,1,0,0,,2240B9,6240B9,ff,Param_Pin_Code_need.bye0.Unprotect_Vehicle,0:Code not needed;1:Code needed
+,7da,31,31,1,0,0,,2240B9,6240B9,ff,Param_Pin_Code_need.byte0.Protect_Vehicle,0:Code not needed;1:Code needed
+,7da,32,32,1,0,0,,2240B9,6240B9,ff,Param_Pin_Code_need.byte1.Close_Sunroof,0:Code not needed;1:Code needed
+,7da,33,33,1,0,0,,2240B9,6240B9,ff,Param_Pin_Code_need.byte1.Open_Sunroof,0:Code not needed;1:Code needed
+,7da,34,34,1,0,0,,2240B9,6240B9,ff,Param_Pin_Code_need.byte1.Unlock_Trunk,0:Code not needed;1:Code needed
+,7da,35,35,1,0,0,,2240B9,6240B9,ff,Param_Pin_Code_need.byte1.Lock_Trunk,0:Code not needed;1:Code needed
+,7da,36,36,1,0,0,,2240B9,6240B9,ff,Param_Pin_Code_need.byte1.Lock_Doors,0:Code not needed;1:Code needed
+,7da,38,38,1,0,0,,2240B9,6240B9,ff,Param_Pin_Code_need.byte1.Unlock_All_Doors,0:Code not needed;1:Code needed
+,7da,39,39,1,0,0,,2240B9,6240B9,ff,Param_Pin_Code_need.byte1.Double_Start_Engine,0:Code not needed;1:Code needed
+,7da,40,40,1,0,0,,2240B9,6240B9,ff,Param_Pin_Code_need.byte2.Remote_Horn&Light_StopRequest,0:Code not needed;1:Code needed
+,7da,41,41,1,0,0,,2240B9,6240B9,ff,Param_Pin_Code_need.byte2.Start_Horn&Lights,0:Code not needed;1:Code needed
+,7da,42,42,1,0,0,,2240B9,6240B9,ff,Param_Pin_Code_need.byte2.Start_Lights,0:Code not needed;1:Code needed
+,7da,43,43,1,0,0,,2240B9,6240B9,ff,Param_Pin_Code_need.byte2.Start_Horn,0:Code not needed;1:Code needed
+,7da,44,44,1,0,0,,2240B9,6240B9,ff,Param_Pin_Code_need.byte2.Stop_Pre_Conditioning,0:Code not needed;1:Code needed
+,7da,45,45,1,0,0,,2240B9,6240B9,ff,Param_Pin_Code_need.byte2.Start_Pre_Conditioning,0:Code not needed;1:Code needed
+,7da,46,46,1,0,0,,2240B9,6240B9,ff,Param_Pin_Code_need.byte2.Close_Windows,0:Code not needed;1:Code needed
+,7da,47,47,1,0,0,,2240B9,6240B9,ff,Param_Pin_Code_need.byte2.Windows_Open,0:Code not needed;1:Code needed
+,7da,54,54,1,0,0,,2240B9,6240B9,ff,Param_Pin_Code_need.byte3.Stop_Charging,0:Code not needed;1:Code needed
+,7da,55,55,1,0,0,,2240B9,6240B9,ff,Param_Pin_Code_need.byte3.Start_Charging,0:Code not needed;1:Code needed
+,7da,24,24,1,0,0,,2240BA,6240BA,ff,Conf_Customer_Presence_need.byte0.Stop_Engine,0:Presence not needed;1:Presence needed
+,7da,25,25,1,0,0,,2240BA,6240BA,ff,Conf_Customer_Presence_need.byte0.Start_Engine,0:Presence not needed;1:Presence needed
+,7da,32,32,1,0,0,,2240BA,6240BA,ff,Conf_Customer_Presence_need.byte1.Close_Sunroof,0:Presence not needed;1:Presence needed
+,7da,33,33,1,0,0,,2240BA,6240BA,ff,Conf_Customer_Presence_need.byte1.Open_Sunroof,0:Presence not needed;1:Presence needed
+,7da,34,34,1,0,0,,2240BA,6240BA,ff,Conf_Customer_Presence_need.byte1.Unlock_Trunk,0:Presence not needed;1:Presence needed
+,7da,35,35,1,0,0,,2240BA,6240BA,ff,Conf_Customer_Presence_need.byte1.Lock_Trunk,0:Presence not needed;1:Presence needed
+,7da,36,36,1,0,0,,2240BA,6240BA,ff,Conf_Customer_Presence_need.byte1.Lock_Doors,0:Presence not needed;1:Presence needed
+,7da,37,37,1,0,0,,2240BA,6240BA,ff,Conf_Customer_Presence_need.byte1.Unlock_Driver_Door,0:Presence not needed;1:Presence needed
+,7da,38,38,1,0,0,,2240BA,6240BA,ff,Conf_Customer_Presence_need.byte1.Unlock_All_Doors,0:Presence not needed;1:Presence needed
+,7da,39,39,1,0,0,,2240BA,6240BA,ff,Conf_Customer_Presence_need.byte1.Double_Start_Engine,0:Presence not needed;1:Presence needed
+,7da,40,40,1,0,0,,2240BA,6240BA,ff,Conf_Customer_Presence_need.byte2.Remote_Horn&Light_StopRequest,0:Presence not needed;1:Presence needed
+,7da,41,41,1,0,0,,2240BA,6240BA,ff,Conf_Customer_Presence_need.byte2.Start_Horn&Lights,0:Presence not needed;1:Presence needed
+,7da,42,42,1,0,0,,2240BA,6240BA,ff,Conf_Customer_Presence_need.byte2.Start_Lights,0:Presence not needed;1:Presence needed
+,7da,43,43,1,0,0,,2240BA,6240BA,ff,Conf_Customer_Presence_need.byte2.Start_Horn,0:Presence not needed;1:Presence needed
+,7da,44,44,1,0,0,,2240BA,6240BA,ff,Conf_Customer_Presence_need.byte2.Stop_Pre_Conditioning,0:Presence not needed;1:Presence needed
+,7da,45,45,1,0,0,,2240BA,6240BA,ff,Conf_Customer_Presence_need.byte2.Start_Pre_Conditioning,0:Presence not needed;1:Presence needed
+,7da,46,46,1,0,0,,2240BA,6240BA,ff,Conf_Customer_Presence_need.byte2.Close_Windows,0:Presence not needed;1:Presence needed
+,7da,47,47,1,0,0,,2240BA,6240BA,ff,Conf_Customer_Presence_need.byte2.Windows_Open,0:Presence not needed;1:Presence needed
+,7da,54,54,1,0,0,,2240BA,6240BA,ff,Conf_Customer_Presence_need.byte3.Stop_Charging,0:Presence not needed;1:Presence needed
+,7da,55,55,1,0,0,,2240BA,6240BA,ff,Conf_Customer_Presence_need.byte3.Start_Charging,0:Presence not needed;1:Presence needed
+,7da,24,31,1,0,0,min,2240BB,6240BB,ff,Conf_Request_timeout_1.byte0.Protect_Vehicle,
+,7da,32,39,1,0,0,min,2240BB,6240BB,ff,Conf_Request_timeout_1.byte1.Unprotect_Vehicle,
+,7da,40,47,1,0,0,min,2240BB,6240BB,ff,Conf_Request_timeout_1.byte2.Configure_with_protect_unprotect,
+,7da,48,55,1,0,0,min,2240BB,6240BB,ff,Conf_Request_timeout_1.byte3.Configure_without_protect_unprotect,
+,7da,56,63,1,0,0,min,2240BB,6240BB,ff,Conf_Request_timeout_1.byte4.Allow_Charge,
+,7da,64,71,1,0,0,min,2240BB,6240BB,ff,Conf_Request_timeout_1.byte5.Forbid_Charge,
+,7da,72,79,1,0,0,min,2240BB,6240BB,ff,Conf_Request_timeout_1.byte6.Start_Engine,
+,7da,80,87,1,0,0,min,2240BB,6240BB,ff,Conf_Request_timeout_1.byte7.Stop_Engine,
+,7da,88,95,1,0,0,min,2240BB,6240BB,ff,Conf_Request_timeout_1.byte8.Double_Start_Engine,
+,7da,96,103,1,0,0,min,2240BB,6240BB,ff,Conf_Request_timeout_1.byte9.Unlock_All_Doors,
+,7da,104,111,1,0,0,min,2240BB,6240BB,ff,Conf_Request_timeout_1.byte10.Unlock_Driver_Door,
+,7da,112,119,1,0,0,min,2240BB,6240BB,ff,Conf_Request_timeout_1.byte11.Lock_Doors,
+,7da,120,127,1,0,0,min,2240BB,6240BB,ff,Conf_Request_timeout_1.byte12.Lock_Trunk,
+,7da,128,135,1,0,0,min,2240BB,6240BB,ff,Conf_Request_timeout_1.byte13.Unlock_Trunk,
+,7da,136,143,1,0,0,min,2240BB,6240BB,ff,Conf_Request_timeout_1.byte14.Open_Sunroof,
+,7da,144,151,1,0,0,min,2240BB,6240BB,ff,Conf_Request_timeout_1.byte15.Close_Sunroof,
+,7da,152,159,1,0,0,min,2240BB,6240BB,ff,Conf_Request_timeout_1.byte16.Windows_Open,
+,7da,160,167,1,0,0,min,2240BB,6240BB,ff,Conf_Request_timeout_1.byte17.Close_Windows,
+,7da,168,175,1,0,0,min,2240BB,6240BB,ff,Conf_Request_timeout_1.byte18.Start_Pre_conditioning,
+,7da,176,183,1,0,0,min,2240BB,6240BB,ff,Conf_Request_timeout_1.byte19.Stop_Pre_conditioning,
+,7da,184,191,1,0,0,min,2240BB,6240BB,ff,Conf_Request_timeout_1.byte20.Start_Horn,
+,7da,192,199,1,0,0,min,2240BB,6240BB,ff,Conf_Request_timeout_1.byte21.Start_Lights,
+,7da,200,207,1,0,0,min,2240BB,6240BB,ff,Conf_Request_timeout_1.byte22.Start_Horn&Lights,
+,7da,208,215,1,0,0,min,2240BB,6240BB,ff,Conf_Request_timeout_1.byte23.Remote_Horn&Light_Stop Request,
+,7da,216,223,1,0,0,min,2240BB,6240BB,ff,Conf_Request_timeout_1.byte24.Start_Charging,
+,7da,224,231,1,0,0,min,2240BB,6240BB,ff,Conf_Request_timeout_1.byte25.Stop_Charging,
+,7da,24,24,1,0,0,,2240BC,6240BC,ff,Conf_Remote_function_inhibited_onboard.byte0.Stop_Engine,0:not Inhibited on board;1:inhibited on board
+,7da,25,25,1,0,0,,2240BC,6240BC,ff,Conf_Remote_function_inhibited_onboard.byte0.Start_Engine,0:not Inhibited on board;1:inhibited on board
+,7da,32,32,1,0,0,,2240BC,6240BC,ff,Conf_Remote_function_inhibited_onboard.byte1.Close_Sunroof,0:not Inhibited on board;1:inhibited on board
+,7da,33,33,1,0,0,,2240BC,6240BC,ff,Conf_Remote_function_inhibited_onboard.byte1.Open_Sunroof,0:not Inhibited on board;1:inhibited on board
+,7da,34,34,1,0,0,,2240BC,6240BC,ff,Conf_Remote_function_inhibited_onboard.byte1.Unlock_Trunk,0:not Inhibited on board;1:inhibited on board
+,7da,35,35,1,0,0,,2240BC,6240BC,ff,Conf_Remote_function_inhibited_onboard.byte1.Lock_Trunk,0:not Inhibited on board;1:inhibited on board
+,7da,36,36,1,0,0,,2240BC,6240BC,ff,Conf_Remote_function_inhibited_onboard.byte1.Lock_Doors,0:not Inhibited on board;1:inhibited on board
+,7da,37,37,1,0,0,,2240BC,6240BC,ff,Conf_Remote_function_inhibited_onboard.byte1.Unlock_Driver_Door,0:not Inhibited on board;1:inhibited on board
+,7da,38,38,1,0,0,,2240BC,6240BC,ff,Conf_Remote_function_inhibited_onboard.byte1.Unlock_All_Doors,0:not Inhibited on board;1:inhibited on board
+,7da,39,39,1,0,0,,2240BC,6240BC,ff,Conf_Remote_function_inhibited_onboard.byte1.Double_Start_Engine,0:not Inhibited on board;1:inhibited on board
+,7da,40,40,1,0,0,,2240BC,6240BC,ff,Conf_Remote_function_inhibited_onboard.byte2.Remote_Horn&Light_StopRequest,0:not Inhibited on board;1:inhibited on board
+,7da,41,41,1,0,0,,2240BC,6240BC,ff,Conf_Remote_function_inhibited_onboard.byte2.Start_Horn&Lights,0:not Inhibited on board;1:inhibited on board
+,7da,42,42,1,0,0,,2240BC,6240BC,ff,Conf_Remote_function_inhibited_onboard.byte2.Start_Lights,0:not Inhibited on board;1:inhibited on board
+,7da,43,43,1,0,0,,2240BC,6240BC,ff,Conf_Remote_function_inhibited_onboard.byte2.Start_Horn,0:not Inhibited on board;1:inhibited on board
+,7da,44,44,1,0,0,,2240BC,6240BC,ff,Conf_Remote_function_inhibited_onboard.byte2.Stop_Pre_Conditioning,0:not Inhibited on board;1:inhibited on board
+,7da,45,45,1,0,0,,2240BC,6240BC,ff,Conf_Remote_function_inhibited_onboard.byte2.Start_Pre_Conditioning,0:not Inhibited on board;1:inhibited on board
+,7da,46,46,1,0,0,,2240BC,6240BC,ff,Conf_Remote_function_inhibited_onboard.byte2.Close_Windows,0:not Inhibited on board;1:inhibited on board
+,7da,47,47,1,0,0,,2240BC,6240BC,ff,Conf_Remote_function_inhibited_onboard.byte2.Windows_Open,0:not Inhibited on board;1:inhibited on board
+,7da,54,54,1,0,0,,2240BC,6240BC,ff,Conf_Remote_function_inhibited_onboard.byte3.Stop_Charging,0:not Inhibited on board;1:inhibited on board
+,7da,55,55,1,0,0,,2240BC,6240BC,ff,Conf_Remote_function_inhibited_onboard.byte3.Start_Charging,0:not Inhibited on board;1:inhibited on board
+,7da,24,27,1,0,0,,2240BD,6240BD,ff,Conf_Cipher_secured_retry.byte0.Unprotect_Vehicle,
+,7da,28,31,1,0,0,,2240BD,6240BD,ff,Conf_Cipher_secured_retry.byte0.Protect_Vehicle,
+,7da,32,35,1,0,0,,2240BD,6240BD,ff,Conf_Cipher_secured_retry.byte1.Configure_without_protect_unprotect,
+,7da,36,39,1,0,0,,2240BD,6240BD,ff,Conf_Cipher_secured_retry.byte1.Configure_with_protect_unprotect,
+,7da,40,43,1,0,0,,2240BD,6240BD,ff,Conf_Cipher_secured_retry.byte2.Forbid_Charge,
+,7da,44,47,1,0,0,,2240BD,6240BD,ff,Conf_Cipher_secured_retry.byte2.Allow_Charge,
+,7da,48,51,1,0,0,,2240BD,6240BD,ff,Conf_Cipher_secured_retry.byte3.Stop_Engine,
+,7da,52,55,1,0,0,,2240BD,6240BD,ff,Conf_Cipher_secured_retry.byte3.Start_Engine,
+,7da,56,59,1,0,0,,2240BD,6240BD,ff,Conf_Cipher_secured_retry.byte4.Unlock_All_Doors,
+,7da,60,63,1,0,0,,2240BD,6240BD,ff,Conf_Cipher_secured_retry.byte4.Double_Start_Engine,
+,7da,64,67,1,0,0,,2240BD,6240BD,ff,Conf_Cipher_secured_retry.byte5.Lock_Doors,
+,7da,68,71,1,0,0,,2240BD,6240BD,ff,Conf_Cipher_secured_retry.byte5.Unlock_Driver_Door,
+,7da,72,75,1,0,0,,2240BD,6240BD,ff,Conf_Cipher_secured_retry.byte6.Unlock_Trunk,
+,7da,76,79,1,0,0,,2240BD,6240BD,ff,Conf_Cipher_secured_retry.byte6.Lock_Trunk,
+,7da,80,83,1,0,0,,2240BD,6240BD,ff,Conf_Cipher_secured_retry.byte7.Close_Sunroof,
+,7da,84,87,1,0,0,,2240BD,6240BD,ff,Conf_Cipher_secured_retry.byte7.Open_Sunroof,
+,7da,88,91,1,0,0,,2240BD,6240BD,ff,Conf_Cipher_secured_retry.byte8.Close_Windows,
+,7da,92,95,1,0,0,,2240BD,6240BD,ff,Conf_Cipher_secured_retry.byte8.Windows_Open,
+,7da,96,99,1,0,0,,2240BD,6240BD,ff,Conf_Cipher_secured_retry.byte9.Stop_Pre_conditioning,
+,7da,100,103,1,0,0,,2240BD,6240BD,ff,Conf_Cipher_secured_retry.byte9.Start_Pre_conditioning,
+,7da,104,107,1,0,0,,2240BD,6240BD,ff,Conf_Cipher_secured_retry.byte10.Start_Lights,
+,7da,108,111,1,0,0,,2240BD,6240BD,ff,Conf_Cipher_secured_retry.byte10.Start_Horn,
+,7da,112,115,1,0,0,,2240BD,6240BD,ff,Conf_Cipher_secured_retry.byte11.Remote_Horn&Light_StopRequest,
+,7da,116,119,1,0,0,,2240BD,6240BD,ff,Conf_Cipher_secured_retry.byte11.Start_Horn&Lights,
+,7da,120,123,1,0,0,,2240BD,6240BD,ff,Conf_Cipher_secured_retry.byte12.Stop_Charging,
+,7da,124,127,1,0,0,,2240BD,6240BD,ff,Conf_Cipher_secured_retry.byte12.Start_Charging,
+,7da,24,31,1,0,0,s,2240BE,6240BE,ff,Conf_Request_comm_timeout.byte0.Protect_Vehicle,
+,7da,32,39,1,0,0,s,2240BE,6240BE,ff,Conf_Request_comm_timeout.byte1.Unprotect_Vehicle,
+,7da,40,47,1,0,0,s,2240BE,6240BE,ff,Conf_Request_comm_timeout.byte2.Configure_with_protect_unprotect,
+,7da,48,55,1,0,0,s,2240BE,6240BE,ff,Conf_Request_comm_timeout.byte3.Configure_without_protect_unprotect,
+,7da,56,63,1,0,0,s,2240BE,6240BE,ff,Conf_Request_comm_timeout.byte4.Allow_Charge,
+,7da,64,71,1,0,0,s,2240BE,6240BE,ff,Conf_Request_comm_timeout.byte5.Forbid_Charge,
+,7da,72,79,1,0,0,s,2240BE,6240BE,ff,Conf_Request_comm_timeout.byte6.Start_Engine,
+,7da,80,87,1,0,0,s,2240BE,6240BE,ff,Conf_Request_comm_timeout.byte7.Stop_Engine,
+,7da,88,95,1,0,0,s,2240BE,6240BE,ff,Conf_Request_comm_timeout.byte8.Double_Start_Engine,
+,7da,96,103,1,0,0,s,2240BE,6240BE,ff,Conf_Request_comm_timeout.byte9.Unlock_All_Doors,
+,7da,104,111,1,0,0,s,2240BE,6240BE,ff,Conf_Request_comm_timeout.byte10.Unlock_Driver_Door,
+,7da,112,119,1,0,0,s,2240BE,6240BE,ff,Conf_Request_comm_timeout.byte11.Lock_Doors,
+,7da,120,127,1,0,0,s,2240BE,6240BE,ff,Conf_Request_comm_timeout.byte12.Lock_Trunk,
+,7da,128,135,1,0,0,s,2240BE,6240BE,ff,Conf_Request_comm_timeout.byte13.Unlock_Trunk,
+,7da,136,143,1,0,0,s,2240BE,6240BE,ff,Conf_Request_comm_timeout.byte14.Open_Sunroof,
+,7da,144,151,1,0,0,s,2240BE,6240BE,ff,Conf_Request_comm_timeout.byte15.Close_Sunroof,
+,7da,152,159,1,0,0,s,2240BE,6240BE,ff,Conf_Request_comm_timeout.byte16.Windows_Open,
+,7da,160,167,1,0,0,s,2240BE,6240BE,ff,Conf_Request_comm_timeout.byte17.Close_Windows,
+,7da,168,175,1,0,0,s,2240BE,6240BE,ff,Conf_Request_comm_timeout.byte18.Start_Pre_conditioning,
+,7da,176,183,1,0,0,s,2240BE,6240BE,ff,Conf_Request_comm_timeout.byte19.Stop_Pre_conditioning,
+,7da,184,191,1,0,0,s,2240BE,6240BE,ff,Conf_Request_comm_timeout.byte20.Start_Horn,
+,7da,192,199,1,0,0,s,2240BE,6240BE,ff,Conf_Request_comm_timeout.byte21.Start_Lights,
+,7da,200,207,1,0,0,s,2240BE,6240BE,ff,Conf_Request_comm_timeout.byte22.Start_Horn&Lights,
+,7da,208,215,1,0,0,s,2240BE,6240BE,ff,Conf_Request_comm_timeout.byte23.Remote_Horn&Light_StopRequest,
+,7da,216,223,1,0,0,s,2240BE,6240BE,ff,Conf_Request_comm_timeout.byte24.Start_Charging,
+,7da,224,231,1,0,0,s,2240BE,6240BE,ff,Conf_Request_comm_timeout.byte25.Stop_Charging,
+,7da,24,31,1,0,0,s,2240BF,6240BF,ff,Conf_Cipher_secured_comm_timeout.byte0.Protect_Vehicle,
+,7da,32,39,1,0,0,s,2240BF,6240BF,ff,Conf_Cipher_secured_comm_timeout.byte1.Unprotect_Vehicle,
+,7da,40,47,1,0,0,s,2240BF,6240BF,ff,Conf_Cipher_secured_comm_timeout.byte2.Configure_with_protect_unprotect,
+,7da,48,55,1,0,0,s,2240BF,6240BF,ff,Conf_Cipher_secured_comm_timeout.byte3.Configure_without_protect_unprotect,
+,7da,56,63,1,0,0,s,2240BF,6240BF,ff,Conf_Cipher_secured_comm_timeout.byte4.Allow_Charge,
+,7da,64,71,1,0,0,s,2240BF,6240BF,ff,Conf_Cipher_secured_comm_timeout.byte5.Forbid_Charge,
+,7da,72,79,1,0,0,s,2240BF,6240BF,ff,Conf_Cipher_secured_comm_timeout.byte6.Start_Engine,
+,7da,80,87,1,0,0,s,2240BF,6240BF,ff,Conf_Cipher_secured_comm_timeout.byte7.Stop_Engine,
+,7da,88,95,1,0,0,s,2240BF,6240BF,ff,Conf_Cipher_secured_comm_timeout.byte8.Double_Start_Engine,
+,7da,96,103,1,0,0,s,2240BF,6240BF,ff,Conf_Cipher_secured_comm_timeout.byte9.Unlock_All_Doors,
+,7da,104,111,1,0,0,s,2240BF,6240BF,ff,Conf_Cipher_secured_comm_timeout.byte10.Unlock_Driver_Door,
+,7da,112,119,1,0,0,s,2240BF,6240BF,ff,Conf_Cipher_secured_comm_timeout.byte11.Lock_Doors,
+,7da,120,127,1,0,0,s,2240BF,6240BF,ff,Conf_Cipher_secured_comm_timeout.byte12.Lock_Trunk,
+,7da,128,135,1,0,0,s,2240BF,6240BF,ff,Conf_Cipher_secured_comm_timeout.byte13.Unlock_Trunk,
+,7da,136,143,1,0,0,s,2240BF,6240BF,ff,Conf_Cipher_secured_comm_timeout.byte14.Open_Sunroof,
+,7da,144,151,1,0,0,s,2240BF,6240BF,ff,Conf_Cipher_secured_comm_timeout.byte15.Close_Sunroof,
+,7da,152,159,1,0,0,s,2240BF,6240BF,ff,Conf_Cipher_secured_comm_timeout.byte16.Windows_Open,
+,7da,160,167,1,0,0,s,2240BF,6240BF,ff,Conf_Cipher_secured_comm_timeout.byte17.Close_Windows,
+,7da,168,175,1,0,0,s,2240BF,6240BF,ff,Conf_Cipher_secured_comm_timeout.byte18.Start_Pre_conditioning,
+,7da,176,183,1,0,0,s,2240BF,6240BF,ff,Conf_Cipher_secured_comm_timeout.byte19.Stop_Pre_conditioning,
+,7da,184,191,1,0,0,s,2240BF,6240BF,ff,Conf_Cipher_secured_comm_timeout.byte20.Start_Horn,
+,7da,192,199,1,0,0,s,2240BF,6240BF,ff,Conf_Cipher_secured_comm_timeout.byte21.Start_Lights,
+,7da,200,207,1,0,0,s,2240BF,6240BF,ff,Conf_Cipher_secured_comm_timeout.byte22.Start_Horn&Lights,
+,7da,208,215,1,0,0,s,2240BF,6240BF,ff,Conf_Cipher_secured_comm_timeout.byte23.Remote_Horn&Light_StopRequest,
+,7da,216,223,1,0,0,s,2240BF,6240BF,ff,Conf_Cipher_secured_comm_timeout.byte24.Start_Charging,
+,7da,224,231,1,0,0,s,2240BF,6240BF,ff,Conf_Cipher_secured_comm_timeout.byte25.Stop_Charging,
+,7da,24,527,1,0,0,,2240C2,6240C2,2ff,APN3 parameters Profile 1.APN3,
+,7da,528,783,1,0,0,,2240C2,6240C2,2ff,APN3 parameters Profile 1.APN3UID,
+,7da,784,1039,1,0,0,,2240C2,6240C2,2ff,APN3 parameters Profile 1.APN3PWD,
+,7da,24,527,1,0,0,,2240C4,6240C4,2ff,APN5 parameters Profile 1.APN5,
+,7da,528,783,1,0,0,,2240C4,6240C4,2ff,APN5 parameters Profile 1.APN5UID,
+,7da,784,1039,1,0,0,,2240C4,6240C4,2ff,APN5 parameters Profile 1.APN5PWD,
+,7da,24,527,1,0,0,,2240C5,6240C5,2ff,APN6 parameters Profile 1.APN6,
+,7da,528,783,1,0,0,,2240C5,6240C5,2ff,APN6 parameters Profile 1.APN6UID,
+,7da,784,1039,1,0,0,,2240C5,6240C5,2ff,APN6 parameters Profile 1.APN6PWD,
+,7da,24,527,1,0,0,,2240C6,6240C6,2ff,APN7 parameters Profile 1.APN7,
+,7da,528,783,1,0,0,,2240C6,6240C6,2ff,APN7 parameters Profile 1.APN7UID,
+,7da,784,1039,1,0,0,,2240C6,6240C6,2ff,APN7 parameters Profile 1.APN7PWD,
+,7da,24,527,1,0,0,,2240C7,6240C7,2ff,APN8 parameters Profile 1.APN8,
+,7da,528,783,1,0,0,,2240C7,6240C7,2ff,APN8 parameters Profile 1.APN8UID,
+,7da,784,1039,1,0,0,,2240C7,6240C7,2ff,APN8 parameters Profile 1.APN8PWD,
+,7da,24,71,1,0,0,,2240C8,6240C8,2ff,HPLMN profile 2,
+,7da,24,279,1,0,0,,2240C9,6240C9,2ff,SIM PIN Code Profile 2,
+,7da,24,31,1,0,0,,2240CA,6240CA,ff,SIM PIN Used Profile 2,0:Deactivated;1:Activated
+,7da,24,527,1,0,0,,2240CB,6240CB,2ff,APN1 parameters Profile 2.APN1,
+,7da,528,783,1,0,0,,2240CB,6240CB,2ff,APN1 parameters Profile 2.APN1UID,
+,7da,784,1039,1,0,0,,2240CB,6240CB,2ff,APN1 parameters Profile 2.APN1PWD,
+,7da,24,527,1,0,0,,2240CC,6240CC,2ff,APN3 parameters Profile 2.APN3,
+,7da,528,783,1,0,0,,2240CC,6240CC,2ff,APN3 parameters Profile 2.APN3UID,
+,7da,784,1039,1,0,0,,2240CC,6240CC,2ff,APN3 parameters Profile 2.APN3PWD,
+,7da,24,527,1,0,0,,2240CD,6240CD,2ff,APN5 parameters Profile 2.APN5,
+,7da,528,783,1,0,0,,2240CD,6240CD,2ff,APN5 parameters Profile 2.APN5UID,
+,7da,784,1039,1,0,0,,2240CD,6240CD,2ff,APN5 parameters Profile 2.APN5PWD,
+,7da,24,527,1,0,0,,2240CE,6240CE,2ff,APN6 parameters Profile 2.APN6,
+,7da,528,783,1,0,0,,2240CE,6240CE,2ff,APN6 parameters Profile 2.APN6UID,
+,7da,784,1039,1,0,0,,2240CE,6240CE,2ff,APN6 parameters Profile 2.APN6PWD,
+,7da,24,527,1,0,0,,2240CF,6240CF,2ff,APN7 parameters Profile 2.APN7,
+,7da,528,783,1,0,0,,2240CF,6240CF,2ff,APN7 parameters Profile 2.APN7UID,
+,7da,784,1039,1,0,0,,2240CF,6240CF,2ff,APN7 parameters Profile 2.APN7PWD,
+,7da,24,527,1,0,0,,2240D0,6240D0,2ff,APN8 parameters Profile 2.APN8,
+,7da,528,783,1,0,0,,2240D0,6240D0,4ff,APN8 parameters Profile 2.APN8UID,
+,7da,784,1039,1,0,0,,2240D0,6240D0,2ff,APN8 parameters Profile 2.APN8PWD,
+,7da,24,31,1,0,0,,2240E0,6240E0,ff,Radio Wave RF,0:Radio wave RF OFF;1:Radio wave RF ON
+,7da,24,279,1,0,0,,2240E7,6240E7,2ff,MQTTServerPort,
+,7da,24,31,1,0,0,,2240EC,6240EC,ff,DRX to Off Notification,0:Deactivated;1:Activated
+,7da,24,31,1,0,0,s,2240ED,6240ED,ff,StOffSmsMaxT,
+,7da,24,39,1,0,0,s,2240EF,6240EF,ff,StOffDataMaxT,
+,7da,24,31,1,0,0,d,2240F0,6240F0,ff,TowDeactivateTime,
+,7da,24,31,1,0,0,s,2240F1,6240F1,ff,Burglar_Absence_ConfirmationDelay,
+,7da,24,31,1,0,0,,2240F4,6240F4,ff,DRXactStatus,0:Deactivated;1:Activated
+,7da,24,31,1,0,0,km/h,2240F6,6240F6,ff,Speed_Threshold,
+,7da,24,39,1,0,0,m,2240F7,6240F7,ff,Distance_threshold,
+,7da,24,31,1,0,0,,2240F8,6240F8,ff,Ecall crash detected conf,0:Inactive;1:Active
+,7da,24,31,1,0,0,,2240F9,6240F9,ff,Ecall internal detection conf,0:Inactive;1:Active
+,7da,24,31,1,0,0,,2240FB,6240FB,ff,IP address - APN3.status,0:IP address not available;1:IPV4 address available;2:IPV6 address available
+,7da,32,159,1,0,0,,2240FB,6240FB,4ff,IP address - APN3.address,
+,7da,24,31,1,0,0,,2240FE,6240FE,ff,Powertype,0:ICE;1:EV;2:HEV;3:PHEV
+,7da,24,31,1,0,0,,2240FF,6240FF,ff,XCALL - Destination_address,1:A_Vnext;2:Call_center
+,7da,24,279,1,0,0,,224100,624100,2ff,Xcall - Offboard_server_number,
+,7da,24,287,1,0,0,,224101,624101,2ff,Xcall - Call_center_directory,
+,7da,24,183,1,0,0,,224102,624102,2ff,Xcall - Operator Service Primary (w/DTMF),
+,7da,24,183,1,0,0,,224103,624103,2ff,Xcall - Operator Service Secondary (w/DTMF),
+,7da,24,183,1,0,0,,224104,624104,2ff,Xcall - Operator Service voice-only (no DTMF),
+,7da,24,279,1,0,0,,22410D,62410D,2ff,Ecall Private - Ecall_number,
+,7da,24,31,1,0,0,s,224117,624117,ff,Ecall Private - Enable_cancelation_timer,
+,7da,24,31,1,0,0,,224119,624119,ff,Ecall Private - Audio_Output,0:Dedicated speaker;1:Multimedia speaker
+,7da,24,279,1,0,0,,22411A,62411A,2ff,ACN - acn_call_number,
+,7da,24,39,1,0,0,ms,22411B,62411B,ff,ACN - acn_response_time,
+,7da,24,279,1,0,0,,22411C,62411C,2ff,AACN - aacn_call_number,
+,7da,24,39,100,0,0,ms,22411E,62411E,ff,AACN - aacn_response_time,
+,7da,24,31,1,0,0,,22411F,62411F,ff,User_Authtentication - Number_wrong_Pin_Retry,
+,7da,24,31,1,0,0,s,224121,624121,ff,User_Authtentication - Timeout4,
+,7da,24,31,1,0,0,s,224122,624122,ff,User_Authtentication - Timeout6,
+,7da,24,31,1,0,0,s,224123,624123,ff,User_Authtentication - Timeout9,
+,7da,24,31,1,0,0,min,224125,624125,ff,User_Authtentication - Timeout_SRP_A-IVC,
+,7da,24,31,1,0,0,,224126,624126,ff,IVC Basic Service - MQTT_DownloadTopicArray,
+,7da,24,31,1,0,0,,224127,624127,ff,IVC Basic Service - MQTT_UploadTopicArray,
+,7da,24,279,1,0,0,,224128,624128,2ff,IVC Basic Service - MQTTUsernameConfig,
+,7da,24,279,1,0,0,,224129,624129,2ff,IVC Basic Service - MQTTPasswordConfig,
+,7da,24,47,1,0,0,s,22412D,62412D,ff,Remote DIAG - T_ECU_QUESTIONING,
+,7da,24,39,1,0,0,,22412E,62412E,ff,RNQ - Data Upload Frequency,
+,7da,24,31,1,0,0,,224130,624130,ff,IVC Basic Service - Brandswitch,0:Renault;1:Nissan;2:Infinity;3:Mitsubishi
+,7da,24,31,1,0,0,,224131,624131,ff,Wifi Hotspot- Activation status,0:Deactivated;1:Activated
+,7da,24,31,1,0,0,,224132,624132,ff,Wifi hotspot available network,0:ALL;1:4G;2:3G
+,7da,24,39,1,0,0,ms,224133,624133,ff,Remote Actuator - Request_Duration.Byte0-1: Door_Lock_request_duration,
+,7da,40,55,1,0,0,ms,224133,624133,ff,Remote Actuator - Request_Duration.Byte2-3: Horn_LIGHT_request_duration,
+,7da,56,71,1,0,0,ms,224133,624133,ff,Remote Actuator - Request_Duration.Byte4-5: RES_request_duration,
+,7da,72,87,1,0,0,ms,224133,624133,ff,Remote Actuator - Request_Duration.Byte6-7: Charge_request_duration,
+,7da,88,103,1,0,0,ms,224133,624133,ff,Remote Actuator - Request_Duration.Byte8-9: PriAirConditioner_request_duration,
+,7da,104,119,1,0,0,ms,224133,624133,ff,Remote Actuator - Request_Duration.Byte10-11: Battery_Inhibitor_request_duration,
+,7da,24,31,1,0,0,,224134,624134,ff,RNQ transmission Level,0:None;1:Full;2:Partial
+,7da,24,31,1,0,0,,224135,624135,ff,Reg Ecall Audio Output,0:Dedicated Speaker;1:Relay Control
+,7da,24,31,1,0,0,h,224136,624136,ff,MSD_HISTORIC_TIMEOUT,
+,7da,24,39,1,0,0,ms,224137,624137,ff,Inter_Request,
+,7da,24,31,0.1,0,1,V,224138,624138,ff,VEH_CHARGER_THRESHOLD,
+,7da,24,31,1,0,0,,224139,624139,ff,Xcall Activation Status.Ccall,0:Deactivated;1:Activated
+,7da,32,39,1,0,0,,224139,624139,ff,Xcall Activation Status.Bcall,0:Deactivated;1:Bcall Activated
+,7da,40,47,1,0,0,,224139,624139,ff,Xcall Activation Status.Bcall_Diag status,0:Deactivated;1:Activated
+,7da,48,55,1,0,0,,224139,624139,ff,Xcall Activation Status.Hcall,0:Deactivated;1:Activated
+,7da,24,279,1,0,0,,22413A,62413A,2ff,Xcall - Ccall_Number,
+,7da,24,279,1,0,0,,22413B,62413B,2ff,Xcall - Bcall_Number,
+,7da,24,279,1,0,0,,22413C,62413C,2ff,Xcall - Hcall_Number,
+,7da,24,31,1,0,0,s,22413D,62413D,ff,T_before_calling,
+,7da,24,31,1,0,0,,22413E,62413E,ff,RDIAG Activation Status,0:RDaig Deactivated;1:RDaig activated
+,7da,24,31,1,0,0,s,224141,624141,ff,MQTTConnectionTimeOut,
+,7da,24,31,1,0,0,s,224142,624142,ff,MQTTSubscriptionTimeOut,
+,7da,24,31,1,0,0,s,224144,624144,ff,EVCAN TimeOut,
+,7da,24,31,1,0,0,,224147,624147,ff,Tx_Mode_Configuration,0:MQTT+SMS;1:MQTT
+,7da,24,151,1,0,0,,224148,624148,2ff,XCALL - SMS FALLBACK NUMBER,
+,7da,24,31,1,0,0,°,224149,624149,ff,SET_END_POSITION_THRESHOLD_ANGLE,
+,7da,24,31,100,0,0,ms,22414A,62414A,ff,SET_MIN_END_POSITION_DETECTED_TIME,
+,7da,24,31,1,0,0,,22414B,62414B,ff,RNQ Service Activation Status,0:Deactivated;1:Activated
+,7da,24,31,1,0,0,,22414C,62414C,ff,Geofencing - UseLegacyMPDT,0:Use New MPDT Specification;1:Use Legacy MPDT Message
+,7da,24,31,1,0,0,,22414D,62414D,ff,UCD Activation status,0:Deactivated;1:Activated
+,7da,24,39,1,0,0,s,22414E,62414E,ff,OffToDrxTimeout,
+,7da,24,31,1,0,0,s,224150,624150,ff,Priv Ecall T LONG PUSH,
+,7da,24,31,1,0,0,s,224151,624151,ff,Priv ECALL - CANCEL_CALL_PUSH_DURATION,
+,7da,24,31,0.1,0,1,,224152,624152,ff,OffsetCorrectionForAreaLimit,
+,7da,24,31,0.01,0,2,,224153,624153,ff,OffsetCorrectionForSpeedLimit,
+,7da,24,31,1,0,0,,224154,624154,ff,NumNotifByAccCycleForAreaLimit,
+,7da,24,31,1,0,0,,224155,624155,ff,NumNotifByAccCycleForSpeedLimit,
+,7da,24,31,1,0,0,,224156,624156,ff,NumNotifByAccCycleForTimeLimit,
+,7da,24,31,1,0,0,,224157,624157,ff,EPMC Activation,0:Deactivated;1:Activated
+,7da,24,31,1,0,0,Wh,224158,624158,ff,InitEPMCBudget,
+,7da,24,31,0.1,0,1,Wh,224159,624159,ff,PwRemote,
+,7da,24,31,0.1,0,1,Wh,22415A,62415A,4ff,PwFOTA,
+,7da,24,31,1,0,0,mA,22415B,62415B,ff,PwDRX,
+,7da,24,31,0.01,0,2,Wh,22415C,62415C,ff,PwMQTT,
+,7da,24,31,1,0,0,Wh,22415D,62415D,ff,ThresholdWarningUser,
+,7da,24,31,1,0,0,Wh,22415E,62415E,ff,ThresholdLimit,
+,7da,24,39,0.1,0,1,Wh,22415F,62415F,ff,ThresholdMQTT,
+,7da,24,31,1,0,0,,224160,624160,ff,retry_number_X_CALL,
+,7da,24,31,1,0,0,,224161,624161,ff,retry_number_E_CALL,
+,7da,24,31,1,0,0,,224162,624162,ff,Cloud_Privacy_Mode,0:Deactivated;1:Activated
+,7da,24,31,1,0,0,,224163,624163,4ff,FOTA_Enable_Disable,0:FOTA OFF;255:FOTA ON
+,7da,24,31,1,0,0,,224165,624165,ff,LogConfiguration,0:OFF;1:ON
+,7da,24,31,10,0,0,ms,224166,624166,ff,Timer_CCS_Lock_Unlock_cmd,
+,7da,24,39,1,0,0,s,22416A,62416A,ff,TLS_EXPBackOffStartDelay,
+,7da,24,39,1,0,0,,22416C,62416C,ff,PORT,
+,7da,24,31,1,0,0,,224173,624173,ff,ACN_AD call Activation Status,0:Deactivated;1:Activated
+,7da,24,279,1,0,0,,224174,624174,2ff,ACN_AD call number,
+,7da,24,31,1,0,0,s,224175,624175,ff,Ecall_Priv Ring Call Back Timer,
+,7da,24,31,1,0,0,,224176,624176,ff,Plug In Reminder Activation Status,0:Deactivated;1:Activated
+,7da,24,31,1,0,0,,224177,624177,ff,Remote Blocking Charging Activation Status,0:deactivated;1:activated
+,7da,24,31,1,0,0,,224178,624178,ff,IMS Activation,0:Deactivated;1:activated
+,7da,24,31,1,0,0,,224179,624179,ff,SMS over IP Activation,0:Deactivated;1:Activated
+,7da,24,55,1,0,0,,22417A,62417A,1ff,SMS Counter 2,
+,7da,24,55,1,0,0,,22417B,62417B,1ff,SMS Counter 3,
+,7da,24,55,1,0,0,,22417C,62417C,1ff,SMS Counter 4,
+,7da,24,55,1,0,0,,22417D,62417D,1ff,SMS Counter 5,
+,7da,24,39,1,0,0,s,22417E,62417E,ff,OffToDrxTimeoutBase,
+,7da,24,31,0.1,0,1,,22417F,62417F,ff,OffToDrxTimeoutMultiplier,
+,7da,24,31,1,0,0,h,224180,624180,ff,OffToDrxTimeoutMax,
+,7da,24,39,1,0,0,,224181,624181,ff,OffToDrxMaxRetries,
+,7da,24,39,1,0,0,min,224182,624182,ff,Ecall_Priv_call_back Timeout,
+,7da,24,31,1,0,0,,224184,624184,ff,SMSenActStatus,0:Deactivated;1:Activated
+,7da,24,39,1,0,0,s,224187,624187,ff,PAGlobalRetryStrategyTimer,
+,7da,24,31,1,0,0,,224190,624190,ff,Secured Communication SGW,0:Remote Order over CAN ciphered channel to <BCM/HFM>;1:Remote Order over Ethernet SOMEIP to <SGW>
+,7da,24,31,1,0,0,,224191,624191,ff,HARDWIRE_LINK_VERSION,0:Version 0 of hardwire link;1:Version 1 of hardwire link
+,7da,24,31,1,0,0,d,224193,624193,ff,OBFCMDataCollectionPeriod,
+,7da,24,31,1,0,0,,224194,624194,ff,AIVC_ECALL_ONLY,0:FALSE: A-IVC with eCall + other Commercial services;1:TRUE: A-IVC with eCall only
+,7da,24,103,1,0,0,,224200,624200,2ff,Model Code,
+,7da,24,1999,1,0,0,,224201,624201,2ff,Current Emergency Call URL Information,
+,7da,24,1999,1,0,0,,224202,624202,2ff,Current Inspection URL Information,
+,7da,24,1999,1,0,0,,224203,624203,2ff,New Emergency Call URL Information,
+,7da,24,1999,1,0,0,,224204,624204,2ff,New Inspection URL Information,
+,7da,24,223,1,0,0,,224205,624205,2ff,Scheduled Change Date and Time,
+,7da,24,183,1,0,0,,224206,624206,2ff,Center Telephone Number,
+,7da,24,31,1,0,0,,224207,624207,ff,User collation result of the inspection,0:Inspected (Available):;1:Inspected (Unavailable):;2:Uninspected
+,7da,24,223,1,0,0,,224208,624208,2ff,Automatic inspection time,
+,7da,24,31,1,0,0,,224209,624209,ff,Driver_Info_Upload_Permit,0:Deactivated;1:Activated
+,7da,24,31,1,0,0,,22420A,62420A,ff,Probe_Upload_Permit,0:Deactivated;1:Activated
+,7da,24,55,1,0,0,m,22420B,62420B,1ff,Location Data Mileage No Fixed Location,
+,7da,24,1623,1,0,0,,22420C,62420C,2ff,Location Data Acquisition Time1,
+,7da,24,1623,1,0,0,,22420D,62420D,2ff,Location Data Acquisition Time2,
+,7da,24,1623,1,0,0,,22420E,62420E,2ff,Location Data Acquisition Time3,
+,7da,24,1623,1,0,0,,22420F,62420F,2ff,Location Data Acquisition Time4,
+,7da,24,1623,1,0,0,,224210,624210,2ff,Location Data Acquisition Time5,
+,7da,24,1623,1,0,0,,224211,624211,2ff,Location Data Acquisition Time6,
+,7da,24,1623,1,0,0,,224212,624212,2ff,Location Data Acquisition Time7,
+,7da,24,1623,1,0,0,,224213,624213,2ff,Location Data Acquisition Time8,
+,7da,24,535,1,0,0,,224214,624214,4ff,Location Data Difference Between Front Wheels Rotation,
+,7da,24,1047,1,0,0,,224215,624215,2ff,Location Data Steering Angle,
+,7da,24,55,1,0,0,,224216,624216,2ff,Location Data Vehicle Speed,
+,7da,24,2063,1,0,0,,224217,624217,2ff,Emergency Call Data1,
+,7da,24,2063,1,0,0,,224218,624218,2ff,Emergency Call Data2,
+,7da,24,2063,1,0,0,,224219,624219,2ff,Emergency Call Data3,
+,7da,24,2063,1,0,0,,22421A,62421A,2ff,Emergency Call Data4,
+,7da,24,2063,1,0,0,,22421B,62421B,2ff,Emergency Call Data5,
+,7da,24,47,1,0,0,,22421C,62421C,2ff,Emergency Call Log,
+,7da,24,31,1,0,0,,22421D,62421D,2ff,Radio reception condition,
+,7da,24,39,1,0,0,,22421E,62421E,2ff,Outgoing Call Retry Count,
+,7da,24,223,1,0,0,,22421F,62421F,2ff,Error Histoy.TCU ON time,
+,7da,224,423,1,0,0,,22421F,62421F,2ff,Error Histoy.TCU OFF time,
+,7da,424,623,1,0,0,,22421F,62421F,2ff,Error Histoy.ecall start time,
+,7da,624,823,1,0,0,,22421F,62421F,2ff,Error Histoy.ecall end time,
+,7da,824,1023,1,0,0,,22421F,62421F,2ff,Error Histoy.failure occurrence time,
+,7da,1024,1063,1,0,0,,22421F,62421F,2ff,Error Histoy.failure contents,
+,7da,1064,1263,1,0,0,,22421F,62421F,2ff,Error Histoy.Switch to backup battery time,
+,7da,24,31,1,0,0,,224220,624220,ff,RA_Presoak_Underhood_Check_Activation_CF,0:INACTIVE;1:ACTIVE
+,7da,24,31,1,0,0,,224221,624221,ff,Privacy_Mode_Activation,0:Data sharing forbidden;1:Data sharing allowed;2:Geolocation Sharing forbidden
+,7da,24,39,1,0,0,s,224223,624223,ff,TrustedSyncGap,
+,7da,24,39,1,0,0,s,224224,624224,ff,DriftSyncGap,
+,7da,24,39,1,0,0,s,224225,624225,ff,RegularSyncTrusted,
+,7da,24,39,1,0,0,s,224226,624226,ff,RegularSyncGPS,
+,7da,24,55,1,0,0,km,224228,624228,1ff,TWT_Max_mileage_TWT,
+,7da,24,31,1,0,0,,224229,624229,ff,DC.DataCollection_technical_activation,0:Disabled;1:Enabled
+,7da,24,39,0.001,0,2,Wh,224230,624230,ff,PowServ_DrxMinTime,
+,7da,24,31,1,0,0,,224231,624231,ff,Rem_RDIAG_ODM_ServiceActivationStatus,0:Rdiag_ODM deactivated;1:Rdiag_ODM activated
+,7da,24,31,1,0,0,,224300,624300,ff,RemoteAjustableSOCActivationStatus,0:OFF;1:ON
+,7da,24,31,1,0,0,,224301,624301,ff,Remote KeyFob Inhibition Activation Status,0:OFF;1:ON
+,7da,24,31,1,0,0,,224302,624302,ff,R_KeyFob_Inhibition_Supported,0:Remote KeyFob Inhibition command is not supported by HFM;1:Remote KeyFob Inhibition command is supported by HFM
+,7da,24,24,1,0,0,,224303,624303,ff,Param_Pin_Code_need_Extn.Unlock VU Cargo Zone,0:Code not needed;1:Code needed
+,7da,25,25,1,0,0,,224303,624303,ff,Param_Pin_Code_need_Extn.Lock VU Cargo Zone,0:Code not needed;1:Code needed
+,7da,26,26,1,0,0,,224303,624303,ff,Param_Pin_Code_need_Extn.Unlock VU Cabin Zone,0:Code not needed;1:Code needed
+,7da,27,27,1,0,0,,224303,624303,ff,Param_Pin_Code_need_Extn.Lock VU Cabin Zone,0:Code not needed;1:Code needed
+,7da,28,28,1,0,0,,224303,624303,ff,Param_Pin_Code_need_Extn.Unlock_Driver_Door,0:Code not needed;1:Code needed
+,7da,29,29,1,0,0,,224303,624303,ff,Param_Pin_Code_need_Extn.Lock Driver Door Only,0:Code not needed;1:Code needed
+,7da,35,35,1,0,0,,224303,624303,ff,Param_Pin_Code_need_Extn.Remote HVAC,0:Code not needed;1:Code needed
+,7da,36,36,1,0,0,,224303,624303,ff,Param_Pin_Code_need_Extn.ikey_Inhibited,0:Code not needed;1:Code needed
+,7da,37,37,1,0,0,,224303,624303,ff,Param_Pin_Code_need_Extn.ikey_Authorized,0:Code not needed;1:Code needed
+,7da,38,38,1,0,0,,224303,624303,ff,Param_Pin_Code_need_Extn.Unlock Superlock,0:Code not needed;1:Code needed
+,7da,39,39,1,0,0,,224303,624303,ff,Param_Pin_Code_need_Extn.Lock Superlock,0:Code not needed;1:Code needed
+,7da,24,24,1,0,0,,224304,624304,ff,Conf_Customer_Presence_need_Extn.Unlock VU Cargo Zone,0:Presence not needed;1:Presence needed
+,7da,25,25,1,0,0,,224304,624304,ff,Conf_Customer_Presence_need_Extn.Lock VU Cargo Zone,0:Presence not needed;1:Presence needed
+,7da,26,26,1,0,0,,224304,624304,ff,Conf_Customer_Presence_need_Extn.Unlock VU Cabin Zone,0:Presence not needed;1:Presence needed
+,7da,27,27,1,0,0,,224304,624304,ff,Conf_Customer_Presence_need_Extn.Lock VU Cabin Zone,0:Presence not needed;1:Presence needed
+,7da,29,29,1,0,0,,224304,624304,ff,Conf_Customer_Presence_need_Extn.Lock Driver Door Only,0:Presence not needed;1:Presence needed
+,7da,35,35,1,0,0,,224304,624304,ff,Conf_Customer_Presence_need_Extn.Remote HVAC,0:Code not needed;1:Code needed
+,7da,36,36,1,0,0,,224304,624304,ff,Conf_Customer_Presence_need_Extn.ikey_Inhibited,0:Presence not needed;1:Presence needed
+,7da,37,37,1,0,0,,224304,624304,ff,Conf_Customer_Presence_need_Extn.ikey_Authorized,0:Presence not needed;1:Presence needed
+,7da,38,38,1,0,0,,224304,624304,ff,Conf_Customer_Presence_need_Extn.Unlock Superlock,0:Presence not needed;1:Presence needed
+,7da,39,39,1,0,0,,224304,624304,ff,Conf_Customer_Presence_need_Extn.Lock Superlock,0:Presence not needed;1:Presence needed
+,7da,40,47,1,0,0,min,224305,624305,ff,Conf_Request_timeout_1_Extn.Lock Driver Door Only,
+,7da,48,55,1,0,0,min,224305,624305,ff,Conf_Request_timeout_1_Extn.Unlock Driver Door Only,
+,7da,56,63,1,0,0,min,224305,624305,ff,Conf_Request_timeout_1_Extn.Lock VU Cabin Zone,
+,7da,64,71,1,0,0,min,224305,624305,ff,Conf_Request_timeout_1_Extn.Unlock VU Cabin Zone,
+,7da,72,79,1,0,0,min,224305,624305,ff,Conf_Request_timeout_1_Extn.Lock VU Cargo Zone,
+,7da,80,87,1,0,0,min,224305,624305,ff,Conf_Request_timeout_1_Extn.Unlock VU Cargo Zone,
+,7da,88,95,1,0,0,min,224305,624305,ff,Conf_Request_timeout_1_Extn.Lock Superlock,
+,7da,96,103,1,0,0,min,224305,624305,ff,Conf_Request_timeout_1_Extn.Unlock Superlock,
+,7da,104,111,1,0,0,min,224305,624305,ff,Conf_Request_timeout_1_Extn.ikay_Authorized,
+,7da,112,119,1,0,0,min,224305,624305,ff,Conf_Request_timeout_1_Extn.ikey_Inhibited,
+,7da,120,127,1,0,0,min,224305,624305,ff,Conf_Request_timeout_1_Extn.Remote HVAC,
+,7da,24,24,1,0,0,,224306,624306,ff,Conf_Remote_fn_inhibited_onboard_Extn.Unlock VU Cargo Zone,0:not inhibited on board;1:inhibited on board
+,7da,25,25,1,0,0,,224306,624306,ff,Conf_Remote_fn_inhibited_onboard_Extn.Lock VU Cargo Zone,0:not inhibited on board;1:inhibited on board
+,7da,26,26,1,0,0,,224306,624306,ff,Conf_Remote_fn_inhibited_onboard_Extn.Unlock VU Cabin Zone,0:not inhibited on board;1:inhibited on board
+,7da,27,27,1,0,0,,224306,624306,ff,Conf_Remote_fn_inhibited_onboard_Extn.Lock VU Cabin Zone,0:not inhibited on board;1:inhibited on board
+,7da,28,28,1,0,0,,224306,624306,ff,Conf_Remote_fn_inhibited_onboard_Extn.Unlock Driver Door Only,0:not inhibited on board;1:inhibited on board
+,7da,29,29,1,0,0,,224306,624306,ff,Conf_Remote_fn_inhibited_onboard_Extn.Lock Driver Door Only,0:not inhibited on board;1:inhibited on board
+,7da,35,35,1,0,0,,224306,624306,ff,Conf_Remote_fn_inhibited_onboard_Extn.Remote HVAC,0:Code not needed;1:Code needed
+,7da,36,36,1,0,0,,224306,624306,ff,Conf_Remote_fn_inhibited_onboard_Extn.ikey_Inhibited,0:not inhibited on board;1:inhibited on board
+,7da,37,37,1,0,0,,224306,624306,ff,Conf_Remote_fn_inhibited_onboard_Extn.ikay_Authorized,0:not inhibited on board;1:inhibited on board
+,7da,38,38,1,0,0,,224306,624306,ff,Conf_Remote_fn_inhibited_onboard_Extn.Unlock Superlock,0:not inhibited on board;1:inhibited on board
+,7da,39,39,1,0,0,,224306,624306,ff,Conf_Remote_fn_inhibited_onboard_Extn.Lock Superlock,0:not inhibited on board;1:inhibited on board
+,7da,32,35,1,0,0,,224307,624307,ff,Conf_Cipher_secured_retry_Extn.Unlock Driver Door Only,
+,7da,36,39,1,0,0,,224307,624307,ff,Conf_Cipher_secured_retry_Extn.Lock Driver Door Only,
+,7da,40,43,1,0,0,,224307,624307,ff,Conf_Cipher_secured_retry_Extn.Unlock VU Cabin Zone,
+,7da,44,47,1,0,0,,224307,624307,ff,Conf_Cipher_secured_retry_Extn.Lock VU Cabin Zone,
+,7da,48,51,1,0,0,,224307,624307,ff,Conf_Cipher_secured_retry_Extn.Unlock VU Cargo Zone,
+,7da,52,55,1,0,0,,224307,624307,ff,Conf_Cipher_secured_retry_Extn.Lock VU Cargo Zone,
+,7da,56,59,1,0,0,,224307,624307,ff,Conf_Cipher_secured_retry_Extn.Unlock Superlock,
+,7da,60,63,1,0,0,,224307,624307,ff,Conf_Cipher_secured_retry_Extn.Lock Superlock,
+,7da,64,67,1,0,0,,224307,624307,ff,Conf_Cipher_secured_retry_Extn.ikey_Inhibited,
+,7da,68,71,1,0,0,,224307,624307,ff,Conf_Cipher_secured_retry_Extn.ikay_Authorized,
+,7da,40,47,1,0,0,,224308,624308,ff,CipherSecCommTimeout_Extn.Lock Driver Door Only,
+,7da,48,55,1,0,0,,224308,624308,ff,CipherSecCommTimeout_Extn.Unlock Driver Door Only,
+,7da,56,63,1,0,0,,224308,624308,ff,CipherSecCommTimeout_Extn.Lock VU Cabin Zone,
+,7da,64,71,1,0,0,,224308,624308,ff,CipherSecCommTimeout_Extn.Unlock VU Cabin Zone,
+,7da,72,79,1,0,0,,224308,624308,ff,CipherSecCommTimeout_Extn.Lock VU Cargo Zone,
+,7da,80,87,1,0,0,,224308,624308,ff,CipherSecCommTimeout_Extn.Unlock VU Cargo Zone,
+,7da,88,95,1,0,0,,224308,624308,ff,CipherSecCommTimeout_Extn.Lock Superlock,
+,7da,96,103,1,0,0,,224308,624308,ff,CipherSecCommTimeout_Extn.Unlock Superlock,
+,7da,104,111,1,0,0,,224308,624308,ff,CipherSecCommTimeout_Extn.iKEY_AUTHORIZED,
+,7da,112,119,1,0,0,,224308,624308,ff,CipherSecCommTimeout_Extn.iKEY_INHIBITED,
+,7da,24,39,1,0,0,h,224309,624309,ff,Technical_Cold_Reboot_Frequency,
+,7da,24,31,1,0,0,s,224312,624312,ff,RA_KeepRefuseToSleepTime,
+,7da,24,151,1,0,0,,224314,624314,2ff,MapReleaseVersion,
+,7da,24,31,1,0,0,,224315,624315,ff,CNF_MULTIMEDIA_Vehicle_Category,
+,7da,24,39,1,0,0,kg,224316,624316,ff,CNF_MULTIMEDIA_Vehicle_PTAC,
+,7da,24,47,0.0001,0,2,m,224318,624318,ff,CNF_Nav_Wheel_Size,
+,7da,24,39,1,0,0,mm,224319,624319,1ff,CNF_NAV_VRP_Antenna_x,
+,7da,24,39,1,0,0,mm,224320,624320,1ff,CNF_NAV_VRP_Antenna_y,
+,7da,24,39,1,0,0,mm,224321,624321,1ff,CNF_NAV_VRP_Antenna_z,
+,7da,24,39,1,0,0,°,224322,624322,1ff,CNF_NAV_Gyro_Yaw,
+,7da,24,39,1,0,0,°,224323,624323,1ff,CNF_NAV_Gyro_Pitch,
+,7da,24,39,1,0,0,°,224324,624324,1ff,CNF_NAV_Gyro_Roll,
+,7da,24,39,1,0,0,mm,224325,624325,1ff,CNF_NAV_VRP_VDC_x,
+,7da,24,39,1,0,0,mm,224326,624326,1ff,CNF_NAV_VRP_VDC_y,
+,7da,24,39,1,0,0,mm,224327,624327,1ff,CNF_NAV_VRP_VDC_z,
+,7da,27,31,1,0,0,,224328,624328,ff,ISA factory test - eH license enrollment status,0:eH licence enrollment not started;1:eH licence enrollment in progress;2:eH licence enrollment successfully done;3:eH licence enrollment failed due to connection failure to eH supplier server;4:eH licence enrollment failed due to error returned by eH supplier
+,7da,24,31,1,0,0,,224400,624400,ff,Internet_Bridge_Enabled,0:DISABLED;1:ENABLED
+,7da,24,31,1,0,0,,224401,624401,4ff,FOTA_Step_Type,0:Step0;1:Step1;2:Step2;3:Step2.5
+,7da,24,31,1,0,0,,224405,624405,ff,TWTflag,0:deactivated;1:Activate
+,7da,24,31,1,0,0,,224406,624406,ff,PrivacyZone,0:Other;1:Europe;2:Japan;3:NAM
+,7da,24,31,1,0,0,,224407,624407,ff,InternetAccessActivationStatus,0:Disabled;1:Enabled
+,7da,24,31,1,0,0,s,224409,624409,ff,ABORT PERIOD,
+,7da,24,39,1,0,0,,224411,624411,ff,RemDiag_Time Threshold,
+,7da,24,39,1,0,0,,224413,624413,ff,RemDiag_P6_Client,
+,7da,24,39,1,0,0,,224414,624414,ff,RemDiag_Postpone_timer,
+,7da,24,31,1,0,0,,224415,624415,ff,RemDiag_N_Bs,
+,7da,24,31,1,0,0,,224420,624420,ff,Steering_Position,0:Left Hand Drive;1:Right Hand Drive
+,7da,24,31,1,0,0,,224424,624424,ff,IDSR,0:OFF;1:ON
+,7da,24,39,100,0,0,ms,224428,624428,ff,MinDelayAfterIgnOff,
+,7da,24,31,1,0,0,s,224429,624429,ff,CGWActivationTimeCF,
+,7da,24,31,1,0,0,s,224430,624430,ff,FotaStabilizationPeriod,
+,7da,24,31,1,0,0,,224431,624431,ff,OBMREGActivation,0:OFF;1:ON
+,7da,24,31,1,0,0,,224432,624432,ff,OBMENGActivation,0:OFF;1:ON
+,7da,24,31,1,0,0,km,224434,624434,ff,OBMminOdoVal,
+,7da,24,31,1,0,0,,224435,624435,ff,RemoteStartAuthorisationActivationStatus,
+,7da,24,31,1,0,0,yr,224436,624436,ff,GTREVE_MAX_YEARS,
+,7da,24,47,1,0,0,km,224437,624437,ff,GTREVE_MAX_KM,
+,7da,24,31,1,0,0,s,224440,624440,ff,Timeout_DIAG_protocol_change,
+,7da,24,24,1,0,0,,226000,626000,ff,DTC Activation.Ecall Microphone,0:Deactivated;1:Activated
+,7da,26,26,1,0,0,,226000,626000,ff,DTC Activation.Aux_In_Info/Tel_Mute_Out,0:Deactivated;1:Activated
+,7da,27,27,1,0,0,,226000,626000,ff,DTC Activation.AirbagCAN,0:Deactivated;1:Activated
+,7da,29,29,1,0,0,,226000,626000,ff,DTC Activation.CAN-V,0:Deactivated;1:Activated
+,7da,30,30,1,0,0,,226000,626000,ff,DTC Activation.InternalBattery status,0:Deactivated;1:Activated
+,7da,31,31,1,0,0,,226000,626000,ff,DTC Activation.Battery,0:Deactivated;1:Activated
+,7da,33,33,1,0,0,,226000,626000,ff,DTC Activation.GNSS COMMUNICATIONS FAILURE,0:Deactivated;1:Activated
+,7da,34,34,1,0,0,,226000,626000,ff,DTC Activation.System Internal Failure,0:Deactivated;1:Activated
+,7da,35,35,1,0,0,,226000,626000,ff,DTC Activation.Ecall Button,0:Deactivated;1:Activated
+,7da,36,36,1,0,0,,226000,626000,ff,DTC Activation.Ecall Blacklight LED,0:Deactivated;1:Activated
+,7da,37,37,1,0,0,,226000,626000,ff,DTC Activation.Ecall Auto LED,0:Deactivated;1:Activated
+,7da,38,38,1,0,0,,226000,626000,ff,DTC Activation.Ecall Green LED,0:Deactivated;1:Activated
+,7da,39,39,1,0,0,,226000,626000,ff,DTC Activation.Ecall Red LED,0:Deactivated;1:Activated
+,7da,43,43,1,0,0,,226000,626000,ff,DTC Activation.Voice Failure,0:Deactivated;1:Activated
+,7da,46,46,1,0,0,,226000,626000,ff,DTC Activation.Virgin Configuration,0:Deactivated;1:Activated
+,7da,47,47,1,0,0,,226000,626000,ff,DTC Activation.A-IVC OVERHEAT,0:Deactivated;1:Activated
+,7da,48,48,1,0,0,,226000,626000,ff,DTC Activation.Dedicated speaker,0:Deactivated;1:Activated
+,7da,50,50,1,0,0,,226000,626000,ff,DTC Activation.A-IVC Clock,0:Deactivated;1:Activated
+,7da,51,51,1,0,0,,226000,626000,ff,DTC Activation. Cellular Registration Denied,0:Deactivated;1:Activated
+,7da,52,52,1,0,0,,226000,626000,ff,DTC Activation.SIM Failure,0:Deactivated;1:Activated
+,7da,56,56,1,0,0,,226000,626000,ff,DTC Activation.eH license not enrolled,0:Deactivated;1:Activated
+,7da,58,58,1,0,0,,226000,626000,ff,DTC Activation. Automatic eCall Locked,0:Deactivated;1:Activated
+,7da,59,59,1,0,0,,226000,626000,ff,DTC Activation.Part Authentication error,0:Deactivated;1:Activated
+,7da,60,60,1,0,0,,226000,626000,ff,DTC Activation. Airbag Hardwire,0:Deactivated;1:Activated
+,7da,62,62,1,0,0,,226000,626000,ff,DTC Activation.Ext. GNSS Antenna,0:Deactivated;1:Activated
+,7da,63,63,1,0,0,,226000,626000,ff,DTC Activation.Ext. Cellular Antenna,0:Deactivated;1:Activated
+,7da,73,73,1,0,0,,226000,626000,ff,DTC Activation.Internal Battery Capacity Low_A,0:Deactivated;1:Activated
+,7da,24,24,1,0,0,,226001,626001,ff,DIAG_IVCBS_MUX_DTC_ActivationStatus_C1A.Lost communication with CPLC Unit,0:Deactivated;1:Activated
+,7da,25,25,1,0,0,,226001,626001,ff,DIAG_IVCBS_MUX_DTC_ActivationStatus_C1A.Lost communication with CGW Unit,0:Deactivated;1:Activated
+,7da,26,26,1,0,0,,226001,626001,ff,DIAG_IVCBS_MUX_DTC_ActivationStatus_C1A.Lost communication with BMS Unit,0:Deactivated;1:Activated
+,7da,27,27,1,0,0,,226001,626001,ff,DIAG_IVCBS_MUX_DTC_ActivationStatus_C1A.Lost communication with BMS12V Unit,0:Deactivated;1:Activated
+,7da,28,28,1,0,0,,226001,626001,ff,DIAG_IVCBS_MUX_DTC_ActivationStatus_C1A.Lost communication with BCM Unit,0:Deactivated;1:Activated
+,7da,29,29,1,0,0,,226001,626001,ff,DIAG_IVCBS_MUX_DTC_ActivationStatus_C1A.Lost communication with ATCU Unit,0:Deactivated;1:Activated
+,7da,30,30,1,0,0,,226001,626001,ff,DIAG_IVCBS_MUX_DTC_ActivationStatus_C1A.Lost communication with ADAS Unit,0:Deactivated;1:Activated
+,7da,31,31,1,0,0,,226001,626001,ff,DIAG_IVCBS_MUX_DTC_ActivationStatus_C1A.Lost communication with ACU Unit,0:Deactivated;1:Activated
+,7da,32,32,1,0,0,,226001,626001,ff,DIAG_IVCBS_MUX_DTC_ActivationStatus_C1A.Lost communication with HVAC Unit,0:Deactivated;1:Activated
+,7da,33,33,1,0,0,,226001,626001,ff,DIAG_IVCBS_MUX_DTC_ActivationStatus_C1A.Lost communication with HFP Unit,0:Deactivated;1:Activated
+,7da,34,34,1,0,0,,226001,626001,ff,DIAG_IVCBS_MUX_DTC_ActivationStatus_C1A.Lost communication with HFM Unit,0:Deactivated;1:Activated
+,7da,35,35,1,0,0,,226001,626001,ff,DIAG_IVCBS_MUX_DTC_ActivationStatus_C1A.Lost communication with HEVC Unit,0:Deactivated;1:Activated
+,7da,36,36,1,0,0,,226001,626001,ff,DIAG_IVCBS_MUX_DTC_ActivationStatus_C1A.Lost communication with FRCAMERA Unit,0:Deactivated;1:Activated
+,7da,37,37,1,0,0,,226001,626001,ff,DIAG_IVCBS_MUX_DTC_ActivationStatus_C1A.Lost communication with EPS Unit,0:Deactivated;1:Activated
+,7da,38,38,1,0,0,,226001,626001,ff,DIAG_IVCBS_MUX_DTC_ActivationStatus_C1A.Lost communication with ECM Unit,0:Deactivated;1:Activated
+,7da,39,39,1,0,0,,226001,626001,ff,DIAG_IVCBS_MUX_DTC_ActivationStatus_C1A.Lost communication with DSMU Unit,0:Deactivated;1:Activated
+,7da,42,42,1,0,0,,226001,626001,ff,DIAG_IVCBS_MUX_DTC_ActivationStatus_C1A.Lost communication with VDC Unit,0:Deactivated;1:Activated
+,7da,43,43,1,0,0,,226001,626001,ff,DIAG_IVCBS_MUX_DTC_ActivationStatus_C1A.Lost communication with USM Unit,0:Deactivated;1:Activated
+,7da,44,44,1,0,0,,226001,626001,ff,DIAG_IVCBS_MUX_DTC_ActivationStatus_C1A.Lost communication with PSCU Unit,0:Deactivated;1:Activated
+,7da,45,45,1,0,0,,226001,626001,ff,DIAG_IVCBS_MUX_DTC_ActivationStatus_C1A.Lost communication with MAGICFOLDING Unit,0:Deactivated;1:Activated
+,7da,46,46,1,0,0,,226001,626001,ff,DIAG_IVCBS_MUX_DTC_ActivationStatus_C1A.Lost communication with METER Unit,0:Deactivated;1:Activated
+,7da,47,47,1,0,0,,226001,626001,ff,DIAG_IVCBS_MUX_DTC_ActivationStatus_C1A.Lost communication with IVI Unit,0:Deactivated;1:Activated
+,7da,24,31,1,0,0,,226002,626002,ff,NETWORK_DOMAIN_SELECTION,0:Automatic domain selection (Market configuration);1:Force Next Gen network only (Market configuration);2:Force Next Gen call 1st attemp (Validation purpose configuration);3:Force Old Gen call 1st attemp (Validation purpose configuration);4:Force Old Gen network only (Validation purpose configuration)
+,7da,24,31,1,0,0,,226003,626003,ff,IDPS_CHAIN,0:Security logs;1:IDPS IDSM/IDSR
+,7da,24,31,1,0,0,min,226004,626004,ff,Tow_WaitingMaxTimeGPSValid,
+,7da,24,31,1,0,0,min,226005,626005,ff,Tow_MinSpeedDetection,
+,7da,24,47,1,0,0,km,226006,626006,ff,OBMmaxOdoVal,
+,7da,24,31,1,0,0,,226007,626007,ff,Tow_MaxNumbVibrNoGNSS,
+,7da,24,31,0.04,0,2,s,226008,626008,ff,Tow_MinTimeReadAcc,
+,7da,24,31,0.1,0,1,s,226009,626009,ff,Tow_MinTimeReadGnssVehSpeed,
+,7da,24,31,1,0,0,km,22600A,62600A,ff,EBDM_minOdoVal,
+,7da,24,31,1,0,0,,22600B,62600B,ff,IUPR_RegActivation,0:Deactivated;1:Activated
+,7da,24,31,1,0,0,d,22600C,62600C,ff,EBDM_IUPR_RegDataCollectionInterval,
+,7da,24,47,1,0,0,km,22600D,62600D,ff,EBDM_IUPR_RegMaxKm,
+,7da,24,31,1,0,0,,22600E,62600E,ff,IUPR_EngActivation,0:Deactivated;1:Activated
+,7da,24,31,1,0,0,d,22600F,62600F,ff,EBDM_IUPR_EngDataCollectionInterval,
+,7da,24,31,1,0,0,,226010,626010,ff,OBMisPersonIdRequired,0:OFF;1:ON
+,7da,24,47,1,0,0,km,226011,626011,ff,EBDM_IUPR_EngMaxKm,
+,7da,24,31,1,0,0,,226012,626012,ff,OBFCM_RegActivation,0:Deactivated;1:Activated
+,7da,24,31,1,0,0,d,226013,626013,ff,EBDM_OBFCM_RegDataCollectionInterval,
+,7da,24,47,1,0,0,km,226014,626014,ff,EBDM_OBFCM_RegMaxKm,
+,7da,24,31,1,0,0,,226015,626015,ff,OBFCM_EngActivation,0:Deactivated;1:Activated
+,7da,24,31,1,0,0,d,226016,626016,ff,EBDM_OBFCM_EngDataCollectionInterval,
+,7da,24,47,1,0,0,km,226017,626017,ff,EBDM_OBFCM_EngMaxKm,
+,7da,24,31,1,0,0,,226018,626018,ff,OBECM_RegActivation,0:Deactivated;1:Activated
+,7da,24,31,1,0,0,d,226019,626019,ff,EBDM_OBECM_RegDataCollectionInterval,
+,7da,24,47,1,0,0,km,22601A,62601A,ff,EBDM_OBECM_RegMaxKm,
+,7da,24,31,1,0,0,,22601B,62601B,ff,OBECM_EngActivation,0:Deactivated;1:Activated
+,7da,24,31,1,0,0,d,22601C,62601C,ff,EBDM_OBECM_EngDataCollectionInterval,
+,7da,24,47,1,0,0,km,22601D,62601D,ff,EBDM_OBECM_EngMaxKm,
+,7da,24,31,1,0,0,,22601E,62601E,ff,BPASS_RegActivation,0:Deactivated;1:Activated
+,7da,24,31,1,0,0,d,22601F,62601F,ff,EBDM_BPASS_RegDataCollectionInterval,
+,7da,24,47,1,0,0,km,226020,626020,ff,EBDM_BPASS_RegMaxKm,
+,7da,24,24,1,0,0,,226021,626021,ff,DIAG_IVCBS_MUX_DTC_ActivationStatus_C1A_HS.Lost communication with CPLC Unit,0:Deactivated;1:Activated
+,7da,25,25,1,0,0,,226021,626021,ff,DIAG_IVCBS_MUX_DTC_ActivationStatus_C1A_HS.Lost communication with CGW_Security Unit,0:Deactivated;1:Activated
+,7da,26,26,1,0,0,,226021,626021,ff,DIAG_IVCBS_MUX_DTC_ActivationStatus_C1A_HS.Lost communication with BMS12V Unit,0:Deactivated;1:Activated
+,7da,27,27,1,0,0,,226021,626021,ff,DIAG_IVCBS_MUX_DTC_ActivationStatus_C1A_HS.Lost communication with BLM Unit,0:Deactivated;1:Activated
+,7da,28,28,1,0,0,,226021,626021,ff,DIAG_IVCBS_MUX_DTC_ActivationStatus_C1A_HS.Lost communication with BCM Unit,0:Deactivated;1:Activated
+,7da,29,29,1,0,0,,226021,626021,ff,DIAG_IVCBS_MUX_DTC_ActivationStatus_C1A_HS.Lost communication with ATCU Unit,0:Deactivated;1:Activated
+,7da,30,30,1,0,0,,226021,626021,ff,DIAG_IVCBS_MUX_DTC_ActivationStatus_C1A_HS.Lost communication with ADAS Unit,0:Deactivated;1:Activated
+,7da,31,31,1,0,0,,226021,626021,ff,DIAG_IVCBS_MUX_DTC_ActivationStatus_C1A_HS.Lost communication with Airbag Control Unit,0:Deactivated;1:Activated
+,7da,32,32,1,0,0,,226021,626021,ff,DIAG_IVCBS_MUX_DTC_ActivationStatus_C1A_HS.Lost communication with PSCU Unit,0:Deactivated;1:Activated
+,7da,33,33,1,0,0,,226021,626021,ff,DIAG_IVCBS_MUX_DTC_ActivationStatus_C1A_HS.Lost communication with METER Unit,0:Deactivated;1:Activated
+,7da,34,34,1,0,0,,226021,626021,ff,DIAG_IVCBS_MUX_DTC_ActivationStatus_C1A_HS.Lost communication with HVAC Unit,0:Deactivated;1:Activated
+,7da,35,35,1,0,0,,226021,626021,ff,DIAG_IVCBS_MUX_DTC_ActivationStatus_C1A_HS.Lost communication with HFM Unit,0:Deactivated;1:Activated
+,7da,36,36,1,0,0,,226021,626021,ff,DIAG_IVCBS_MUX_DTC_ActivationStatus_C1A_HS.Lost communication with HEVC Unit,0:Deactivated;1:Activated
+,7da,37,37,1,0,0,,226021,626021,ff,DIAG_IVCBS_MUX_DTC_ActivationStatus_C1A_HS.Lost communication with ECM Unit,0:Deactivated;1:Activated
+,7da,38,38,1,0,0,,226021,626021,ff,DIAG_IVCBS_MUX_DTC_ActivationStatus_C1A_HS.Lost communication with DSMU Unit,0:Deactivated;1:Activated
+,7da,39,39,1,0,0,,226021,626021,ff,DIAG_IVCBS_MUX_DTC_ActivationStatus_C1A_HS.Lost communication with CSCM Unit,0:Deactivated;1:Activated
+,7da,46,46,1,0,0,,226021,626021,ff,DIAG_IVCBS_MUX_DTC_ActivationStatus_C1A_HS.Lost communication with VDC Unit,0:Deactivated;1:Activated
+,7da,47,47,1,0,0,,226021,626021,ff,DIAG_IVCBS_MUX_DTC_ActivationStatus_C1A_HS.Lost communication with USM Unit,0:Deactivated;1:Activated
+,7da,24,24,1,0,0,,226022,626022,ff,DIAG_IVCBS_MUX_DTC_ActivationStatus_C1A_HS_EVO.Lost communication with HFM Unit,0:Deactivated;1:Activated
+,7da,25,25,1,0,0,,226022,626022,ff,DIAG_IVCBS_MUX_DTC_ActivationStatus_C1A_HS_EVO.Lost communication with DSMU Unit,0:Deactivated;1:Activated
+,7da,26,26,1,0,0,,226022,626022,ff,DIAG_IVCBS_MUX_DTC_ActivationStatus_C1A_HS_EVO.Lost communication with CSCM Unit,0:Deactivated;1:Activated
+,7da,27,27,1,0,0,,226022,626022,ff,DIAG_IVCBS_MUX_DTC_ActivationStatus_C1A_HS_EVO.Lost communication with CPLC Unit,0:Deactivated;1:Activated
+,7da,28,28,1,0,0,,226022,626022,ff,DIAG_IVCBS_MUX_DTC_ActivationStatus_C1A_HS_EVO.Lost communication with CGW_Security Unit,0:Deactivated;1:Activated
+,7da,29,29,1,0,0,,226022,626022,ff,DIAG_IVCBS_MUX_DTC_ActivationStatus_C1A_HS_EVO.Lost communication with BMS12V Unit,0:Deactivated;1:Activated
+,7da,30,30,1,0,0,,226022,626022,ff,DIAG_IVCBS_MUX_DTC_ActivationStatus_C1A_HS_EVO.Lost communication with BCM Unit,0:Deactivated;1:Activated
+,7da,31,31,1,0,0,,226022,626022,ff,DIAG_IVCBS_MUX_DTC_ActivationStatus_C1A_HS_EVO.Lost communication with ATCU Unit,0:Deactivated;1:Activated
+,7da,32,32,1,0,0,,226022,626022,ff,DIAG_IVCBS_MUX_DTC_ActivationStatus_C1A_HS_EVO.Lost communication with EPS Unit,0:Deactivated;1:Activated
+,7da,33,33,1,0,0,,226022,626022,ff,DIAG_IVCBS_MUX_DTC_ActivationStatus_C1A_HS_EVO.Lost communication with BMS_HV Unit,0:Deactivated;1:Activated
+,7da,34,34,1,0,0,,226022,626022,ff,DIAG_IVCBS_MUX_DTC_ActivationStatus_C1A_HS_EVO.Lost communication with ACU Unit,0:Deactivated;1:Activated
+,7da,35,35,1,0,0,,226022,626022,ff,DIAG_IVCBS_MUX_DTC_ActivationStatus_C1A_HS_EVO.Lost communication with AAM Unit,0:Deactivated;1:Activated
+,7da,36,36,1,0,0,,226022,626022,ff,DIAG_IVCBS_MUX_DTC_ActivationStatus_C1A_HS_EVO.Lost communication with USM Unit,0:Deactivated;1:Activated
+,7da,37,37,1,0,0,,226022,626022,ff,DIAG_IVCBS_MUX_DTC_ActivationStatus_C1A_HS_EVO.Lost communication with PSCU Unit,0:Deactivated;1:Activated
+,7da,38,38,1,0,0,,226022,626022,ff,DIAG_IVCBS_MUX_DTC_ActivationStatus_C1A_HS_EVO.Lost communication with METER Unit,0:Deactivated;1:Activated
+,7da,39,39,1,0,0,,226022,626022,ff,DIAG_IVCBS_MUX_DTC_ActivationStatus_C1A_HS_EVO.Lost communication with HVAC Unit,0:Deactivated;1:Activated
+,7da,44,44,1,0,0,,226022,626022,ff,DIAG_IVCBS_MUX_DTC_ActivationStatus_C1A_HS_EVO.Lost communication with HEVC Unit,0:Deactivated;1:Activated
+,7da,45,45,1,0,0,,226022,626022,ff,DIAG_IVCBS_MUX_DTC_ActivationStatus_C1A_HS_EVO.Lost communication with IVI Unit,0:Deactivated;1:Activated
+,7da,46,46,1,0,0,,226022,626022,ff,DIAG_IVCBS_MUX_DTC_ActivationStatus_C1A_HS_EVO.Lost communication with VDC Unit,0:Deactivated;1:Activated
+,7da,47,47,1,0,0,,226022,626022,ff,DIAG_IVCBS_MUX_DTC_ActivationStatus_C1A_HS_EVO.Lost communication with SWA Unit,0:Deactivated;1:Activated
+,7da,24,1767,1,0,0,,227001,627001,4ff,Audio Tunning 1.RawData,
+,7da,1768,1783,1,0,0,,227001,627001,ff,Audio Tunning 1.Checksum,
+,7da,24,1767,1,0,0,,227002,627002,4ff,Audio Tunning 2.RawData,
+,7da,1768,1783,1,0,0,,227002,627002,ff,Audio Tunning 2.Checksum,
+,7da,24,1767,1,0,0,,227003,627003,4ff,Audio Tunning 3.RawData,
+,7da,1768,1783,1,0,0,,227003,627003,ff,Audio Tunning 3.Checksum,
+,7da,24,1767,1,0,0,,227004,627004,4ff,Audio Tunning 4.RawData,
+,7da,1768,1783,1,0,0,,227004,627004,ff,Audio Tunning 4.Checksum,
+,7da,24,1767,1,0,0,,227005,627005,4ff,Audio Tunning 5.RawData,
+,7da,1768,1783,1,0,0,,227005,627005,ff,Audio Tunning 5.Checksum,
+,7da,24,1767,1,0,0,,227006,627006,4ff,Audio Tunning 6.RawData,
+,7da,1768,1783,1,0,0,,227006,627006,ff,Audio Tunning 6.Checksum,
+,7da,24,1767,1,0,0,,227007,627007,4ff,Audio Tunning 7.RawData,
+,7da,1768,1783,1,0,0,,227007,627007,ff,Audio Tunning 7.Checksum,
+,7da,24,1767,1,0,0,,227008,627008,4ff,Audio Tunning 8.RawData,
+,7da,1768,1783,1,0,0,,227008,627008,ff,Audio Tunning 8.Checksum,
+,7da,24,1767,1,0,0,,227009,627009,4ff,Audio Tunning 9.RawData,
+,7da,1768,1783,1,0,0,,227009,627009,ff,Audio Tunning 9.Checksum,
+,7da,24,1767,1,0,0,,227010,627010,4ff,Audio Tunning 10.RawData,
+,7da,1768,1783,1,0,0,,227010,627010,ff,Audio Tunning 10.Checksum,
+,7da,24,31,1,0,0,,229000,629000,ff,Control of Microphone connection,0:Control in progress;1:Control Completed and OK;2:Control complete and NOK
+,7da,24,31,1,0,0,,229001,629001,ff,Control of Loudspeaker Connection,0:Control in progress;1:Control Completed and OK;2:Control complete and NOK
+,7da,24,31,1,0,0,,229003,629003,ff,CONTROL AUX_IN_INFO OUTPUT,0:Control in progress;1:Control Completed and OK;2:Control complete and NOK
+,7da,24,31,1,0,0,%,229006,629006,ff,Control Of Led Ecall,
+,7da,24,31,1,0,0,%,229007,629007,ff,Control Of Led Ecall Malfunction Green,
+,7da,24,31,1,0,0,%,229008,629008,ff,Control Of Led Ecall Malfunction Red,
+,7da,24,31,1,0,0,%,229009,629009,ff,Control Of Led Backlight,
+,7da,24,31,1,0,0,,229100,629100,ff,CONTROL OF Test TEL Number In Validation,0:Control in progress;1:Control Completed and OK;2:Control complete and NOK
+,7da,24,2063,1,0,0,,22DA00,62DA00,2ff,V-SSD,
+,7da,24,599,1,0,0,,22DA10,62DA10,2ff,V-TDD_No.0,
+,7da,24,599,1,0,0,,22DA11,62DA11,2ff,V-TDD_No.1,
+,7da,24,599,1,0,0,,22DA12,62DA12,2ff,V-TDD_No.2,
+,7da,24,599,1,0,0,,22DA13,62DA13,2ff,V-TDD_No.3,
+,7da,24,599,1,0,0,,22DA14,62DA14,2ff,V-TDD_No.4,
+,7da,24,31,1,0,0,,22DAB0,62DAB0,ff,TriggerFrameFunctionActivation,0:Deactivated;170:Activated
+,7da,24,151,1,0,0,,22F010,62F010,4ff,programmingOperationFingerPrint,
+,7da,24,103,1,0,0,,22F011,62F011,2ff,IndexSrvData,
+,7da,24,103,1,0,0,,22F012,62F012,2ff,Operational Reference,
+,7da,24,103,1,0,0,,22F013,62F013,2ff,SecondaryOperationnalReference,
+,7da,24,47,1,0,0,km,22F0D0,62F0D0,ff,Mileage,
+,7da,24,31,1,0,0,,22F0D1,62F0D1,ff,DTC Occurrence Counter,
+,7da,24,103,1,0,0,,22F111,62F111,2ff,VehicleManufacturerECUHardwareNumber_DAI,
+,7da,24,183,1,0,0,,22F121,62F121,2ff,VehicleManufacturerECUSoftwareNumber_DAI,
+,7da,24,279,1,0,0,,22F180,62F180,4ff,Boot Version,
+,7da,24,103,1,0,0,,22F182,62F182,2ff,CalibrationNumber,
+,7da,24,103,1,0,0,,22F187,62F187,2ff,vehicleManufacturerSparePartNumber,
+,7da,24,103,1,0,0,,22F188,62F188,2ff,vehicleManufacturerECUSoftwareNumber,
+,7da,24,535,1,0,0,,22F18A,62F18A,2ff,systemSupplierIdentifier,
+,7da,24,183,1,0,0,,22F18C,62F18C,2ff,ECUSerialNumber,
+,7da,24,159,1,0,0,,22F190,62F190,2ff,VIN,
+,7da,24,103,1,0,0,,22F191,62F191,2ff,vehicleManufacturerECUHardwareNumber,
+,7da,24,127,1,0,0,,22F192,62F192,2ff,ecuHardware.hardware,
+,7da,128,151,1,0,0,,22F192,62F192,2ff,ecuHardware.version,
+,7da,24,279,1,0,0,,22F194,62F194,2ff,systemSupplierECUSoftwareNumber,
+,7da,24,279,1,0,0,,22F195,62F195,2ff,systemSupplierECUSoftwareVersionNumber,
+,7da,24,31,1,0,0,,22F1A0,62F1A0,ff,diagnosticVersion,
+,7da,24,103,1,0,0,,22F1A1,62F1A1,2ff,VehicleManufacturerSparePartNumber_N,
+,7da,24,103,1,0,0,,22F1A2,62F1A2,2ff,ConfigurationDataReferenceAfterConfigurationProcess,
+,7da,24,31,1,0,0,,22FA24,62FA24,ff,ePTISystemStatus,0:No system error detected;1:System error detected
+,7da,24,279,1,0,0,,22FDEC,62FDEC,4ff,Ecall Isolation DID.MCU hash,
+,7da,280,311,1,0,0,,22FDEC,62FDEC,ff,Ecall Isolation DID.MCU container version,
+,7da,312,567,1,0,0,,22FDEC,62FDEC,4ff,Ecall Isolation DID.NAD hash,
+,7da,568,599,1,0,0,,22FDEC,62FDEC,ff,Ecall Isolation DID.NAD container version,
+,7da,600,631,1,0,0,,22FDEC,62FDEC,ff,Ecall Isolation DID.NAD container creation,

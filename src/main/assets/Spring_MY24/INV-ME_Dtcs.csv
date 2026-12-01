@@ -1,0 +1,33 @@
+0560,Inverter DC 12v_UV/OV
+0607,Inverter internal hardware PWM forbidden
+06b0,Inverter_DC_15v_UV/OV
+06b3,Inverter_DC_5v_UV/OV
+0a0a,Interlock failure 2nd electrical circuit(DC)
+0a1b,INV_EM phase FO failure
+0a2a,EM Temperature sensor failure OOR_L/H
+0a3f,EM_SIN_COS signals OOR_L/H
+0a78,Inverter HV voltage HW OV and IGBT Temp over temperature failure
+0a90,EM Temperature over tempeature failure/EM overspeed
+0aed,IGBT Temp sensor failure OOR_L/H
+0be5,INV phase U current sensor failure OOR
+0bed,INV phase W current sensor failure OOR
+0bff,Phase U or W  HW/SW overcurrent
+0c19,Torque_request_deviation
+0c50,EM_SIN signal OOR_L/H
+0c5a,EM_COS signal OOR_L/H
+0d2d,Inverter HV voltage UV/OV failure
+1006,Interlock failure 4th electrical circuit(Access cover)
+1007,Inverter HV DC link Active discharge failure
+101e,IGBT Temp over temperature warning
+102b,Interlock failure 3rd electrical circuit(PTC/AC)
+102c,EM Temperature over tempeature warning
+102e,Interlock failure 1st electrical circuit(OBC/DCDC)
+1052,Inverter_Failure_Class_B_with_safety_alert
+1056,HV_battery_relay(EVC reset)
+1073,EM stalling failure
+1074,EM_over_speed_warning
+1078,Phase_U_overcurrent
+1080,Phase_W_overcurrent
+c293,Communication with HEVC
+ca10,Lossing Communication with BMS
+ea0d,Inverter CAN bus off warning

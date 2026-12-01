@@ -1,0 +1,171 @@
+,762,0,0,1,0,0,,1001,5001,ff,StartDiagnosticSession.Default,
+,762,0,0,1,0,0,,1003,5003,ff,StartDiagnosticSession.Extended,
+,762,24,39,0.1,3276.7,1,°,220100,620100,1ff,Internal EPS steering wheel angle,
+,762,24,39,0.1,3276.7,1,°/s,220101,620101,1ff,Steering wheel velocity,
+,762,29,31,1,0,0,,220102,620102,ff,CAN Steering wheel angle sensor internal status,"0:Not calibrated, no failure, not initialised;1:Not calibrated, no failure, initialised;2:Not calibrated, failure, not initialised;3:Not calibrated, failure, initialised;4:Calibrated, no failure, not initialised;5:Calibrated, no failure, initialised;6:Calibrated, failure, not initialised;7:Calibrated, failure, initialised"
+,762,24,39,0.1,1080,1,°,220103,620103,1ff,CAN Steering wheel angle corrected,
+,762,24,39,0.1,3276.7,1,°,220104,620104,1ff,CAN Absolute steering wheel angle,
+,762,24,39,0.1,3276.7,1,°,220105,620105,1ff,EPS_InternalValue-AbsoluteSWA,
+,762,24,39,0.1,3276.7,1,°,220106,620106,1ff,Relative_SWA,
+,762,24,39,0.1,3276.7,1,°,220107,620107,1ff,Relative_SWA(Latches-when-calculated),
+,762,24,39,0.1,3276.7,1,°,220108,620108,1ff,NeutralPoint_AbsoluteAngleCalculation,
+,762,24,55,0.1,214748365,1,°,220109,620109,1ff,CAN_NeutralPoint,
+,762,24,39,0.1,3276.7,1,°,220110,620110,1ff,Averaged_CAN_NeutralPoint,
+,762,24,39,0.1,3276.7,1,°,220111,620111,1ff,Estimated_Neutral_Point,
+,762,24,39,0.1,20,1,N·m,220112,620112,1ff,InputTorque,
+,762,24,39,1,200,0,A,220113,620113,1ff,Motor current demand (main),
+,762,24,31,1,0,0,%,220115,620115,ff,AssistanceLevel,
+,762,24,31,1,0,0,km/h,220118,620118,ff,FilteredVehicleSpeed,
+,762,24,31,1,0,0,,220119,620119,ff,SystemMode,1:SystemStop;2:PowerUp_WaitForAssist;3:RampUp_NormalOperation;4:Unknow_Vehicle_State;5:Ramp_Down;6:System_PowerDown;7:Park Assist mode (substate of 03)
+,762,24,25,1,0,0,,22011A,62011A,ff,EPSWarning,0:No serious failure;1:Minor failure;2:Major failure;3:Not used
+,762,24,39,0.2,65534,1,°/s,22011D,62011D,1ff,ElectricalMotorSpeed,
+,762,24,31,1,0,0,,22011E,62011E,ff,IgnitionSwitchCounter,
+,762,24,39,0.1,150,1,N·m,22011F,62011F,1ff,AssistanceTorqueDemand,
+,762,24,24,1,0,0,,22012A,62012A,ff,RackEndStop Activation,0:Disabled;1:Enabled
+,762,24,31,1,127,0,A,22012C,62012C,1ff,MeasuredMotorCurrent,
+,762,24,31,1,50,0,°C,22012D,62012D,1ff,MotorTemperature,
+,762,24,31,1,50,0,°C,22012E,62012E,1ff,ECU Temperature (main),
+,762,24,31,0.1,0,1,V,22012F,62012F,ff,BatteryVoltage (main),
+,762,24,24,1,0,0,,220131,620131,ff,IgnitionStatus,0:OFF;1:ON
+,762,24,24,1,0,0,,220131,620131,ff,Hardware wakeup status (main),0:off;1:on
+,762,24,24,1,0,0,,220132,620132,ff,CAN Ignition status for state machine (main),0:off;1:on
+,762,24,39,1,0,0,,220134,620134,ff,Current Estimated Rack Friction,
+,762,24,25,1,0,0,,220135,620135,4ff,FOTA Function Activation,0:disabled;1:enabled
+,762,24,24,1,0,0,,220136,620136,ff,Torque Steer compensation Activation,0:disabled;1:enabled
+,762,24,24,1,0,0,,220137,620137,ff,Steering center learning Activation,0:disabled;1:enabled
+,762,24,24,1,0,0,,22014C,62014C,ff,Enhanced Diagnostic Activation,0:disabled;1:enabled
+,762,24,24,1,0,0,,220151,620151,ff,RackEndStop currently active,0:not running;1:Running
+,762,24,24,1,0,0,,220152,620152,ff,Reset NVM data,0:no NVM reset request;1:NVM reset request
+,762,24,39,1,-300,0,°,220153,620153,ff,Initial right RES position,
+,762,24,39,1,800,0,,220154,620154,1ff,Initial left RES position,
+,762,24,39,1,-300,0,,220156,620156,ff,Current right RES position,
+,762,24,39,1,800,0,,220157,620157,1ff,Current left RES position,
+,762,24,24,1,0,0,,220158,620158,ff,Reset RES,0:No reset;1:RES reset
+,762,24,24,1,0,0,,22015A,62015A,ff,External Angle sensor,0:Disabled;1:Enabled
+,762,24,31,1,0,0,%,220160,620160,ff,DeratingAssistanceLevel,
+,762,24,183,1,0,0,,220161,620161,4ff,InternalFaultCode,
+,762,24,25,1,0,0,,220162,620162,ff,MultidriveTuningMap,0:Slot #0 is currently used;1:Slot #1 is currently used;2:Slot #2 is currently used;3:Slot #3 is currently used
+,762,30,31,1,0,0,,220164,620164,ff,EPSDongleState,1:Operational / learnt;2:Operational / blank;3:Not operational
+,762,30,31,1,0,0,,220165,620165,ff,DonglePairingCounter,
+,762,30,31,1,0,0,,220166,620166,ff,DongleError,0:No error;1:EEPROM problem on Dongle_ID;2:EEPROM problem on Dongle_pairing_counter;3:Motor disconnected from ECU
+,762,24,39,1,0,0,,220168,620168,ff,Wheelspeed_index_map_selector (Front),
+,762,24,31,1,0,0,%,220169,620169,ff,MaxCPULoad,
+,762,24,26,0.5,-12,1,V,220170,620170,ff,BoostVoltage_ParkAssistInUse,
+,762,24,24,1,0,0,,220171,620171,ff,VoltageBoost Activation,0:Disabled;1:Enabled
+,762,24,26,0.5,-12,1,V,220172,620172,ff,BoostVoltage_ParkAssistNotInUse,
+,762,24,31,0.5,0,1,A,220173,620173,ff,BatteryCurrent,
+,762,24,24,1,0,0,,220179,620179,ff,CAN CCP Activation,0:CAN CCP deactived (default);1:CAN CCP activated
+,762,24,24,1,0,0,,22017D,62017D,ff,MultiDrive Activation,0:disabled;1:enabled
+,762,24,151,1,0,0,,22017E,62017E,4ff,DriveModeRequestExtendedTuningSlot,
+,762,24,25,1,0,0,,220182,620182,ff,HFP Activation,0:Disabled;1:Enabled (HFP);2:Enabled (IPA);3:not used
+,762,24,39,0.1,3277,1,°/s,220185,620185,1ff,InternalSteeringWheelVelocity,
+,762,24,39,0.1,0,1,%,220189,620189,ff,TorqueSensorOffset_GainLimitation,
+,762,24,183,1,0,0,,220195,620195,4ff,Supplier InternalFaultCode,
+,762,24,103,1,0,0,,2201A1,6201A1,4ff,OutOfParkAssist,
+,762,24,31,1,0,0,,2201B0,6201B0,ff,LKA request outside safety limits,
+,762,24,24,1,0,0,,2201B1,6201B1,ff,LDW Activation,0:disabled;1:enabled
+,762,24,24,1,0,0,,2201BD,6201BD,ff,LKA Activation,0:disabled;1:enabled
+,762,24,24,1,0,0,,2201BE,6201BE,ff,LDW_VibrationIntensity_Master,0:intensity request master = METER;1:intensity request master = IVI
+,762,24,24,1,0,0,,2201C3,6201C3,ff,Dongle Frames Activation,0:dongle frames not sent;1:dongle frames sent
+,762,24,47,1,0,0,,2201C4,6201C4,ff,Battery disconnection counter,
+,762,24,31,1,127,0,°,2201C5,6201C5,1ff,InternalSteeringWheelAngleOffset,
+,762,24,24,1,0,0,,2201C7,6201C7,ff,ClusterWarningLampCheck Activation,0:disabled;1:enabled
+,762,24,26,1,0,0,,2201C8,6201C8,ff,ISS Status,0:000b: Not Stop Auto Phase;1:001b: Start auto;2:010b: StopAuto (Idele stop);3:011b: not used;4:100b: StopAutoOngoing;5:101b: StartByInjectionOnly;6:110b: ReflexStart;7:111b: Unavailable
+,762,24,24,1,0,0,,2201C9,6201C9,ff,YellowWLActivation,0:disabled;1:enabled
+,762,24,24,1,0,0,,2201CA,6201CA,ff,AntiKickBack Activation,0:Disabled;1:Enabled
+,762,24,24,1,0,0,,2201CB,6201CB,ff,TJP Activation,0:Disabled;1:Enabled
+,762,24,24,1,0,0,,2201CE,6201CE,ff,PullDrift_Static_compensation Activation,0:Disabled;1:Enabled
+,762,24,31,1,1.5,0,,2201CF,6201CF,1ff,PullDrift_Static_compensation_Value,
+,762,24,24,1,0,0,,2201D0,6201D0,ff,PullDrift_dynamic_compensation Activation,0:disabled;1:enabled
+,762,24,39,0.01,0,2,km/h,2201D1,6201D1,ff,CAN Vehicle speed (main),
+,762,30,31,1,0,0,,2201D2,6201D2,ff,CAN PowerTrain Status (main),0:engine stopped;1:reserved;2:independant running engine;3:running engine-driven
+,762,24,24,1,0,0,,2201D3,6201D3,ff,CAN_DTC_filter,
+,762,24,39,1,0,0,,2201D4,6201D4,ff,Derating counter,
+,762,24,47,1,0,0,,2201D5,6201D5,ff,RackEndStop counter,
+,762,24,47,1,0,0,,2201D6,6201D6,ff,AntiKickBack counter,
+,762,24,47,1,0,0,,2201D7,6201D7,ff,HFP_Activation counter,
+,762,24,95,1,0,0,,2201D8,6201D8,4ff,HFP_Deactivation counter,
+,762,24,279,1,0,0,,2201D9,6201D9,4ff,LKA counter,
+,762,24,271,1,0,0,,2201DA,6201DA,4ff,LDW counter,
+,762,24,47,1,0,0,,2201DB,6201DB,ff,TJP simple counter,
+,762,24,271,1,0,0,,2201DC,6201DC,4ff,TJP counter,
+,762,24,183,1,0,0,,2201DD,6201DD,4ff,PDC counter,
+,762,24,39,1,0,0,,2201DE,6201DE,ff,InternalReset counter,
+,762,24,39,1,0,0,,2201DF,6201DF,ff,UnmanagedShutdown counter,
+,762,24,24,1,0,0,,2201E0,6201E0,ff,AntiKickBack currently active,0:Not active;1:Active
+,762,24,24,1,0,0,,2201E1,6201E1,ff,HandFreeParking currently active,0:Function not running;1:Function currently running
+,762,24,24,1,0,0,,2201E2,6201E2,ff,LaneKeepingAssist currently active,0:Not active;1:Active
+,762,24,24,1,0,0,,2201E3,6201E3,ff,LaneDepartureWarning currently active,0:Not active;1:Active
+,762,24,24,1,0,0,,2201E4,6201E4,ff,TrafficJamPilot currently active,0:Not active;1:Active
+,762,24,24,1,0,0,,2201E6,6201E6,ff,PullDriftCompensation currently active,0:Not active;1:Active
+,762,24,31,1,0,0,,2201E7,6201E7,ff,IdleStop Activation,"0:All flags disabled;1:Idle_stop flag enabled, others disabled;2:Coast_stop flag enabled, others disabled;4:Torque_on flag enabled, others disabled;5:Idle_stop and Torque_on flags enabled, others disabled;6:Coast_stop and Torque_on flags enabled, others disabled;7:Assist_authorize flag disabled, others enabled;8:Assist_authorize flag enabled, others disabled;9:Idle_stop and Assist_authorize flags enabled, others disabled;10:Coast_stop and Assist_authorize flags enabled, others disabled;11:Torque_on flag disabled, others enabled;12:Idle_stop and Coast_stop flags disabled, others enabled;13:Coast_stop flag disabled, others enabled;14:Idle_stop flag disabled, others enabled;15:All flags enabled"
+,762,24,51,1,0,0,km,2201E8,6201E8,ff,MileageAtFirstOccurrence,
+,762,24,31,1,0,0,,2201E9,6201E9,ff,ISS subSystemMode,0:Ramp up to Normal assist;1:Normal assist;3:IS EPS;2:CS EPS;7:Invalid (whenever SystemMode !=3 Normal Operation)
+,762,24,24,1,0,0,,2201EA,6201EA,ff,CAN_DTC_filter1 (main),
+,762,24,24,1,0,0,,2201EB,6201EB,ff,CAN_DTC_filter2 (main),
+,762,24,26,1,0,0,,2201EC,6201EC,ff,CAN_GADE signal,
+,762,24,24,1,0,0,,2201ED,6201ED,ff,Activation of ExportedRelativeAngle,0:disabled;1:enabled
+,762,24,24,1,0,0,,2201EE,6201EE,ff,Activation of BatteryDisconnection,0:Deco battery function disabled;1:Deco battery function enabled
+,762,24,24,1,0,0,,2201F4,6201F4,ff,Torque sensor offset DID writing activation,0:disabled;1:enabled
+,762,24,24,1,0,0,,220210,620210,ff,Status flag of CAN offset calculation,
+,762,24,55,0.1,214748365,1,°,220211,620211,1ff,Max_CAN-NeutralPointCalculation,
+,762,24,55,0.1,214748365,1,°,220212,620212,1ff,Min_CAN-NeutralPointCalculation,
+,762,24,24,1,0,0,,220213,620213,ff,StatusFlag_AverageCAN-NeutralPoint,0:Not ready;1:Ready
+,762,24,25,1,0,0,,220214,620214,ff,Status_Estimated_Neutral_Point,0:Ref accuracy > 15deg;1:Ref accuracy <= 15deg;2:Ref accuracy <= 7.5deg;3:Ref accuracy <= 5deg
+,762,24,39,0.1,3276.7,1,°,220215,620215,1ff,SWA_For_EPS(Latches-when-calculated),
+,762,24,39,0.1,3276.7,1,°,220216,620216,1ff,SWA_For_EPS,
+,762,24,24,1,0,0,,220217,620217,ff,StatusFlag(InitialEstimation),0:Not ready;1:Ready
+,762,24,39,1,0,0,,220218,620218,ff,Reliability-of-AutoCalibration,
+,762,24,39,1,0,0,,220219,620219,ff,EVR_average,
+,762,24,24,1,0,0,,220220,620220,ff,NeutralPointJudgementFlag,0:Not detected;1:Detected
+,762,24,25,1,0,0,,220221,620221,ff,NeutralPointSwitch,0:Init value;1:Estimate angle is used;2:CAN angle is used
+,762,24,31,1,0,0,,220222,620222,ff,NeutralPointJudgement,
+,762,24,39,0.1,3276.7,1,°,220223,620223,1ff,SWA_Corrected(Latches-when-calculated),
+,762,24,39,0.1,3276.7,1,°,220224,620224,1ff,Absolute_SWA(Latches-when-calculated),
+,762,24,26,1,0,0,,220225,620225,ff,SWA-Sensor_InternalStatus,0:Not initialised;1:Initialised;2:No Failure;3:Failure;4:Not calibrated;5:Calibrated
+,762,24,39,0.1,0,1,V,220226,620226,ff,BatteryVoltage-for-SWA-Improvement,
+,762,24,24,1,0,0,,220227,620227,ff,EngineStatus-for-SWA-Improvement,
+,762,24,24,1,0,0,,220228,620228,ff,SWA diagnosis activation,0:Disabled;1:Enabled
+,762,24,39,1,0,0,,220268,620268,ff,Wheelspeed_index_map_selector (Rear),
+,762,24,24,1,0,0,,22C000,62C000,ff,EPS_SWA activation,0:Disabled;1:Enabled (default)
+,762,24,31,1,0,0,,22C001,62C001,ff,SAM_Mode,
+,762,24,24,1,0,0,,22C001,62C001,ff,SAM_Mode_Logistic,0:Disabled;1:Enabled
+,762,24,27,1,0,0,,22C001,62C001,ff,SAM_Mode_State,0:Disabled               -;1:Disabled               --;2:Disabled               ---;3:Disabled               ----;4:Plant Init               -;5:Recovery;6:Plant Init;7:Operationnal;8:Logistic Mode    -;9:Logistic Mode    --;10:Logistic Mode    ---;11:Logistic Mode    ----;12:Logistic Mode    -----;13:Logistic Mode    ------;14:Logistic Mode    -------;15:Logistic Mode    --------
+,762,26,26,1,0,0,,22C001,62C001,ff,SAM_Mode_RackStroke,0:Not Calibrated;1:Calibrated
+,762,27,27,1,0,0,,22C001,62C001,ff,SAM_Mode_Zero,0:Not Calibrated;1:Calibrated
+,762,24,31,1,0,0,,22C002,62C002,ff,SAM_RecoveryL2L_OccurencesCounter,
+,762,24,39,0.1,3276.7,1,°,22C010,62C010,1ff,SAM_RackStroke_Reference,
+,762,24,39,0.1,3276.7,1,°,22C011,62C011,1ff,SAM_RackStroke_FromRecovery,
+,762,24,39,0.1,3276.7,1,°,22C100,62C100,1ff,SAM_Zero,
+,762,24,24,1,0,0,,22C300,62C300,ff,ASL_LogisticsModeTrigerredByCAN,0:disabled (default);1:enabled
+,762,24,71,1,0,0,,22D002,62D002,4ff,DebugInfo,
+,762,24,2543,1,0,0,,22DA00,62DA00,4ff,Sigma function A,
+,762,24,575,1,0,0,,22DA10,62DA10,4ff,Sigma function B,
+,762,24,575,1,0,0,,22DA11,62DA11,4ff,Sigma function C,
+,762,24,575,1,0,0,,22DA12,62DA12,4ff,Sigma function D,
+,762,24,575,1,0,0,,22DA13,62DA13,4ff,Sigma function E,
+,762,24,31,1,0,0,,22DAB0,62DAB0,ff,DiagnosticTriggerFrameFunctionActivation,0:disabled;1:enabled
+,762,24,39,1,0,0,,22EF01,62EF01,ff,Internal fault code (for DTC),
+,762,24,151,1,0,0,,22F010,62F010,2ff,Fingerprint,
+,762,24,103,1,0,0,,22F011,62F011,2ff,IndexSrvData,
+,762,24,103,1,0,0,,22F012,62F012,2ff,OperationalReference,
+,762,24,103,1,0,0,,22F013,62F013,2ff,Secondary Operational reference,
+,762,24,31,1,0,0,,22F062,62F062,ff,Virgin Flag,0:Virgin;255:Normal
+,762,24,55,0.01,0,2,,22F0D0,62F0D0,1ff,CAN Mileage,
+,762,24,31,1,0,0,,22F0D1,62F0D1,ff,DTC Occurence Counter,
+,762,24,279,1,0,0,,22F180,62F180,4ff,BootVersion,
+,762,24,103,1,0,0,,22F187,62F187,2ff,vehicleManufacturerSparePartNumber,
+,762,24,103,1,0,0,,22F188,62F188,2ff,vehicleManufacturerECUSoftwareNumber,
+,762,24,103,1,0,0,,22F18A,62F18A,2ff,systemSupplierIdentifier,
+,762,24,183,1,0,0,,22F18C,62F18C,2ff,ECUSerialNumber,
+,762,24,103,1,0,0,,22F18E,62F18E,2ff,VehicleManufacturerKitAssemblyPartNumber,
+,762,24,159,1,0,0,,22F190,62F190,2ff,VIN,
+,762,24,103,1,0,0,,22F191,62F191,2ff,vehicleManufacturerECUHardwareNumber,
+,762,24,159,1,0,0,,22F194,62F194,2ff,systemSupplierECUSoftwareNumber,
+,762,24,151,1,0,0,,22F195,62F195,2ff,systemSupplierECUSoftwareVersionNumber,
+,762,24,31,1,0,0,,22F1A0,62F1A0,ff,diagnosticVersion,
+,762,24,103,1,0,0,,22F1A1,62F1A1,2ff,VehicleManufacturerSparePartNumber_N,
+,762,24,103,1,0,0,,22F1A2,62F1A2,2ff,ConfigurationDataReferenceAfterConfigurationProcess,
+,762,24,151,1,0,0,,22FD00,62FD00,4ff,Digest,
+,762,24,151,1,0,0,,22FD01,62FD01,4ff,Digest1,
+,762,24,2071,1,0,0,,22FD03,62FD03,4ff,Digest3,

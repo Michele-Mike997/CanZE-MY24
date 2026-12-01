@@ -1,0 +1,1096 @@
+0070,Outside Temperature Sensor
+00b1,CABIN HEATER WATER TEMPERATURE SENSOR
+0195,ENGINE OIL TEMPERATURE SENSOR
+032f,"Engine , Internal Combustion Engine"
+0480,Motor Fan Relay
+0495,Engine FAN unit 1
+04b8,Engine Hood State
+0530,FREON PRESSURE SENSOR
+0560,Electronic Control Unit
+0564,CRUISE CONTROL (Automatic Speed Control)
+0571,NORMALLY CLOSE BRAKE SWITCH
+0582,Mastervac
+059f,GRILLE SHUTTER
+05a9,GRILLE SHUTTER 2nd
+060a,Monitoring Processor Performance
+060b,A/D Processing Performance
+060c,Main Processor Performance
+061a,Safety
+061b,Reset ECU
+062f,EEPROM read diagnosis related with OBD label
+065a,"producer, produce(alternator, bsg or dcdc)"
+0685,EGI/MAIN CONTROL RELAY FOR POWER LATCH
+06b0,Power supply for bank 1
+06b3,Power supply for bank 2
+06e6,Power supply for bank 3
+071a,Drive button
+071d,Neutral button
+0780,Lever Monitoring
+078f,Reverse button
+07e4,general Park function
+07e8,eShifter system failure
+081c,Park Button
+0821,Pluristable levr acquired by PWM sensor
+08a4,Park position acquired by PWM sensor
+08a6,external acquired monostable lever
+0910,GearBox Actuator selection
+0928,shift-lock
+0a08,14V DC-to-DC electrical converter (direct current) to (direct current)
+0a0a,Accessories High Voltage connector
+0a27,Battery
+0a78,E-motor 1 overheating warning level 1 for GBT display
+0a79,E-motor 1 overheating warning level 2 for GBT display
+0a7d,PowerCut Level 1
+0a7e,High Voltage Battery Pressure
+0a8b,14V electrical power network
+0a91,Inverter 2 operating mode
+0aa6,High-Voltage system Insulation resistance failure level 2
+0ad9,High-Voltage relay P1
+0add,High-Voltage relay P2
+0ae4,High-Voltage relay A
+0af8,High-Voltage BUS  voltage
+0b33,High-Voltage connection
+0c32,Hybrid/EV Battery Cooling System \
+0c47,electrical powertrain cooling pump
+0c4b,electrical powertrain cooling pump feedback signal
+0c78,Hybrid/EV HV network Precharge
+0ca6,DC Combo charger current
+0cc7,lid unlocked switch1
+0ccc,Charge plug unlock switch 1
+0cd1,HV charge lid lock/unlock actuator 1
+0cdf,HV battery cooling valve for thermal management
+0cf3,control pilot
+0d07,CHAdeMO DC P relay
+0d0a,DC Charge Relay Positive
+0d0e,CHAdeMO DC N relay
+0d11,DC Charge Relay Negative
+0d15,Direct Current of Charge High Voltage connector Interlock
+0d91,Charge plug lock actuator 1
+0d99,AC plug temperature sensor 1
+0de8,Battery coolant valve
+0e5f,AC plug temperature
+0e6a,CHAdeMO DC P/N relay
+0ee7,DC CHAdeMO plug temperature
+1215,Battery water pump 48V
+1218,feedback for ELECTRICAL WATER PUMP FOR HEATER
+1220,CABIN HEATER WATER PUMP FEEDBAC
+1221,2-way valve for heat recovery function
+1224,High voltage battery cooling pump feedback signal
+122b,Battery Cooling System
+1600,EEPROM write diagnosis related with OBD label
+1601,EEPROM write diagnosis related with non OBD label
+1602,EEPROM allarea check
+1603,EEPROM read diagnosis related with non OBD label
+1700,Battery Management System 1 PRUN
+1701,Battery Management System 1 FAIL 2
+1702,Battery Management System 1 FAIL 1
+1703,Battery Management System 2 PRUN
+1704,HSG High Voltage Connector interlock
+1705,Battery Management System 2 Safety mode 1
+1706,Alternative Current High Voltage connector interlock
+1707,High Voltage  PTC High Voltage connector Interlock
+1708,EV Inverter 1 High Voltage connector interlock
+1709,Battery Management System 2 FAIL 2
+170a,Battery Management System (BMS) operating type
+170b,High Voltage Battery Fuse  Lid interlock
+170c,High Voltage Battery Load interlock
+170d,High-Voltage bus with 2 voltage sensors
+170e,High-Voltage bus with 3 voltages sensors
+1711,Inverter 1 High Voltage  PTC High Voltage Connector Interlock
+1712,Battery Management System 1 Safety mode 1
+1713,Battery Management System 2 FAIL 1
+1714,bms connection authorisation
+1715,Charge High Voltage Connector Interlock
+1716,HVB generator failure mode (\
+1717,High Voltage Battery HV PTC Connector Interlock
+1718,High Voltage Battery  Interlock
+1719,High-Voltage Battery Power
+171a,Pressure sensors in High Voltage Battery
+171b,High-Voltage disconnection fail
+171c,High-Voltage relays A or P1
+171d,High-Voltage relays A or P2
+171e,High Voltage System Connector Interlock 1
+171f,High Voltage system connector interlock 2
+1720,High Voltage system connector interlock 3
+1721,High Voltage system connector interlock 4
+1722,High-Voltage system Insulation resistance failure level 1
+1723,Inverter 1 Accessories High Voltage connector Interlock
+1724,Inverter 1 FAIL 1
+1725,inverter 1 FAIL 2
+1726,Inverter 1 High Voltage connector Interlock
+1727,Inverter 1 to High-Voltage PTC and compressor interlock
+1728,Inverter 1 Safety Mode 1
+1729,Inverter 2 FAIL 1
+172a,Inverter 2 FAIL 2
+172b,Inverter 2 High voltage connector Interlock
+172c,inverter 2 safety mode 1
+172d,LOCO Inverter 1 High Voltage Connector interlock
+172e,power save level 1
+172f,power save level 2
+1730,power save level 3
+1731,power save level 4
+1732,Service Plug High Voltage Connector Interlock
+1733,Rear inverter High Voltage  connector Interlock
+1734,BAT VE 14V supply relay
+1737,PWT 14V supply relay
+173a,Pressure sensor #1 in High Voltage Battery
+173e,Pressure sensor #2 in High Voltage Battery
+1743,E-motor 2 overheating warning level 1 for GBT display
+1744,E-motor 2 overheating warning level 2 for GBT display
+1749,HVBattery PowerCut State
+174c,DC Box Relay
+174d,hv relay p1 and p2
+1750,Inverter 3 Fail1
+1751,Inverter 3 fail 2
+1752,Inverter 3 Safety mode 1
+177d,PowerCut Level 2
+177e,PowerCut Level 3
+178a,High-Voltage disconnection
+178e,PEB Lid Interlock
+178f,Inverter 4 High Voltage connector interlock
+1790,Inverter 5 High Voltage connector interlock
+1795,DCDC eComp InterlockState
+1796,DCDC Access InterlockState
+1797,DCDC ePTC InterlockState
+1798,Inverter 4 FAIL 1
+1799,Inverter 4 FAIL 2
+179a,Inverter 4 Safety mode Fail 1
+179b,Inverter 5 FAIL 1
+179c,Inverter 5 FAIL 2
+179d,Inverter 5 Safety mode Fail 1
+179e,Show Room Mode
+17a0,V2L inside interlock connector
+17a2,HV harness temperature estimation
+17a5,Power electronics box front harness
+17a7,Power elctronics box rear harness
+17a9,Inverter 1 FAIL 6
+17aa,Inverter 2 FAIL 6
+17ab,Inverter 3 FAIL 6
+17ac,Inverter 4 FAIL 6
+17ad,Inverter 5 FAIL 6
+1a01,Reverse Lamp Supply Control Relay
+1a04,Monostable levr
+1a05,sailing
+1a0b,Park
+1c00,Safety Battery (used only for level 2)
+1c01,"A/D Processing Performance, latent fault"
+1c02,"ECU, latent fault."
+1c03,"Main Processor Performance, latent fault."
+1c04,"Monitoring Processor Performance, latent fault"
+1c05,Other ECU performance.
+1c06,"Other ECU performance, latent fault."
+1c07,Safety High-Voltage system Insulation resistance failure level 2
+1c08,[Device] : Battery management system safety mode 1 (for safety level 2)
+1c0a,[Device] : Driveline state target
+1c0c,ADC for HV charge (for safety)
+1c0d,[Device] : powertrain
+1c0e,E-Motor 1
+1c0f,jaw friction on the emot
+1c10,Fuel Injector Control Performance
+1c12,[Device] : HEVC reset request
+1c13,RL78 Controller charge for Safety
+1c14,Stability monitoring for all wheel drive
+1c16,E-Motor 3
+1c17,No Response to Deceleration Request for Safety
+1c18,ATV Stability Diagnosis
+1d02,Battery Set Point Generator Status v2
+1d15,EEM_StaticPowerLimitationRequest reception for diagnosis
+1d18,14V Voltage and current information
+1e06,ERRM diagnosis identifier of T_ES_HW
+1e07,ERRM diagnosis identifier of T_ES_ATIC_PLAUS_MAX
+1e08,ERRM diagnosis identifier of T_ES_ATIC_PLAUS_MIN
+1e83,AC 2 way valve low pressure
+1e86,Ball valve
+1e88,HVCH Water Temperature sensor failure
+1e8a,Battery inlet temperature sensor
+1e8b,Battery outlet temperature sensor
+1e8c,3 ways valve
+1e8d,EXV Battery cooling
+1e8e,EXV evapo failure
+1e8f,EXV Battery heating
+1e91,HV PTC fault type
+1e92,Inner condenser outlet temperature sensor
+1e96,Left hot source temperature senor
+1e98,Right hot source temperature senor
+1e9a,Td sensor
+1e9b,Ts sensor
+1e9c,Water condenser inlet temperature sensor
+1ea0,Water condenser outlet temperature sensor
+1eb0,[Device] High voltage PTC battery fault type
+1eb1,Outer condenser temp. sensor EE diagnosis
+1eb6,Inner condenser inlet temperature sensor
+1ee1,FREON PRESSURE SENSOR diagnosis in ASW
+1f02,VehicleSpeed
+1f07,CRUISE CONTROL Digital Steering Switch
+1f08,ADASCarousel_AuthorizedMode reception
+1f09,ADAS request signal
+1f0a,CRUISE CONTROL activation flag
+1f0b,CRUISE CONTROL activation flag for safety
+1f0c,CRUISE CONTROL Steering Switch
+1f0d,CRUISE CONTROL wheel torque command
+1f2a,Wheel speed
+1f2b,WSMG torque request
+1f81,NORMALLY OPEN BRAKE SWITCH
+1f84,BrakeSwitchFailure_ V2 signal created by BCM
+1f85,Accelerator Pedal Position Sensor \
+1f86,Accelerator Pedal Position Sensor \
+1f87,Brake
+2120,Throttle/Pedal Position Sensor/Switch \
+2125,Throttle/Pedal Position Sensor/Switch \
+2138,ACCELERATOR POSITION SENSOR
+2299,Brake Override System
+245a,By Pass Exhaust Gas Recirculation  Valve Position
+2610,ERRM diagnosis identifier of T_ES_ATIC_CHK
+26df,Power supply for bank 4
+271a,Park position sensor
+2793,eShifter failure type
+2887,Park pawl actuator
+2d44,HV electric air conditioning (AC) compressor fault type
+2d8a,Engine FAN unit 2
+2db7,PEB Charger Interlock
+2df4,CABIN HEATER WATER PUMP
+2e4a,Accessory box / Connexion box temperature
+2e98,DC lid close switch
+2e9d,HV charge lid lock/unlock actuator 2
+2ebf,Immediate charge switch
+3000,light control management
+3001,light control management 1
+3002,light control management 2
+3003,detection logic
+3004,S3 switch
+3005,det logic for type 1 plug
+3006,on-board charger fault type 1
+3007,on-board charger fault type 2
+3008,on-board charger fault type 3
+3009,on-board charger fault type 4
+300a,AC plug temperature sensor 2
+300b,on-board charger fault type 5
+300c,on-board charger fault type 6
+300e,S2 switch
+3010,High-Voltage Battery State of Charge
+3011,On board charger RMS voltage
+3014,Charge plug
+3015,AC plug temperature 3
+3016,AC plug temperature sensor 4
+3017,DC plug temperature sensor 2
+3018,CPLC : Fault type 4
+3019,CPLC : Fault type 5
+301a,AC lid close switch
+301b,FS charge relay
+301c,CHAdeMO V2H system
+301d,"CHOKO , CHAdeMO switch (k)"
+3020,Fault type 6
+3021,CPLC : Fault type 7
+3022,CPLC : Fault type 8
+3023,CPLC : Fault type 9
+3024,CPLC : Fault type 10
+3025,CPLC : Fault type 11
+3026,CPLC : Fault type 12
+3027,DC inlet high voltage presence sensor
+3028,DC plug temperature
+302a,CHAdeMO communication status
+302b,DC ChadeMO charger
+302c,DC CHAdeMO charger voltage
+302d,DC CHAdeMO charger current
+302f,D1 switch
+3031,D2 switch
+303b,HV charge stop switch
+303c,DC Combo charger
+303f,DC Combo charger voltage
+3043,HV voltage presence sensor
+3044,DC Combo charge plug temperature
+3045,Any Combo DC relay (P or N)
+3046,Combo DC relay P and N
+304a,CHAdeMO V2H PIN3
+304c,Communication between CPLC and BCM
+304d,Communication between CPLC and EVSE
+304e,CPLC Power Supply
+3052,Hood charging indicator
+3055,[Device] Multiple on
+3056,[Device] Multiple on_1
+3060,Plug and Charge
+3069,CPLC : Fault type 1
+306a,CPLC : Fault type 2
+306b,CPLC : Fault type 3
+306c,DC plug temperature sensor 1
+306d,On-board charger
+306e,On board Charger mode state
+306f,Charging profile
+3070,On Board charger insulation
+3071,S0 Switch
+3072,Vehicle to X OBC RMS current
+3073,Vehicle to X SOC
+3074,Vehicle to X SOC stop
+3077,v2l OBC RMS Voltage
+3079,on-board charger fault type 7
+307a,Device for diagnostic for v2l switch plug Events
+307b,AC Charge Current
+307e,S2 Relay opening counter
+3082,On Board Charger mode state for V2L
+3083,V2L inside socket temperature
+3089,Vehicle to grid stop under SOC min
+5a46,Stop Lamp Relay
+c001,RE ElecMachine Speed HV
+c073,V-CAN Bus-off Check
+c07a,PT-CAN Bus-off Check
+c103,eShiftAct_MovementState
+c104,Idle Speed Control Internal Request
+c109,Fuel Level Displayed
+c111,Cell maximum voltage threshold
+c116,CHG Water Temperature
+c11d,Drive mode request for AWD
+c122,Slope Estimation
+c126,Steering wheel angle correction
+c129,Brake Pedal Position
+c12d,RE Electric Machine Maximum Generator Torque
+c14b,RE inverter temperature
+c164,RE Right inverter HV Network Voltage
+c165,AC ecomponent interlock open connector
+c182,LIN LCM Light Control Management 1 Unit
+c183,LIN LCM2 Light Control Management 2 Unit
+c19b,EngineFanBay1_OverTemperature
+c1b6,air conditioning (AC) de-icing request
+c284,LIN CAV Controlled Air Vent - Airflap
+c287,LIN OP Gearbox Oil Pump Unit
+c294,RE Electric Powertrain Management State
+c29f,Evap Leak Check Pressure
+c401,OEMmode
+c411,ME_RefuseToSleep
+c412,ICE Minimum Voltage by ECM
+c416,Electronic Stability Control_TorqueControlType
+c418,Brake lamp Status
+c41e,Electrical Torque Splitter Wheel Torque Request
+c423,Vehicle Speed Display
+c425,BattCoolingValveState
+c427,ICE ECM Verlog Status
+c42a,V2X_EVSE sequence Number
+c42b,Vehicle motion control (VMC) Wheel Torque Max Limit Request
+c42f,ICE CAV Position FeedBack
+c44c,Combo_EVSEMaximumCurrentLimit_v2
+c456,Hybrid starter generator Elec Machine Temperature
+c4a2,HeatingPadCurrent2
+c4ba,Battery Voltage
+c4be,Combo DC extended connect status
+c4c0,BMS : fault type
+c551,Airbag Crash Order
+c574,Driver Mode Request from IVI Module
+c57d,Hood Charge Indicator for LIN
+c585,LIN CAV Airflap Position Feedback
+c588,LIN OP Gearbox Oil Pump Target Speed feedback
+c58a,RE_Dual_InverterCurrent
+c593,RE_RefuseToSleep
+c594,ICE engine coolant temperature
+c596,AC charge Minimum Power Limit
+c599,DCDC : Fault type
+c5aa,EngineFanBay1_Derating
+c5ac,ICE Intake Air Temperature
+c5b5,Advanced Emergency Braking System (AEB) brake wheel torque order
+c603,Absolute tank pressure sensor
+c611,Air temperature median
+c623,High voltage battery water pump request
+c625,CanisterPressureSensor
+c630,RE PEBWaterTemp HV
+c632,ICE Engine Fan Speed Request PWM
+c633,LIN MFCU Engine Fan Bay 2 Unit
+c63f,WaterValve1_PositionFeedback
+c643,RE Left Electric Machine temperature
+c668,Remaining distance for oil change
+c675,FrRr Relative Target Speed VMC v2
+c676,Fuel Cut Inhibition Status
+d000,ME Control Mode Status
+d002,Raw Fuel Gauge Resistance
+d003,HV Battery Serial Number
+d004,LIN HEVC Hybrid Electric Vehicle Controller
+d005,LIN2 HEVC Hybrid Electric Vehicle Controller
+d008,Elecric Machine Maximum Power
+d009,Electric Machine Temperature
+d00a,ME Inter lock Motor
+d00b,Electric Power Train Mngt State
+d00c,RE Electric Machine Torque HV
+d00d,ME Rotor Temperature
+d00e,ME Stator Temperature
+d00f,Electric Machine Speed HV
+d012,RE Inverter HV Network Voltage
+d013,Available Energy
+d014,Available Power Short Term
+d015,Inverter Current
+d016,Next Mission High Voltage Battery AvailablePower
+d017,ME Inverter Current
+d018,Cell highest Voltage
+d019,Cell Lowest Voltage
+d01d,ICE Specific Maximum EngineTorque
+d01e,ICE Specific Minimum EngineTorque
+d01f,ICE Torque Loss
+d020,Producer Voltage Request
+d021,ICE atmospheric  pressure
+d022,Hybrid starter generator Verlog Status
+d023,ME Verlog Status
+d024,Hybrid starter generator Inverter Temperature
+d025,Battery Cooling Loop Temperature 48V
+d026,High Voltage  Battery Cooling Loop Temperature
+d028,High Voltage Battery Temperature
+d02b,PEB Water Temp
+d02c,InverterTemp
+d02d,DCDC WaterTemp
+d02e,HVB Maximum Temperature Probe HV
+d02f,HVB Minimum Temperature Probe HV
+d030,Hybrid starter generator Elec Power Train management State
+d031,Hybrid starter generator Interlock FuseLid
+d032,ME Interlock HV accessories
+d036,High Voltage Battery Instant Current
+d037,End Of Charge Request
+d038,Charge Available Charging Power
+d039,Charge Load State
+d03a,Charge Temperature
+d044,LIN CAV Airflap Diagnosis
+d045,LIN CAV Airflap Feedback Initialisation
+d048,LIN OP Gearbox Oil Pump Actual Speed feedback
+d049,LIN OP Gearbox Oil Pump Voltage Status
+d04a,LIN OP Gearbox Oil Pump Temerature Status
+d04b,LIN OP Gearbox Oil Pump Current Status
+d04c,Generated Power Short Term
+d04d,High Voltage Battery Maximum Capacity
+d04e,ICE Engine Absolute Load
+d04f,ICE Ign Cycle Count
+d050,ICE Specific Maximum Engine RPM
+d051,ICE Specific Minimum Engine RPM
+d052,LIN MFCU Engine Fan Bay 1 Unit
+d053,LIN GBD Gearbox Display Unit
+d057,AC Flap Front Left Distribute Position
+d058,Tank Pressure Sensor
+d059,Adaptive Cruise Control(ACC) : Raw value of brake wheel torque request
+d05a,Anti-lock braking system(ABS) : In-regulation
+d05b,Anti-lock braking system(ABS) : Malfunction
+d05e,Driver Mode Request from BCM Module
+d05f,ADAPTATIVE CRUISE CONTROL (ACC) brake wheel torque order
+d060,ADAPTATIVE CRUISE CONTROL (ACC) Status
+d061,Electrical Power Drived
+d064,ADAPTATIVE CRUISE CONTROL (ACC) - Electronic Stability Control Coherence
+d065,Electrical Torque Splitter Torque Limitation Request
+d069,ADAPTATIVE CRUISE CONTROL (ACC) stop auto forbidden 2
+d06c,Emergency Assist for Pedal misapplication (EAP) PWT wheel torque order
+d06d,Advanced driver assistance system (ADAS) failure
+d06e,Advanced driver assistance system (ADAS) PWT wheel torque request
+d073,Diagnosed Fuel Low
+d078,Active Parking Aid/Assist (APA) failure 2
+d07b,Cruise Control Inhibit Request
+d07c,Brake Pressure
+d07d,Active Parking Aid/Assist (APA) status 2
+d07e,Parking Brake Status
+d07f,Brake Info Status
+d080,Anti slip regulation (ASR) Dynamic Wheel Torque Request
+d082,Deceleration slip regulation (MSR) Wheel Torque Request
+d083,Brake Pedal Pressed Driver
+d085,Hill decent control Status
+d088,Wheel Speed Front Right
+d08b,Mastervac Pressure Sensor
+d08c,Global PWT wheel torque request
+d08e,Ignition Supply Confirmation
+d092,PWT wheel torque limitation order
+d093,PWT wheel torque limitation request
+d095,Longitudinal Acceleration
+d099,WheelSpeed Rear Left
+d09a,WheelSpeed Rear Right
+d09b,Global PWT wheel torque order
+d09c,Wheel torque limitation request 2
+d09e,Vehicle DistanceTotalizer
+d09f,Transversal Acceleration Sensor
+d0a0,Wheel torque limitation request
+d0a1,SupportKeyJudgement
+d0a3,Stop Lamp Diagnosis
+d0a4,Wheel torque limitation order
+d0a5,Overspeed prevention speed limit
+d0ab,Overspeed prevention setpoint speed
+d0ad,VehicleSpeedSign
+d0ae,VehicleSpeed Body
+d0b4,AbsoluteTime Since 1rst Ignition
+d0b6,Vehicle Status
+d0b7,Auto Park (APK) PWT wheel torque request
+d0bc,Advanced Emergency Braking System (AEB) PWT wheel torque order
+d0bd,Auto Brake Performance Status
+d0be,Emergency Engine Stop
+d0bf,Driver Door State
+d0c0,Driver Safety Belt Buckle State
+d0c3,Driver Seat Belt Failure State
+d0c4,Advanced Emergency Braking System (AEB) brake wheel torque order 2
+d0cf,Anti slip regulation (ASR)  Static Wheel Torque Request
+d0d4,Wheel Speed Front Left
+d0d5,Vehicle motion control (VMC) Wheel Torque Max Limit Order
+d0d7,Anti Slip Regulation(AS) : In regulation
+d0df,Brake Switch Failure
+d0e5,Active Yaw Control (AYC) : In-Regulation
+d0e6,Active Yaw Control (AYC) : Malfunction
+d0e7,Body Control Module (BCM) : Steering Switches Failure
+d0e8,Body Control Module (BCM) : Steering Switches Status
+d0f3,Chassis Domain Module (CDM) : Fault type
+d0f8,Combo Electric Vehicle Supply Equipment(EVSE) peak current ripple
+d0f9,CPLC : Communication status
+d0fa,CPLC : Fault type
+d0fd,DC charge : CAN connect status
+d100,Delivery mode information
+d101,Driver Door Status supposed failure
+d103,Electrical brake wheel torque request
+d104,Engine stop driver requested
+d106,Electronic Stability Control (ESC) : Malfunction
+d108,Front brake wheel torque
+d10e,GADE
+d10f,Global Brake wheel torque order
+d111,Global Powertrain coast limit torque request
+d11f,Arbitrary Lateral Control Status
+d121,Raw Longitudinal acceleration
+d126,Deceleration Slip Regulation (MSR) in Regualtion
+d12a,Parking Brake Binding Status
+d12b,Passenger Door state
+d12f,Rear left door state
+d130,Rear right door state
+d132,Regenerative brake malfunction for Vehicle Dynamic Control
+d133,Remote Engine Start (RES) status
+d135,Rear brake wheel torque
+d136,Rear electric brake wheel torque request
+d13a,Rear wheel torque proposal for Vehicle Motion Control (VMC)
+d13c,RST Boost button
+d13e,Shift Control Unit (SCU) Switch
+d13f,Shift Control Unit (SCU) for Lever Position 1
+d140,Shift Control Unit (SCU) for Lever Position 2
+d141,Shift Control Unit (SCU) for Lever Position 3
+d142,Shift Control Unit (SCU) for Lever Position 4
+d143,Shift Control Unit (SCU) for Lever Position 5
+d144,Parking Status for Shift Control Unit (SCU)
+d147,Shift Paddle Failure
+d148,Shift Paddle Request
+d14a,Road slope(RS) :  Slope estimation permit
+d14d,Body Control Module(BCM) : Starting mode
+d151,Tail Gate Status
+d152,Braking Wheel Torque Target
+d156,Transversal Accelaration raw value
+d158,WakeUpSleepCommand
+d159,Vehicle Dynamic Control :MIL Lamp
+d15a,Vehicle Dynamic Control : Stand still status
+d15b,ICE engine coolant temperature failure
+d160,Yaw Rate Correction
+d162,YMC Request Flag
+d163,BMS : High network voltage system
+d164,BMS : Positive temperature coefficient for interlock highvoltage battery
+d165,BMS : Charger connecter for interlock highvoltage battery
+d166,BMS : Charger fuseLid for interlock highvoltage battery
+d167,BMS : Connector for interlock highvoltage battery
+d168,BMS : Interlock service plug
+d169,BMS : Refuse to sleep
+d16a,Battery Management System 2 (BMS2) : Fault type
+d16b,Battery Management System 2 (BMS2) : Refuse to sleep
+d16c,Charging power
+d16d,Charge fuseLid interlock
+d16e,Charge high voltage accessories interlock
+d16f,Charge high voltage accessories 2 interlock
+d170,Charge Direct current(DC) interlock state
+d171,Charge Direct current(DC) voltage
+d172,Charge Main switch Alternating current (AC) interlock state
+d173,DCDC : Refuse to sleep
+d174,DCDC : Current output
+d175,DCDC : State
+d176,Earth resistance value
+d177,Electrical machine working mode
+d178,Fast charger relay status
+d17a,Generated power v3
+d17b,Hybrid starter generator(HSG) : Control mode status
+d17c,Hybrid starter generator(HSG) : Deactivation status
+d17d,Hybrid starter generator(HSG) : Electrical machine acceleration
+d17e,HSG : Electrical machine maximum generation torque
+d17f,HSG : Electrical machine maximum motor torque
+d180,HSG : Electrical machine maximum power v2
+d181,Hybrid starter generator(HSG) : Electrical machine speed
+d182,Hybrid starter generator(HSG) : Electrical machine torque
+d183,HSG : Electrical machine torque estimation
+d185,Hybrid starter generator(HSG) : High voltage interlock connector
+d186,Hybrid starter generator(HSG) : Interlock motor
+d187,Hybrid starter generator(HSG) : Inverter current
+d189,High voltage battery health v2
+d18a,High voltage battery instant current v3
+d18b,High voltage maximum battery temperature
+d18c,High voltage isolation impedance
+d18d,RCY of high voltage isolation impedance
+d18e,High voltage power connection
+d18f,RCY of high voltage power connection
+d190,ICE cranking authorization of Engine control module (ECM)
+d191,ICE deactivation status
+d192,ICE Engine RPM
+d194,ICE Engine status
+d195,ICE maximum dynamic torque available v2
+d196,ICE maximum static torque v2
+d197,ICE mean effective torque v2
+d198,ICE minimum basic torque v2
+d19a,ICE torque request status
+d19b,Inverter high voltage network
+d19c,LBC PRUN answer
+d19d,RCY LBC PRUN answer
+d19f,Main switch of RMS current
+d1a0,Main switch of RMS voltage
+d1a1,Maximum current available in system
+d1a2,ME : Deactivation status
+d1a3,ME : Electrical machine acceleration
+d1a4,ME : Electrical machine maximum generation torque
+d1a6,ME : High voltage electrical machine torque
+d1a8,ME : Risol check mode status
+d1a9,Number of phases used
+d1aa,Operating type status
+d1ab,RCY Operating type status
+d1b1,Risol conversion status
+d1b6,BMS User SOC Battery - 48V
+d1b7,BMS Energy Per Unit SOC Battery - 48V
+d1b9,BMS HV Battery Minimun Temperature - 48V
+d1ba,BMS Available Power - 48V
+d1bd,BMS Battery SOC - 48V
+d1c4,DCDC Temperature - 48V
+d1c5,DCDC Network Voltage - 48V
+d1c6,DCDC Input Power on High Voltage Network - 48V
+d1f0,Hybrid - MaxEngineSpeedRequest
+d1f1,Hybrid - CoefEngineTorqueModification
+d1f2,Hybrid - FaultType
+d1f5,DC-to-DC electrical converter maximum 12V current available
+d1f7,ADAS mode status
+d1f9,DC inlet Voltage
+d1fb,eShifter_Button1
+d1fc,eShifter_Button1 failure
+d1fd,eShifter_Button2
+d1fe,eShifter_Button2 failure
+d1ff,eShifter_Button3
+d200,eShifter_Button3 failure
+d201,eShifter_Button4
+d202,eShifter_Button4 failure
+d203,eShifter_Multiplewarningrequest
+d204,eShifter_SystemFailureType
+d205,EVSE Minimum discharge voltage Limitation
+d20b,LIN Oil Pump Status
+d211,Accumulated Current Charge
+d213,Cumulated Balancing Time_HV
+d214,Cumulated Capacity Balanced_HV
+d215,Cumulated Energy Charged
+d216,Cumulated Energy Disharged
+d217,ICE_Main_eWP_SpeedFeedback
+d218,ICE_Main eWaterPump SpeedRequest
+d219,ICE_GearboxOilTemperature
+d21a,ICE_Wcac Water Cool Pump Feedback
+d21b,ICE_Wcac Water Cool Pump Request
+d21c,ICE_Wcac Water Cool Temp
+d21d,Water charge air cooler (WCAC) coolant PWM
+d21e,RESPreSoak_NextDriverArrivalTime
+d21f,HeatingPadCurrent
+d220,ATV_YawRateRequest
+d222,PresoakProg_HVACmode
+d223,DCcharge_CurrentChargeDuration
+d224,PoweratQCstation
+d225,SOCPredictedAtQCStation
+d226,HVB_TempMaxBegCooling_Threshold
+d227,HVB_TempMinBegHeating_Threshold
+d228,DCcharge_RemainChargingTime
+d229,DCcharge_EVSEMaximumCurrentLimit
+d22a,HVB_TempMaxStopCooling_Threshold
+d22b,DCcharge_EVSEMinimumCurrentLimit
+d22d,ElecMachineSpeed_HV_v2
+d22e,DCcharge_EVSEminVoltageLimit
+d22f,RE_DeactivationStatus_HV
+d231,DCcharge_EVSEoutputEnergy
+d233,DCcharge_EVSEPresentCurrent
+d235,Device] CHAdeMO_ThresholdVoltage
+d236,SC_TargetSOC
+d239,BattCoolingDiag
+d23a,EngineFanBay2_InternalHWError
+d23c,EngineFanBay1_OverCurrent
+d23d,EngineFanBay1_InternalHWError
+d23e,EngineFanBay2_Derating
+d23f,EngineFanBay2_OverCurrent
+d240,ME_Access_InterlockState
+d241,ME_CHG_InterlockState
+d242,AC_CabinTemperature
+d243,WaterValve1 LIN Frame
+d244,Electric Machine Max Motor Torque
+d245,Purge Flow Completion HV
+d246,Shift Control Unit (SCU) system failure type
+d247,RE_ElecMachineWorkingMode_HV
+d248,ME_OilTemperature _v2
+d249,RE_OilTemperature_v2
+d24a,RE_RotorTemperature
+d24b,RE_StatorTemperature
+d24c,EngineFanBay1_SupplyVoltageError
+d24d,EngineFanBay1_RotorBlocked_Failure
+d24e,EngineFanBay1_HealableError
+d24f,EngineFanBay1_RequestFeedbackFailure
+d250,EngineFanBay2_SupplyVoltageError
+d251,EngineFanBay2_RotorBlocked_Failure
+d252,EngineFanBay2_HealableError
+d253,EngineFanBay2_RequestFeedbackFailure
+d254,Combo_EVSEMinimumCurrentLimit_v2
+d255,CHGRefuseToSleep
+d256,HECM_RefuseToSleep
+d257,HSG_RefusetoSleep
+d258,REL_RefuseToSleep
+d259,RER_RefuseToSleep
+d25c,Combo_EVSEMaximumPowerLimit_v2
+d260,ACCustomerCurrentLimit
+d261,BMS_Charge_Power_Status
+d262,BMS_Discharge_Power_Status
+d263,BMS_MILLamp
+d264,Bat_Inlet_Temp_Sens_Diag
+d265,Bat_Outlet_Temp_Sens_Diag
+d266,CboxTempSensor_HV
+d267,ChillerInletTemperatureState
+d268,ChillerInletTemperatureValue
+d269,ChillerOutletTemperatureState
+d26a,ChillerOutletTemperatureValue
+d26b,Compressor_Diagnosis_Status
+d26c,Compr_Internal_Error_diagnosis
+d26d,Compr_Internal_Error_Status
+d26e,Compr_Interface_Error_diagnosis
+d26f,Compr_Interface_Error_Status
+d270,Compr_Inverter_High_Temp_diag
+d271,Compr_Inverter_High_Temp_Status
+d272,Compr_Inverter_over_Heating_diag
+d273,Compr_Inverter_Over_Heat_status
+d274,Compr_LIN_Communication_Status
+d275,Compr_LIN_Error_diagnosis
+d276,Compr_Motor_Control_Fault_diag
+d277,Compr_Motor_Control_Fault_status
+d278,Compr_Over_Load_Warning_diag
+d279,Compr_Over_Load_Warning_Status
+d27a,Compressor_RPM_Diagnosis
+d27b,Compr_Sensor_Error_diagnosis
+d27c,Compr_Sensor_Error_status
+d27d,COND_eEXP_Valve_Diag_Status
+d27e,COND_eEXP_Valve_Stuck_Diagnosis
+d27f,COND_Out_Temp_Sens_Diag
+d280,CPLC_CALID1
+d281,CPLC_CALID2
+d282,CPLC_CVN
+d285,EngineFanBay1_MemoryError
+d286,EngineFanBay1_TempSensorError
+d288,eEPR_Diag
+d289,eShifter
+d28a,EVAPO_eEXP_Valve_Stuck_Diagnosis
+d28b,EVAPO_Ref_Temp_Sens_Diag
+d28c,AC_EvaporatorTempSensorState
+d28d,EVBattDiag
+d28e,EVHeatingModeDiag
+d28f,ExternalTempFaultFlag_v2
+d290,e_EXP_Valve_Diagnosis_Status
+d291,e_EXP_Valve_Stuck_Diagnosis
+d292,EXVBattCoolingDiag
+d293,EXVBattStatus
+d294,EXVHeatingDiag
+d295,HPCU_CalID1
+d296,HPCU_CalID2
+d297,HPCU_CANfailure_With_HVAC
+d298,HPCU_CVN
+d299,HPCU_Diagnosis_Status
+d29a,HVAC_CalID1
+d29b,HVAC_CalID2
+d29c,HVAC_CVN
+d29d,HVBatInstantCurrent_v4
+d29e,HVPTCbatt_FaultType
+d29f,InnerCondInletTempDiag
+d2a0,InnerCondOutletTempDiag
+d2a1,ME_InverterFaultType_HV
+d2a2,ME_MILLamp
+d2a3,OBC_CALID1
+d2a4,OBC_CALID2
+d2a5,OBC_CVN
+d2a6,OBC_MILlamp
+d2a7,OBD_Consistency_Check_HVAC
+d2a9,ON_OFF_Valve_Stuck_Diagnosis
+d2aa,ON_OFF_Valve_Stuck_Diag_Status
+d2ac,PRUN_HVAC
+d2ad,Shifter_CalID1
+d2ae,Shifter_CalID2
+d2af,Shifter_CVN
+d2b0,Shifter_OBD_TwoFail_Fault
+d2b1,Shifter_OBD_TwoFail_Success
+d2b2,Shifter_OBD_FlowFail_Fault
+d2b3,Shifter_OBD_FlowFail_Success
+d2b4,Shifter_OBD_OneFail_Fault
+d2b5,Shifter_OBD_OneFail_Success
+d2b6,Shifter_OBD_OutOfRange_M_Fault
+d2b7,Shifter_OBD_OutOfRange_M_Success
+d2b8,Shifter_OBD_OutOfRange_P_Fault
+d2b9,Shifter_OBD_OutOfRange_P_Success
+d2ba,Shifter_OBD_PowrRegFail_Fault
+d2bb,Shifter_OBD_PowrRegFail_Success
+d2bc,Shifter_OBD_RAMFail_Fault
+d2bd,Shifter_OBD_RAMFail_Success
+d2be,Shifter_OBD_Rational1_Fault
+d2bf,Shifter_OBD_Rational1_Success
+d2c0,Shifter_OBD_Rational2_Fault
+d2c1,Shifter_OBD_Rational2_Success
+d2c2,Shifter_OBD_ROMFail_Fault
+d2c3,Shifter_OBD_ROMFail_Success
+d2c4,Shifter_OBD_ShortToGnd_Fault
+d2c5,Shifter_OBD_ShortToGnd_Success
+d2c6,Shifter_OBD_StuckIntON_Fault
+d2c7,Shifter_OBD_StuckIntON_Success
+d2c8,Shifter_OBD_StuckIntmid_Fault
+d2c9,Shifter_OBD_StuckIntmid_Success
+d2ca,Shifter_OBD_SwitchOpen_Fault
+d2cb,Shifter_OBD_SwitchOpen_Success
+d2cc,Teva_Air_Sens_Diag
+d2cd,Teva_Air_Sens_Diag_Status
+d2cf,VMC_SteeringWheelAngle
+d2d0,WaterCondInletTempDiag
+d2d1,WaterCondOutletTempDiag
+d2e2,ME_PreChargeControlStatus
+d2e3,ME_CondenserChargeStatus
+d2e4,PEBActiveDischarge
+d2e5,ME_ReStartPreparationStatus
+d2e6,HSG_InverterFault_Type
+d2e7,HSG_PreChargeControlStatus
+d2e8,HSG_ReStartPreparationStatus
+d2e9,AvailablePowerShortTerm_ENG
+d2ea,State of Certified Energy
+d2eb,Usable HV Battery Energy
+d2ec,Total_boost_time_BMS_to_HEVC
+d2ed,RE_ActiveDischarge
+d2ee,RE_ElecMachineSpeed_HV_v2
+d2ef,RE_PreChargeControlStatus
+d2f0,RE_CondenserChargeStatus
+d2f1,RE_InverterFaultType_HV
+d2f2,RE_ReStartPreparationStatus
+d2fc,Rr_ASR_WheelTorqueRequest
+d2fd,Rr_MSR_WheelTorqueRequest
+d2fe,Rr_ESC_TorqueControlType
+d2ff,Rear Right Electronic Stability Control_TorqueControlType
+d300,Rear Left Electronic Stability Control_TorqueControlType
+d301,ASR
+d302,ASR_1
+d303,ERP_ActivationStatus
+d304,ERP_NextStop_Distance
+d305,ERP_NextStop_Battery_Energy
+d306,V2X_SOClimitationLevelRequest
+d307,V2X_SOClimitationLevelReq_IVC
+d308,V2X_SOClimitationLevelRequest2
+d309,EVSEscheduleSlotNumber_v2
+d30a,EVSEscheduleDuration_v2
+d30b,EVSEscheduleCost_v2
+d30c,V2G_EVSE_Service_DC_BPT_param
+d30d,V2G_EVSE_Service_AC_BPT_param
+d30e,V2G_EVSE_Service_DC_param
+d30f,V2G_EVSE_Service_AC_param
+d311,HLC_AC_BPT_Active_Islanding
+d312,ACInputCurrentSensorOC
+d313,ACInputCurrentSensorSCG
+d314,ACInputVoltageSensorOC
+d315,AirShutterOpeningRequest
+d316,CHGAvailableDisChargingPower
+d319,OBECM_RecentDataReset_BMSHV
+d31c,OBECM_freeze_BMSHV
+d31d,OBECM_Reset_BMS
+d31f,OBECM_OverFlowProcess_BMSHV
+d320,CellHighestVoltage_v2
+d321,CellLowestVoltage_v2
+d322,COMPR_ON_flag
+d323,CPLC_BCM_Communication
+d324,CPLC_EVSE_Communication
+d325,CPLC_InternalFailure
+d326,CPLC_PWS_RangHi
+d327,Message Authentication Code
+d328,CPLC_PWS_RangLow
+d32b,DCDCInterlockState_v2
+d32f,EEM_RegulationLoopActivReq_v2
+d333,EVDehumidificationDiag
+d334,EXVEvapoDiag
+d335,Combo_EVSEchargeHLCState_v2
+d336,Combo_EVSEPresentCurrent_v2
+d337,V2X_EVSEmaximumChargePower
+d338,EVSE_TargetActivePower_v2
+d33c,HVBatChargeIncreaseState_BMS
+d33d,HVbatChargeIncrease_PredEnergy
+d33e,HVbatCoolingSave_PredEnergy
+d33f,HVBatCoolingSaveState_HVAC
+d340,HVBatHealth_v3
+d341,HVbatHeater_Power
+d343,HVB_TempMinStopHeating_Threshold
+d344,HVbatteryWarmingRequest
+d34a,OBECMfreeze_INVME
+d34b,OBECMfreeze_INVRE
+d34c,INV_RE_CalID1
+d34d,INV_RE_CalID2
+d34e,INV_RE_CVN
+d350,InletWaterTempSensorOC
+d351,InletWaterTempSensorSCG
+d356,BCM_MMISteeringSwitchesFailure
+d357,OBC_Maximum_Charging_Current
+d358,OBC_Maximum_Discharging_Current
+d359,OBECMfreeze_OBC
+d35a,OBCOutputCurrentSensorOC
+d35b,OBCOutputCurrentSensorSCG
+d35c,OBCOutputVoltageSensorOC
+d35d,OBCOutputVoltageSensorSCG
+d35e,OBD_Consistency_Check_HPCU
+d360,ME_OilPumpSpeed
+d362,REL_PEBWaterTemp_HV
+d363,RE_PEBWaterTemp
+d364,RER_PEBWaterTemp_HV
+d365,ReservedHVBatteryCapacity_HV
+d366,Route Status
+d367,SCU_CalID1
+d368,SCU_CalID2
+d369,SCU_CVN
+d36d,V2G_EVSEmaximumDischargePower_v2
+d36e,EVSE_TargetReactivePower_v2
+d36f,V2L_ActivationStatusFeedback
+d370,V2Li_RMSCurrent
+d371,VDC_CalID2
+d372,VDC_CalID1
+d373,VDC_CVN
+d374,OBECMfreeze_VDC
+d377,FourWheelReferenceSpeed
+d379,ACInputVoltageSensorSCG
+d389,HVBatHealth_Algo
+d38a,HVBatHealth_Model
+d391,ParkingBrakeMalfunctionStatus
+d3a5,LongitudinalControlStatus
+d3a8,CHG_FaultType
+d3a9,[Device]:CHG_ChargeFailureDisplay
+d3aa,[Device]:ACmeasuredActivePower
+d3ab,[Device]:ACmeasuredReactivePower
+d3ac,[Device]:V2X_DischargeFailure
+d3ad,[Device]:CHG_V2L_InterlockState
+d3ae,[Device]:DCDC_eComp_InterlockState
+d3af,[Device]:DCDC_ePTC_InterlockState
+d3b2,[Device]:DCDC_Access_InterlockState
+d479,TimeMinute
+d480,External Brake Request Priority
+d484,RE Right inverter temperature
+d485,RE Left inverter temperature
+d486,RE Interlock Motor
+d488,RE Left Interlock Motor
+d489,RE Right Interlock Motor
+d48a,RE Right Electric Powertrain Management State
+d48b,RE Left Electric Powertrain Management State
+d48c,RE Right Electric Machine Maximum Generator Torque
+d48d,RE Left Electric Machine  Speed
+d490,RE Left inverter HV Network Voltage
+d492,RE inverter Current
+d495,RE Left Electric Machine Maximum Generator Torque
+d497,RE Electric Machine Maximum Motor Torque
+d498,RE Right Electric Machine Maximum Motor Torque
+d49c,RE Left Electric Machine Torque
+d49d,RE Electric Machine Maximum Power
+d49e,RE Left Electric Machine Maximum Power
+d4a0,RE Electric Machine temperature
+d4a1,RE Left Electric Machine Maximum Motor Torque
+d4a2,hvptc power consumption
+d4a3,AC presoak activation status
+d4a4,AC heating level request
+d4a5,PTC fault mangement status
+d4a6,Date and Year
+d4a7,Electric Vehicle Supply Equipment(EVSE) : Maximum power limit
+d4a8,Electric Vehicle Supply Equipment(EVSE) : Maximum Current limit
+d4a9,Electric Vehicle Supply Equipment(EVSE) : Minimum Current limit
+d4aa,Water temperature measurement error
+d4b6,Engine water pump request
+d4b8,Brake vaccum status duplicate data
+d4b9,Cell minimum voltage threshold
+d4bb,HV battery Resistive state of health
+d4bc,Engine Coolant flow status
+d4bd,Engine Calculated load
+d4bf,HSG : Electrical machine maximum motor torque v3
+d4c1,AC input power
+d4c2,ME : Electrical machine maximum motor torque v2
+d4c3,AC ePTC interlock open connector
+d4c4,Remote key button status
+d4c5,HVAC climate loop mode
+d4ca,eShiftAct failure type
+d4d0,power used by AC
+d4d4,Drive mode request ECM v2
+d4e4,BCM presoak request status
+d4e5,Heat loop water pump request
+d4e6,Electric Vehicle Supply Equipment(EVSE) : Maximum voltage limit
+d4e7,Hands free module(HFM): Charge prohibition by rental contact status
+d4e8,Electric Vehicle Supply Equipment(EVSE) : Minimum voltage limit
+d4e9,Economic navigation(ECONAV):  Segement road slope
+d4ea,Economic navigation(ECONAV): Segement length
+d4eb,Economic navigation(ECONAV): Segement traffic light and stop count
+d4ec,CPLC toggle request time
+d4ed,Economic navigation(ECONAV): Segment Road type
+d4ee,Economic navigation(ECONAV): Route distance
+d4ef,Economic navigation(ECONAV): Route distance from start
+d4f0,Economic navigation(ECONAV): Segment Speed limit
+d4f1,Economic navigation(ECONAV): Segment Actual traffic speed
+d4f2,Economic navigation(ECONAV): Segment Average traffic speed
+d4f3,RE Right Electric Machine temperature
+d4f4,RE Right Electric Machine  Speed
+d4f5,RE Right Electric Machine Torque
+d4f6,RE Right Electric Machine Maximum Power
+d4f8,Electric Vehicle Supply Equipment(EVSE) : Present Current supplied
+d4f9,AC fault mangement status
+d4fa,Distance to empty tank
+d4fc,Engine water pump status
+d4fd,Charge prohibition by rental contact status
+d4fe,e-Shift Actuator Position
+d4ff,HVAC coolant activation status
+d500,Ac fan speed request
+d503,Electric Vehicle Supply Equipment(EVSE) : Current voltage
+d505,DeIcing HVACmode
+d506,Battery cooling HVAC mode
+d507,Battery heating HVAC mode
+d508,PreConditioning Battery in HVACmode
+d509,Immediate presoak in HVACmode
+d50a,EngineFanSpeedStatus_PWM_HV
+d50b,Cabin condition during Charging in HVAC mode
+d50d,Combo_DCExtendedConnectStatus_V2
+d800,air conditioning (AC) compressor feedback
+d802,HEVC CAN communication
+d803,Meter CAN communication
+d804,Ball Valve LIN failure mode
+d805,HPCU LIN loss of communication
+d806,Meter CAN communication failure with HPCU
+d807,HVPTC LIN communication
+d808,HEVC CAN communication failure with HPCU
+d809,Battery HVPTC LIN communication failure
+dcb0,Anti-Replay Counter
+e118,hand free module
+e141,automatic gearbox
+e142,hybrid starter generator
+e146,Inverter 1
+e148,Vehicle Dynamic Control
+e14a,all wheel drive
+e14e,Instrument panel
+e14f,Body Control Module
+e150,airbag
+e152,advanced driver assistance system
+e153,Air conditioning
+e154,IVI ECU (Alliance In Vehicle Infotainment )
+e15b,Underhood Switching Module
+e165,Ultrasonic Parking Assistance
+e168,Central Gateway
+e16b,Front Camera ADAS
+e16d,A-IVC ECU (In Vehicle Connectivity)
+e175,Around View Monitor
+e176,Chassis Domain Module
+e179,Battery Management System 2
+e181,CPLC
+e1a0,Heater Pump Control Unit
+e1a1,Inverter 2
+e1a8,CSCM
+e240,Hybrid Engine Control Module
+e247,[Device] Shift Control Unit (management)
+e248,Electrical Braking Assist from PT CAN
+e252,Advanced driver assistance system from PT CAN
+e254,IVI ECU from PT CAN
+e265,Ultrasonic Parking Assistance from PT CAN
+e26b,Front Camera from PT CAN
+e276,Chassis Domain Module from PT CAN
+e281,CPLC from PT CAN
+e2b4,eShifter from PT CAN
+e2b5,eShiftAct control unit from PT CAN
+e3a1,inverter 3
+e3b2,High-Voltage battery management system
+e3bc,RE Right inverter Fault Type
+e3bd,RE Left inverter Fault Type
+e457,DC-to-DC electrical converter for High voltage
+e470,On board charger for High voltage
+e488,Evaporative system
+ea01,ENG-CAN Bus-off Check
+ea02,FD-CAN Bus-off Check
+ea0d,HV2-CAN BUSOFF CHECK
+ea0f,BUSOFF CHECK for CAN HV2
+f012,BCM master CAN wakeup type
+f017,TimeHour
+f50c,AC Cabin Fan Speed Status

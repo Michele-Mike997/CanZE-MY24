@@ -1,0 +1,52 @@
+9303,Digital radio antenna Amplifier
+930b,Rear Right Loudspeaker
+930d,Front Right Loudspeaker
+930f,Front Left Loudspeaker
+9311,Rear Left Loudspeaker
+9315,AM/FM1 Antenna with Amplifier
+9328,Hands-Free Mobile Phone Dual Microphone1
+9329,Hands-Free Mobile Phone Dual Microphone2
+932a,Multimedia Accessory socket
+933e,USB on fascia
+9341,ECU
+9342,Locked ECU (Invalid Vehicle ID)
+9343,ECU Rom
+9344,ECU EEPROM
+9347,ECU Bluetooth module
+9351,ECU Amplifier
+9353,Tuner AM/FM
+9355,Tuner DAB
+9356,ECU DSP
+93cf,ECU Buttons
+93d9,MCH external USB-
+c075,Can Controller
+e025,Audio AMP ECU
+e104,4WS ECU
+e118,HFM ECU
+e140,ECM ECU
+e141,ATCU ECU
+e143,HEVC ECU
+e148,VDC ECU
+e14e,METER ECU
+e14f,BCM ECU
+e150,ACU ECU
+e152,ADAS ECU
+e153,HVAC ECU
+e159,EPS ECU
+e15b,USM ECU
+e15f,RADAR ECU
+e165,SONAR ECU
+e16b,FRONTCAM ECU
+e16d,TCU ECU
+e173,HUD ECU
+e174,SRRR ECU
+e175,AVM ECU
+e176,IDM ECU
+e178,MFU ECU
+e187,SREC ECU
+e18e,AAM ECU
+e193,DSMU ECU
+e194,PSCU ECU
+e24e,METER R11 ECU
+ea10,BusOFF-MCAN
+ea13,BusOff-VCAN

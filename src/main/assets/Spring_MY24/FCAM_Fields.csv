@@ -1,0 +1,1253 @@
+,7dd,0,0,1,0,0,,1001,5001,ff,StartDiagnosticSession.Default,
+,7dd,0,0,1,0,0,,1003,5003,ff,StartDiagnosticSession.Extended,
+,7dd,24,24,1,0,0,,220007,620007,ff,V_x_P_tng_realistic_HMI,0:Not activated;1:activated
+,7dd,30,31,1,0,0,,22010C,62010C,ff,Aiming_Done,0:Camera is not calibrated;1:Camera is calibrated;2:Camera is misaligned (OOC);3:Camera is misaligned (TSR OOC)
+,7dd,27,31,1,0,0,,22010D,62010D,ff,Aiming_Result,0:Undefined;1:OK;2:TAC2: NOK (Target not found Error)/SPC:NOK (Internal Error);3:TAC2: NOK (Roll angle too large Error)/SPC:NOK (Timeout Error);4:TAC2: NOK (Foe out of tolerance Error)/SPC:NOK (Out of Range Error);5:TAC2: NOK (Params load Failed Error);6:TAC2: NOK (Bad Params distance Error);7:TAC2: NOK (Bad Params square side size Error);8:TAC2: NOK (Bad Params yaw Error);9:TAC2: NOK (Bad Params horizon Error);10:TAC2: NOK (Too many targets Error);11:TAC2: NOK (General Run Error);12:TAC2: NOK (Left Target not found Error);13:TAC2: NOK (Middle Target not found Error);14:TAC2: NOK (Right target not found Error);15:TAC2: NOK (Not enough saddle points Error);16:TAC2: NOK (Process Timeout Error)/SPC: NOK (Process Timeout Error);17:TAC2: NOK (RunTimeout Error)/SPC: NOK (RunTimeout Error);18:TAC2: NOK (Calibration values OOR - Host decision)/SPC: NOK (Calibration values OOR - Host decision);31:TAC2: NOK (Undefined Error)/SPC: NOK (Undefined Error)
+,7dd,24,31,1,0,0,,22010E,62010E,ff,TAC2_Response,0:UNDEFINED;1:OK;2:NOK TARGET NOT FOUND ERROR;3:NOK ROLL ANGLE TOO LARGE ERROR;4:NOK FOE OUT OF TOLERANCE ERROR;5:NOK PARAMS LOAD FAILED ERROR;6:NOK BAD PARAMS DISTANCE ERROR;7:NOK BAD PARAMS SQUARE SIDE SIZE ERROR;8:NOK BAD PARAMS YAW ERROR;9:NOK BAD PARAMS HORIZON ERROR;10:NOK TOO MANY TARGETS ERROR;11:NOK GENERAL RUN ERROR;12:NOK LEFT TARGET NOT FOUND ERROR;13:NOK MIDDLE TARGET NOT FOUND ERROR;14:NOK RIGHT TARGET NOT FOUND ERROR;15:NOK NOT ENOUGH SADDLE POINTS ERROR;16:NOK PROCESS TIMEOUT ERROR;17:NOK RUN TIMEOUT ERROR;18:NOK Calibration values OOR - Host decision;19:NOK CRC EyeQ Error;31:NOK UNDEFINED ERROR
+,7dd,24,31,1,0,0,,22010F,62010F,ff,SPC_Response,"0:UNDEFINED;1:OK;2:NOK INTERNAL ERROR;3:NOK TIMEOUT ERROR;4:NOK ROLL OUT OF RANGE ERROR;5:NOK Pitch Out of Range Error;6:NOK Yaw Out of Range Error;7:NOK Roll+Pitch Out of Range Error;8:NOK Roll+Yaw Out of Range Error;9:NOK Pitch+Yaw Out of Range Error;10:NOK Roll+Pitch+Yaw Out of Range Error;11:NOK Combination Error of Internal, Timeout or OOR;16:NOK Process Timeout Error;17:NOK RunTimeout Error;18:NOK (Calibration values OOR - Host decision);19:NOK (CRC EyeQ Error);31:NOK Undefined Error"
+,7dd,24,39,0.0004,0,2,°,220116,620116,1ff,Last_Aiming_Result_Yaw,
+,7dd,24,39,0.0004,0,2,°,220117,620117,1ff,Last_Aiming_Result_Roll,
+,7dd,24,39,0.0004,0,2,°,220118,620118,1ff,Last_Aiming_Result_Pitch,
+,7dd,24,36,1,0,0,mA,220300,620300,ff,DID_DEV_Washer.DEV_Heater_p_wsh_heater_short_to_ground_threshold,
+,7dd,37,49,1,0,0,mA,220300,620300,ff,DID_DEV_Washer.DEV_Heater_p_wsh_heater_short_to_bat_threshold,
+,7dd,50,62,1,0,0,mA,220300,620300,ff,DID_DEV_Washer.DEV_Heater.p_wsh_ref1_current,
+,7dd,63,75,1,0,0,mA,220300,620300,ff,DID_DEV_Washer.DEV_Heater.p_wsh_ref2_current,
+,7dd,76,87,1,0,0,,220300,620300,ff,DID_DEV_Washer.DID_DEV_Heater.p_wsh_adc_ref1,
+,7dd,88,99,1,0,0,,220300,620300,ff,DID_DEV_Washer.DID_DEV_Heater.p_wsh_adc_ref2,
+,7dd,24,25,1,0,0,,220301,620301,ff,DID_DEV_Heater.p_wsh_status,0:OFF;1:Initial Heating;2:Heating;3:Heating Test
+,7dd,24,35,1,0,0,,220302,620302,ff,DID_DEV_Heater.FSH_OUT_SENSE_ADC,
+,7dd,24,24,1,0,0,,220303,620303,ff,p_TSR_OSP_config,0:OFF;1:ON
+,7dd,24,29,1,0,0,s,220304,620304,ff,IO_Control.Tdegiv_cam_max,
+,7dd,24,33,1,0,0,px,220305,620305,ff,Dev_Calibration_Baseline._Pitch_Baseline_Full,
+,7dd,34,42,1,0,0,px,220305,620305,ff,Dev_Calibration_Baseline._Yaw_Baseline_Full,
+,7dd,43,43,0.001,0,2,rad,220305,620305,ff,Dev_Calibration_Baseline._Roll_Baseline_Full,
+,7dd,51,59,0.01,0,2,m,220305,620305,ff,Dev_Calibration_Baseline._CamH_Baseline_Full,
+,7dd,24,33,1,0,0,px,220306,620306,ff,Dev_Calibration_Dynamic._Pitch_Dynamic_Full,
+,7dd,34,42,1,0,0,px,220306,620306,ff,Dev_Calibration_Dynamic._Yaw_Dynamic_Full,
+,7dd,43,43,0.001,0,2,rad,220306,620306,ff,Dev_Calibration_Dynamic._Roll_Dynamic_Full,
+,7dd,24,25,1,0,0,,220307,620307,ff,Dev_Aiming_Type,0:Undefined;1:TAC2;2:SPC;3:Development calibration
+,7dd,24,24,1,0,0,,220308,620308,ff,Enable_DevFrames_TSR_OOC,0:TSR_OOC Dev frames disabled;1:TSR_OOC Dev frames enabled
+,7dd,24,31,1,0,0,km/h,22030A,62030A,ff,DEV_AEB.reserved1,
+,7dd,32,39,1,0,0,km/h,22030A,62030A,ff,DEV_AEB.p_VAEB_CarVmin,
+,7dd,40,47,1,0,0,km/h,22030A,62030A,ff,DEV_AEB.reserved2,
+,7dd,48,55,1,0,0,km/h,22030A,62030A,ff,DEV_AEB.p_VAEB_CarVmax,
+,7dd,56,71,1,0,0,s,22030A,62030A,ff,DEV_AEB.p_VAEB_ReleaseBrakingTime,
+,7dd,24,28,1,0,0,min,22030B,62030B,ff,p_DDAW._TimingForFirstAlertReemission,
+,7dd,29,33,1,0,0,min,22030B,62030B,ff,p_DDAW._TimingForAlertReemission,
+,7dd,34,38,1,0,0,min,22030B,62030B,ff,p_DDAW._TimingForWarningDuration,
+,7dd,24,24,1,0,0,,22030E,62030E,ff,DID_DEV_p_CustomShield.ELKS_SelectedMem,0:Selected;1:Not Selected
+,7dd,25,25,1,0,0,,22030E,62030E,ff,DID_DEV_p_CustomShield.ELKA_SelectedMem,0:Selected;1:Not Selected
+,7dd,26,26,1,0,0,,22030E,62030E,ff,DID_DEV_p_CustomShield.WDA_SelectedMem,0:Selected;1:Not Selected
+,7dd,27,27,1,0,0,,22030E,62030E,ff,DID_DEV_p_CustomShield.ISA_SelectedMem,0:Selected;1:Not Selected
+,7dd,28,28,1,0,0,,22030E,62030E,ff,DID_DEV_p_CustomShield.BSWson_SelectedMem,0:Selected;1:Not Selected
+,7dd,24,34,0.1,0,1,km/h,22030F,62030F,ff,DID_DEV_AEB.p_AEBS_Longi_Ped._Vmin_AEB,
+,7dd,35,45,0.1,0,1,km/h,22030F,62030F,ff,DID_DEV_AEB.p_AEBS_Longi_Ped._Vmax_AEB,
+,7dd,46,56,0.1,0,1,km/h,22030F,62030F,ff,DID_DEV_AEB.p_AEBS_Longi_Ped._Vmin_FCW,
+,7dd,57,67,0.1,0,1,km/h,22030F,62030F,ff,DID_DEV_AEB.p_AEBS_Longi_Ped._Vmax_FCW,
+,7dd,68,78,0.1,0,1,km/h,22030F,62030F,ff,DID_DEV_AEB.p_AEBS_Longi_Ped._Vmin_Prefill,
+,7dd,79,89,0.1,0,1,km/h,22030F,62030F,ff,DID_DEV_AEB.p_AEBS_Longi_Ped._Vmax_Prefill,
+,7dd,24,34,0.1,0,1,km/h,220310,620310,ff,DID_DEV_AEB.p_AEBS_Longi_Ped_TargetVmax,
+,7dd,24,34,0.1,0,1,km/h,220311,620311,ff,DID_DEV_AEB.p_AEBS_Longi_PTW._Vmin_AEB,
+,7dd,35,45,0.1,0,1,km/h,220311,620311,ff,DID_DEV_AEB.p_AEBS_Longi_PTW._Vmax_AEB,
+,7dd,46,56,0.1,0,1,km/h,220311,620311,ff,DID_DEV_AEB.p_AEBS_Longi_PTW._Vmin_FCW,
+,7dd,57,67,0.1,0,1,km/h,220311,620311,ff,DID_DEV_AEB.p_AEBS_Longi_PTW._Vmax_FCW,
+,7dd,68,78,0.1,0,1,km/h,220311,620311,ff,DID_DEV_AEB.p_AEBS_Longi_PTW._Vmin_Prefill,
+,7dd,79,89,0.1,0,1,km/h,220311,620311,ff,DID_DEV_AEB.p_AEBS_Longi_PTW._Vmax_Prefill,
+,7dd,24,34,0.1,0,1,km/h,220312,620312,ff,DID_DEV_AEB.p_AEBS_Turn_Car._Vmin_AEB,
+,7dd,35,45,0.1,0,1,km/h,220312,620312,ff,DID_DEV_AEB.p_AEBS_Turn_Car._Vmax_AEB,
+,7dd,46,56,0.1,0,1,km/h,220312,620312,ff,DID_DEV_AEB.p_AEBS_Turn_Car._Vmin_FCW,
+,7dd,57,67,0.1,0,1,km/h,220312,620312,ff,DID_DEV_AEB.p_AEBS_Turn_Car._Vmax_FCW,
+,7dd,68,78,0.1,0,1,km/h,220312,620312,ff,DID_DEV_AEB.p_AEBS_Turn_Car._Vmin_Prefill,
+,7dd,79,89,0.1,0,1,km/h,220312,620312,ff,DID_DEV_AEB.p_AEBS_Turn_Car._Vmax_Prefill,
+,7dd,24,34,0.1,0,1,km/h,220313,620313,ff,DID_DEV_AEB.p_AEBS_Turn_Ped._Vmin_AEB,
+,7dd,35,45,0.1,0,1,km/h,220313,620313,ff,DID_DEV_AEB.p_AEBS_Turn_Ped._Vmax_AEB,
+,7dd,46,56,0.1,0,1,km/h,220313,620313,ff,DID_DEV_AEB.p_AEBS_Turn_Ped._Vmin_FCW,
+,7dd,57,67,0.1,0,1,km/h,220313,620313,ff,DID_DEV_AEB.p_AEBS_Turn_Ped._Vmax_FCW,
+,7dd,68,78,0.1,0,1,km/h,220313,620313,ff,DID_DEV_AEB.p_AEBS_Turn_Ped._Vmin_Prefill,
+,7dd,79,89,0.1,0,1,km/h,220313,620313,ff,DID_DEV_AEB.p_AEBS_Turn_Ped._Vmax_Prefill,
+,7dd,24,34,0.1,0,1,km/h,220314,620314,ff,DID_DEV_AEB.p_AEBS_Turn_Cyc._Vmin_AEB,
+,7dd,35,45,0.1,0,1,km/h,220314,620314,ff,DID_DEV_AEB.p_AEBS_Turn_Cyc._Vmax_AEB,
+,7dd,46,56,0.1,0,1,km/h,220314,620314,ff,DID_DEV_AEB.p_AEBS_Turn_Cyc._Vmin_FCW,
+,7dd,57,67,0.1,0,1,km/h,220314,620314,ff,DID_DEV_AEB.p_AEBS_Turn_Cyc._Vmax_FCW,
+,7dd,68,78,0.1,0,1,km/h,220314,620314,ff,DID_DEV_AEB.p_AEBS_Turn_Cyc._Vmin_Prefill,
+,7dd,79,89,0.1,0,1,km/h,220314,620314,ff,DID_DEV_AEB.p_AEBS_Turn_Cyc._Vmax_Prefill,
+,7dd,24,34,0.1,0,1,km/h,220315,620315,ff,DID_DEV_AEB.p_AEBS_Turn_PTW._Vmin_AEB,
+,7dd,35,45,0.1,0,1,km/h,220315,620315,ff,DID_DEV_AEB.p_AEBS_Turn_PTW._Vmax_AEB,
+,7dd,46,56,0.1,0,1,km/h,220315,620315,ff,DID_DEV_AEB.p_AEBS_Turn_PTW._Vmin_FCW,
+,7dd,57,67,0.1,0,1,km/h,220315,620315,ff,DID_DEV_AEB.p_AEBS_Turn_PTW._Vmax_FCW,
+,7dd,68,78,0.1,0,1,km/h,220315,620315,ff,DID_DEV_AEB.p_AEBS_Turn_PTW._Vmin_Prefill,
+,7dd,79,89,0.1,0,1,km/h,220315,620315,ff,DID_DEV_AEB.p_AEBS_Turn_PTW._Vmax_Prefill,
+,7dd,24,34,0.1,0,1,km/h,220316,620316,ff,DID_DEV_AEB.p_AEBS_Cross_Car._Vmin_AEB,
+,7dd,35,45,0.1,0,1,km/h,220316,620316,ff,DID_DEV_AEB.p_AEBS_Cross_Car._Vmax_AEB,
+,7dd,46,56,0.1,0,1,km/h,220316,620316,ff,DID_DEV_AEB.p_AEBS_Cross_Car._Vmin_FCW,
+,7dd,57,67,0.1,0,1,km/h,220316,620316,ff,DID_DEV_AEB.p_AEBS_Cross_Car._Vmax_FCW,
+,7dd,68,78,0.1,0,1,km/h,220316,620316,ff,DID_DEV_AEB.p_AEBS_Cross_Car._Vmin_Prefill,
+,7dd,79,89,0.1,0,1,km/h,220316,620316,ff,DID_DEV_AEB.p_AEBS_Cross_Car._Vmax_Prefill,
+,7dd,24,34,0.1,0,1,km/h,220317,620317,ff,DID_DEV_AEB.p_AEBS_Cross_Ped._Vmin_AEB,
+,7dd,35,45,0.1,0,1,km/h,220317,620317,ff,DID_DEV_AEB.p_AEBS_Cross_Ped._Vmax_AEB,
+,7dd,46,56,0.1,0,1,km/h,220317,620317,ff,DID_DEV_AEB.p_AEBS_Cross_Ped._Vmin_FCW,
+,7dd,57,67,0.1,0,1,km/h,220317,620317,ff,DID_DEV_AEB.p_AEBS_Cross_Ped._Vmax_FCW,
+,7dd,68,78,0.1,0,1,km/h,220317,620317,ff,DID_DEV_AEB.p_AEBS_Cross_Ped._Vmin_Prefill,
+,7dd,79,89,0.1,0,1,km/h,220317,620317,ff,DID_DEV_AEB.p_AEBS_Cross_Ped._Vmax_Prefill,
+,7dd,24,34,0.1,0,1,km/h,220318,620318,ff,DID_DEV_AEB.p_AEBS_Cross_Cyc._Vmin_AEB,
+,7dd,35,45,0.1,0,1,km/h,220318,620318,ff,DID_DEV_AEB.p_AEBS_Cross_Cyc._Vmax_AEB,
+,7dd,46,56,0.1,0,1,km/h,220318,620318,ff,DID_DEV_AEB.p_AEBS_Cross_Cyc._Vmin_FCW,
+,7dd,57,67,0.1,0,1,km/h,220318,620318,ff,DID_DEV_AEB.p_AEBS_Cross_Cyc._Vmax_FCW,
+,7dd,68,78,0.1,0,1,km/h,220318,620318,ff,DID_DEV_AEB.p_AEBS_Cross_Cyc._Vmin_Prefill,
+,7dd,79,89,0.1,0,1,km/h,220318,620318,ff,DID_DEV_AEB.p_AEBS_Cross_Cyc._Vmax_Prefill,
+,7dd,24,34,0.1,0,1,km/h,220319,620319,ff,DID_DEV_AEB.p_AEBS_Cross_PTW._Vmin_AEB,
+,7dd,35,45,0.1,0,1,km/h,220319,620319,ff,DID_DEV_AEB.p_AEBS_Cross_PTW._Vmax_AEB,
+,7dd,46,56,0.1,0,1,km/h,220319,620319,ff,DID_DEV_AEB.p_AEBS_Cross_PTW._Vmin_FCW,
+,7dd,57,67,0.1,0,1,km/h,220319,620319,ff,DID_DEV_AEB.p_AEBS_Cross_PTW._Vmax_FCW,
+,7dd,68,78,0.1,0,1,km/h,220319,620319,ff,DID_DEV_AEB.p_AEBS_Cross_PTW._Vmin_Prefill,
+,7dd,79,89,0.1,0,1,km/h,220319,620319,ff,DID_DEV_AEB.p_AEBS_Cross_PTW._Vmax_Prefill,
+,7dd,24,34,0.1,0,1,km/h,22031A,62031A,ff,DID_DEV_AEB.p_Maximum_Speed_Reduction,
+,7dd,24,24,1,0,0,,22031B,62031B,ff,DID_DEV_AEB.Braking_Enabled,
+,7dd,24,30,1,0,0,%,22031C,62031C,ff,Level_PWM_CF.DID.RNO.p_Day_Level_PWM_CF,
+,7dd,31,37,1,0,0,%,22031C,62031C,ff,Level_PWM_CF.DID.RNO.p_Night_Level_PWM_CF,
+,7dd,24,30,0.1,0,1,s,22031D,62031D,ff,p_CustomShield.DID.RNO.p_Time_out,
+,7dd,31,36,0.1,0,1,s,22031D,62031D,ff,p_CustomShield.DID.RNO.p_ActivationRequestDuration_default,
+,7dd,37,42,0.1,0,1,s,22031D,62031D,ff,p_CustomShield.DID.RNO.p_CustomShieldTransitionStateDispDuration_default,
+,7dd,43,48,0.1,0,1,s,22031D,62031D,ff,p_CustomShield.DID.RNO.p_CustomShieldMenuShortCutDuration_default,
+,7dd,49,57,1,0,0,Hz,22031D,62031D,ff,p_CustomShield.DID.DEV.p_Freq_LEDBacklightLevel_PWM,
+,7dd,24,24,1,0,0,,22031E,62031E,ff,p_DDAW_Enable,0:Disable;1:Enable
+,7dd,24,31,1,0,0,,22031F,62031F,ff,p_ACC_Debug_Enable,0:Debug OFF;1:Standard Debug Output
+,7dd,24,25,1,0,0,,220320,620320,ff,APA Variant configuration,0:None;1:APA_Sonar;2:APA_AVM
+,7dd,24,26,1,0,0,,220321,620321,ff,APA_SwitchModeConfiguration,0:None;1:LatOnly;2:LatANDLongANDNoShifter;3:LatANDLongANDShifter;4:LatANDLongANDRemote
+,7dd,24,24,1,0,0,,220322,620322,ff,Dev_DID_HiL_Mode,0:HIL OFF;1:HIL ON
+,7dd,24,31,0.01,0,2,N·m,220323,620323,ff,TorqueOffset_Measured,
+,7dd,24,27,1,0,0,,220324,620324,ff,RNO.p_ptng_CSTransitionTrig.DID.RNO.p_ptng_CSTransitionTrig_Init,0:Sleeping;1:Not used_0;2:CutoffPending;3:AutoACC - BatTempoLevel;4:Not used_1;5:IgnitionLevel;6:StartingInProgress;7:PowertrainRunning;8:AutoStart;9:EngineSystemStop;10:Not used_2;11:Not used_3;12:Not used_4;13:Not used_5;14:Not used_6;15:Unavailable
+,7dd,28,31,1,0,0,,220324,620324,ff,RNO.p_ptng_CSTransitionTrig.DID.RNO.p_ptng_CSTransitionTrig_Init_NormalMode,0:Sleeping;1:Not used_0;2:CutoffPending;3:AutoACC - BatTempoLevel;4:Not used_1;5:IgnitionLevel;6:StartingInProgress;7:PowertrainRunning;8:AutoStart;9:EngineSystemStop;10:Not used_2;11:Not used_3;12:Not used_4;13:Not used_5;14:Not used_6;15:Unavailable
+,7dd,32,35,1,0,0,,220324,620324,ff,RNO.p_ptng_CSTransitionTrig.DID.RNO.p_ptng_CSTransitionTrig_NormalMode_GoToSleep,0:Sleeping;1:Not used_0;2:CutoffPending;3:AutoACC - BatTempoLevel;4:Not used_1;5:IgnitionLevel;6:StartingInProgress;7:PowertrainRunning;8:AutoStart;9:EngineSystemStop;10:Not used_2;11:Not used_3;12:Not used_4;13:Not used_5;14:Not used_6;15:Unavailable
+,7dd,36,39,1,0,0,,220324,620324,ff,RNO.p_ptng_CSTransitionTrig.DID.RNO.p_ptng_CSTransitionTrig_GoToSleep_Init,0:Sleeping;1:Not used_0;2:CutoffPending;3:AutoACC - BatTempoLevel;4:Not used_1;5:IgnitionLevel;6:StartingInProgress;7:PowertrainRunning;8:AutoStart;9:EngineSystemStop;10:Not used_2;11:Not used_3;12:Not used_4;13:Not used_5;14:Not used_6;15:Unavailable
+,7dd,24,39,1,0,0,°,220325,620325,ff,DID_DEV_DDAW_p_DDAW_SWAmplitude_Threshold,
+,7dd,24,32,0.001,0,2,°,220326,620326,ff,DID_DEV_DDAW_p_DDAW_SWEllipse_Threshold,
+,7dd,24,27,1,0,0,,220327,620327,ff,DID_DEV_DDAW_p_DDAW_SWMicroCorrections_Threshold,
+,7dd,24,39,1,0,0,,220328,620328,ff,DID_DEV_DDAW_p_DDAW_SDLP_Threshold,
+,7dd,24,39,1,0,0,cm,220329,620329,ff,DID_DEV_DDAW_p_DDAW.LanePositionMean_Threshold,
+,7dd,40,55,1,0,0,,220329,620329,ff,DID_DEV_DDAW_p_DDAW.LaneDeparture_Threshold,
+,7dd,24,39,1,0,0,,22032A,62032A,ff,DDAW_AccelPressure.MinAccelPressure_STD_Threshold,
+,7dd,40,55,1,0,0,,22032A,62032A,ff,DDAW_AccelPressure.MaxAccelPressure_STD_Threshold,
+,7dd,56,71,1,0,0,,22032A,62032A,ff,DDAW_AccelPressure.Slalom_Threshold,
+,7dd,24,27,0.1,0,1,,22032B,62032B,ff,DID_DEV_DDAW_p_DDAW_MinBrakePressure_STD_Threshold,
+,7dd,24,27,1,0,0,,22032C,62032C,ff,DID_DEV_DDAW_p_DDAW_BrakePressureForceAmplitudeMean,
+,7dd,24,28,1,0,0,%,22032D,62032D,ff,DID_DEV_DDAW_p_DDAW_LateralAccelRate_Threshold.DID_DEV_DDAW_p_DDAW_MinLateralAccelRate_Threshold,
+,7dd,29,33,1,0,0,%,22032D,62032D,ff,DID_DEV_DDAW_p_DDAW_LateralAccelRate_Threshold.DID_DEV_DDAW_p_DDAW_MaxLateralAccelRate_Threshold,
+,7dd,24,24,1,0,0,,22032E,62032E,ff,DID_DEV_DDAW_p_DDAW_EnableDisableDebugFrame,0:DISABLE;1:ENABLE
+,7dd,24,24,1,0,0,,22032F,62032F,ff,MAC_Authentication.FFS_Authentication,0:Enabled;1:Disabled
+,7dd,25,25,1,0,0,,22032F,62032F,ff,MAC_Authentication.SBS_Authentication,0:Enabled;1:Disabled
+,7dd,26,31,1,0,0,,22032F,62032F,ff,MAC_Authentication.MAC_Reserved,
+,7dd,24,31,1,0,0,,220331,620331,ff,Country_Code,0:Rest of the world;1:ABU DHABI;2:AFGHANISTAN;3:ALBANIA;4:ALGERIA;5:AMERICAN SAMOA;6:ANGOLA;7:ANTIGUA AND BARBUDA;8:ARGENTINA;9:ARMENIA;10:ARUBA;11:AUSTRALIA;12:AUSTRIA;13:AZERBAIDJAN;14:BAHAMAS;15:BAHRAIN;16:BARBADOS;17:BELARUS;18:BELGIUM;19:BELIZE;20:BENELUX;21:BENIN;22:BENGLADESH;23:BERMUDA;24:BHUTAN;25:BOLIVIA;26:BOSNIA AND HERZEGOVINA;27:BOTSWANA;28:BRAZIL;29:BRUNEI;30:BULGARIA;31:BURKINA FASO;32:BURUNDI;33:CAMBODIA;34:CAMEROON;35:CANADA;36:CAPE VERDE;37:CAYMAN ISLANDS;38:CENTRAL AFRICAN REPUBLIC;39:CHAD;40:CHILE;41:CHINA;42:COLOMBIA;43:COMOROS;44:CONGO;45:COOK ISLANDS;46:COSTA RICA;47:CROATIA;48:CUBA;49:CURACAO;50:CYPRUS;51:CZEH REPUBLIC;52:DEMOCRATIC REPUBLIC OF THE CONGO;53:DENMARK;54:DJIBOUTI;55:DOMINICA;56:DOMINICAN REPUBLIC;57:DUBAI;58:EAST EUROPA;59:ECUADOR;60:EGYPT;61:EL SALVADOR;62:EQUATORIAL GUINEA;63:ERYTHREA;64:ESTONIA;65:ETHIOPIA;66:FEROA ISLANDS;67:FIJI;68:FINLAND;69:FRANCE;70:FRENCH GUYANA;71:FRENCH POLYNESIA;72:GABON;73:GAMBIA;74:GEORGIA;75:GERMANY;76:GHANA;77:GREECE;78:GRENADA;79:GUADELOUPE;80:GUAM;81:GUATEMALA;82:GUINEA;83:GUINEA BISSAU;84:GUYANA;85:HAITI;86:HONDURAS;87:HONG KONG;88:HUNGARY;89:IBERIAN PENISULA;90:ICELAND;91:INDIA;92:INDIES;93:INDONESIA;94:IRAK;95:IRAN;96:IRELAND;97:ISRAEL;98:ITALY;99:IVORY COAST;100:JAMAICA;101:JAPAN;102:JORDANIA;103:KAZAKHSTAN;104:KENYA;105:KIRIBATI;106:KOREA;107:KUWAIT;108:KYRGHYZSTAN;109:LAOS;110:LATVIA;111:LEBANON;112:LESOTHO;113:LIBERIA;114:LIBYA;115:LITUANIA;116:LUXEMBOURG;117:MACAO;118:MADAGASCAR;119:MALAWI;120:MALAYSIA;121:MALDIVES;122:MALI;123:MALTA;124:MARTINIQUE;125:MAURITANIA;126:MAURITIUS;127:MAYOTTE;129:MECEDONIA;130:MEXICO;131:MIDDLE EUROPA;132:MOLDAVIA;133:MONGOLIA;134:MONTENEGRO;135:MONTSERRAT;136:MOROCCO;137:MOZAMBIQUE;138:MYANMAR;139:NAMIBIA;140:NAURU;141:NEPAL;142:NETHERLANDS;143:NEW CALEDONIA;144:NEW ZEALAND;145:NICARAGUA;146:NIGER;147:NIGERIA;148:NORFOLK ISLAND;149:NORTH KOREA;150:NORWAY;151:NOTHERN AND BALTIC EUROPE;152:OMAN;153:PAKISTAN;154:PALESTINE;155:PANAMA;156:PAPUA NEW GUINEA;157:PARAGUAY;158:PERU;159:PHILIPPINES;160:POLAND;161:PORTO RICO;162:PORTUGAL;163:QATAR;164:REPUBLIC OF THE CONGO;165:REUNION;166:ROMANIA;167:RUSSIA;168:RWANDA;169:SAINT CHRISOPHER AND NEVIS;170:SAINT LUCIA;171:SAINT MARTIN;172:SAINT PIERRE AND MIQUELON;173:SAINT VINCENT;174:SAIPAN;175:SAMOA;176:SAO TOME AND PRINCIPE;177:SAUDI ARABIA;178:SENEGAL;179:SERBIA;180:SEYCHELLES;181:SIERRA LEONE;182:SINGAPORE;183:SLOVAKIA;184:SLOVENIA;185:SOLOMON ISLAND;186:SOMALIA;187:SOUTH AFRICA;188:SPAIN;189:SRI LANKA;190:SUDAN;191:SURINAME;192:SWAZILAND;193:SWEDEN;194:SWITZERLAND;195:SYRIA;196:TADZHIKISTAN;197:TAIWAN;198:TANZANIA;199:THAILAND;200:TOGO;201:TONGA;202:TRINIDAD AND TOBAGO;203:TUNISIA;204:TURKEY;205:TURKMENISTAN;206:TURKS AND CAICOS ISLANDS;207:TUVALU;208:UGANDA;209:UKRAINE;210:UNITED ARAB EMIRATES;211:UZBEKISTAN;212:UNITED KINGDOM;213:URUGUAY;214:USA;215:VANUATU;216:VENEZUELA;217:VIET NAM;218:VIRGIN ISLANDS;219:WESTERN SAHARA;220:YEMEN;221:ZAMBIA;222:ZIMBABWE;223:UNITED STATES TERRITORY
+,7dd,24,25,1,0,0,,220332,620332,ff,LITNIGHT_LOGIC,0:OUT_OF_US;1:US_SPECIFITY
+,7dd,24,24,1,0,0,,22033A,62033A,ff,DID_DEV_cfg_TSR_OSP_ISA.DID_DEV_cfg_ext_Overspeed_Alert_Link_ACC,0:disabled;1:enabled
+,7dd,25,25,1,0,0,,22033A,62033A,ff,DID_DEV_cfg_TSR_OSP_ISA.DID_DEV_overspeed_AlertActivation_Memorization,0:disabled;1:enabled
+,7dd,26,29,0.1,1,1,km/h,22033A,62033A,1ff,DID_DEV_cfg_TSR_OSP_ISA.DID_DEV_overspeed_tolerance_deactivation_kmh,
+,7dd,30,33,0.1,1,1,mph,22033A,62033A,1ff,DID_DEV_cfg_TSR_OSP_ISA.DID_DEV_overspeed_tolerance_deactivation_mph,
+,7dd,34,40,0.1,0,1,s,22033A,62033A,ff,DID_DEV_cfg_TSR_OSP_ISA.DID_DEV_cfg_ext_overspeedsoundalert_max,
+,7dd,41,41,1,0,0,,22033A,62033A,ff,DID_DEV_cfg_TSR_OSP_ISA.DID_DEV_cfg_ext_MaxVisualTrailing_Activation,0:DISABLE;1:ENABLE
+,7dd,42,48,0.1,0,1,s,22033A,62033A,ff,DID_DEV_cfg_TSR_OSP_ISA.DID_DEV_cfg_ext_MaxvisualTrailing,
+,7dd,49,54,0.1,0,1,s,22033A,62033A,ff,DID_DEV_cfg_TSR_OSP_ISA.DID_DEV_cfg_overspeed_alert_100,
+,7dd,55,60,0.1,0,1,s,22033A,62033A,ff,DID_DEV_cfg_TSR_OSP_ISA.DID_DEV_cfg_overspeed_alert_110,
+,7dd,61,66,0.1,0,1,s,22033A,62033A,ff,DID_DEV_cfg_TSR_OSP_ISA.DID_DEV_cfg_overspeed_alert_120,
+,7dd,67,72,0.1,0,1,s,22033A,62033A,ff,DID_DEV_cfg_TSR_OSP_ISA.DID_DEV_cfg_overspeed_alert_130,
+,7dd,73,78,0.1,0,1,%,22033A,62033A,ff,DID_DEV_cfg_TSR_OSP_ISA.cfg_ext_accelreleaseconf,
+,7dd,24,39,1,0,0,m,22033B,62033B,ff,DID_DEV_TSR_OSP_config.EXTENDED_SIGN_COUNT_STOP_AHEAD,
+,7dd,40,55,1,0,0,m,22033B,62033B,ff,DID_DEV_TSR_OSP_config.EXTENDED_SIGN_COUNT_GIVEWAY_AHEAD,
+,7dd,56,60,1,0,0,m,22033B,62033B,ff,DID_DEV_TSR_OSP_config.NO_ENTRY_DISTANCE,
+,7dd,61,61,0.5,0,1,s,22033B,62033B,ff,DID_DEV_TSR_OSP_config.CONTEXTUAL_SIGN_DISPLAY_TIME,
+,7dd,69,69,0.5,0,1,m,22033B,62033B,ff,DID_DEV_TSR_OSP_config.DID_DEV_contextual_distance_no_entry,
+,7dd,77,77,0.5,0,1,m,22033B,62033B,ff,DID_DEV_TSR_OSP_config.DID_DEV_contextual_distance_yield,
+,7dd,85,85,0.5,0,1,m,22033B,62033B,ff,DID_DEV_TSR_OSP_config.DID_DEV_contextual_distance_oneway,
+,7dd,93,93,0.5,0,1,m,22033B,62033B,ff,DID_DEV_TSR_OSP_config.DID_DEV_contextual_distance_no_overtaking,
+,7dd,101,101,0.5,0,1,m,22033B,62033B,ff,DID_DEV_TSR_OSP_config.DID_DEV_contextual_distance_no_overtaking_end,
+,7dd,109,109,0.5,0,1,m,22033B,62033B,ff,DID_DEV_TSR_OSP_config.DID_DEV_contextual_distance_stop,
+,7dd,117,125,0.1,0,1,m,22033B,62033B,ff,DID_DEV_TSR_OSP_config.DID_DEV_TSR_Detection_Distance,
+,7dd,126,131,1,0,0,s,22033B,62033B,ff,DID_DEV_TSR_OSP_config.p_arrow_display_time_Reserved,
+,7dd,132,137,1,0,0,s,22033B,62033B,ff,DID_DEV_TSR_OSP_config.p_snow_display_time_Reserved,
+,7dd,138,143,1,0,0,s,22033B,62033B,ff,DID_DEV_TSR_OSP_config.p_caravan_display_time_Reserved,
+,7dd,144,149,1,0,0,s,22033B,62033B,ff,DID_DEV_TSR_OSP_config.p_timesubsign_display_time_Reserved,
+,7dd,150,153,1,0,0,s,22033B,62033B,ff,DID_DEV_TSR_OSP_config.cfg_ext_CameraFSJudgementTime,
+,7dd,154,164,1,0,0,,22033B,62033B,ff,DID_DEV_TSR_OSP_config.Reserved_1,
+,7dd,165,168,1,0,0,s,22033B,62033B,ff,DID_DEV_TSR_OSP_config.cfg_ext_VehcilespeedFailure,
+,7dd,169,178,10,0,0,s,22033B,62033B,ff,DID_DEV_TSR_OSP_config.p_timer_map_expired,
+,7dd,179,184,1,0,0,s,22033B,62033B,ff,DID_DEV_TSR_OSP_config.p_generic_display_time,
+,7dd,185,194,10,0,0,m,22033B,62033B,ff,DID_DEV_TSR_OSP_config.p_cfg_ext_MapLossShortJudgementDistance,
+,7dd,195,205,0.01,0,2,,22033B,62033B,ff,DID_DEV_TSR_OSP_config.p_cfg_ext_MapLossLongJudgementDistance,
+,7dd,24,24,1,0,0,km/h,22033C,62033C,ff,DID_DEV_Vehicle.reserved1,
+,7dd,25,27,1,0,0,,22033C,62033C,ff,DID_DEV_Vehicle._Category,0:M1 - personal vehicle;1:M2 - person transportation vehicle;2:N1 - commercial vehicle <3.5t weight;3:N2 - commercial vehicle >3.5t weight;4:M2 - >3.5t (All countries except IE) / Class 1 & 2 A (IE);5:M2 - =< 3.5t (All countries except IE) / Class 3 (IE);6:M2 - =< 3.5t (All countries except IE)  / Class 1 & 2A (IE)
+,7dd,28,30,1,0,0,km/h,22033C,62033C,ff,DID_DEV_Vehicle.reserved2,
+,7dd,31,39,1,0,0,km/h,22033C,62033C,ff,DID_DEV_Vehicle.DID_DEV_vehicle_maximum_speed,
+,7dd,24,34,0.1,0,1,km/h,22033D,62033D,ff,DID_DEV_AEB.p_VAEB_LongiCyc.Vmin_AEB,
+,7dd,35,45,0.1,0,1,km/h,22033D,62033D,ff,DID_DEV_AEB.p_VAEB_LongiCyc.Vmax_AEB,
+,7dd,46,56,0.1,0,1,km/h,22033D,62033D,ff,DID_DEV_AEB.p_VAEB_LongiCyc.Vmin_FCW,
+,7dd,57,67,0.1,0,1,km/h,22033D,62033D,ff,DID_DEV_AEB.p_VAEB_LongiCyc.Vmax_FCW,
+,7dd,68,78,0.1,0,1,km/h,22033D,62033D,ff,DID_DEV_AEB.p_VAEB_LongiCyc.Vmin_Prefill,
+,7dd,79,89,0.1,0,1,km/h,22033D,62033D,ff,DID_DEV_AEB.p_VAEB_LongiCyc.Vmax_Prefill,
+,7dd,24,28,1,0,0,,22033F,62033F,ff,d_sMEC_SubState,0:EQ_STATE_INIT;1:EQ_POWERING_UP_EYEQ;2:EQ_WAITING_EYEQ_BOOT;3:EQ_PENDING_INIT_VISION;4:EQ_RUNNING_VISION;5:EQ_SHUTDOWN;6:EQ_APP_BASIC_START;7:EQ_PERFORM_HARD_RESET;8:EQ_PERFORM_SOFT_RESET;9:EQ_MEST_ADV_SETUP_VISION;10:EQ_PENDING_INIT_TAC2;11:EQ_MEST_ADV_SETUP_TAC2;12:EQ_RUNNING_TAC2;13:EQ_PENDING_INIT_SPC;14:EQ_MEST_ADV_SETUP_SPC;15:EQ_RUNNING_SPC;16:EQ_PENDING_INIT_DV;17:EQ_MEST_ADV_SETUP_DV;18:EQ_RUNNING_DV;19:EQ_PENDING_INIT_MTF;20:EQ_MEST_ADV_SETUP_MTF;21:EQ_RUNNING_MTF;22:NOT_AVAILABLE
+,7dd,24,24,1,0,0,,220343,620343,ff,CS_Config.CS_button,0:Not Present;1:Present
+,7dd,25,25,1,0,0,,220343,620343,ff,CS_Config.GSR_config,0:No GSR;1:GSR
+,7dd,24,24,1,0,0,,220344,620344,ff,DDAW_In.Installationstatus,0:Not Present;1:Present
+,7dd,24,24,1,0,0,,220345,620345,ff,BSW_by_Sonar,0:Not Present;1:Present
+,7dd,24,25,1,0,0,,220346,620346,ff,CustomShield_state_Mem,0:My shield;1:Full shield;2:Other ADAS shield mode
+,7dd,24,26,1,0,0,,220347,620347,ff,KEY_STATUS,0:BTN_INIT;1:BTN_SHORT_TO_GND;2:BTN_PRESSED;3:BTN_RELEASED;4:BTN_DISCONNECTED;5:BTN_SHORT_TO_BAT;6:BTN_JAMMED;7:BTN_VBAT_NOT_IN_EVAL_RANGE
+,7dd,31,31,1,0,0,,220359,620359,ff,EPS_Presence,0:Not Present;1:Present
+,7dd,31,31,1,0,0,,220360,620360,ff,SRRL_Presence,0:Not Present;1:Present
+,7dd,31,31,1,0,0,,220361,620361,ff,SRRR_Presence,0:Not Present;1:Present
+,7dd,31,31,1,0,0,,220362,620362,ff,HFM_Presence,0:Not Present;1:Present
+,7dd,31,31,1,0,0,,220363,620363,ff,DMC_Presence,0:Not Present;1:Present
+,7dd,31,31,1,0,0,,220364,620364,ff,SONAR_Presence,0:Not Present;1:Present
+,7dd,30,31,1,0,0,,220365,620365,ff,TSR_OSP_config.OSP_TSR_mode,0:Not Present;1:TSR Mode on;2:OSP Mode on
+,7dd,24,34,0.1,0,1,km/h,220366,620366,ff,DID_DEV_AEB_LongiCar.p_VAEB_LongiCarVmin_AEB,
+,7dd,35,45,0.1,0,1,km/h,220366,620366,ff,DID_DEV_AEB_LongiCar.p_VAEB_LongiCarVmax_AEB,
+,7dd,46,56,0.1,0,1,km/h,220366,620366,ff,DID_DEV_AEB_LongiCar.p_VAEB_LongiCarVmin_FCW,
+,7dd,57,67,0.1,0,1,km/h,220366,620366,ff,DID_DEV_AEB_LongiCar.p_VAEB_LongiCarVmax_FCW,
+,7dd,68,78,0.1,0,1,km/h,220366,620366,ff,DID_DEV_AEB_LongiCar.p_VAEB_LongiCarVmin_Prefill,
+,7dd,79,89,0.1,0,1,km/h,220366,620366,ff,DID_DEV_AEB_LongiCar.p_VAEB_LongiCarVmax_Prefill,
+,7dd,24,34,0.1,0,1,km/h,220367,620367,ff,DID_DEV_AEB_StationaryCar.p_VAEB_StationaryCarVmax_AEB,
+,7dd,35,45,0.1,0,1,km/h,220367,620367,ff,DID_DEV_AEB_StationaryCar.p_VAEB_StationaryCarVmax_FCW,
+,7dd,46,56,0.1,0,1,km/h,220367,620367,ff,DID_DEV_AEB_StationaryCar.p_VAEB_StationaryCarVmax_Prefill,
+,7dd,24,39,0.01,0,2,,220368,620368,ff,p_vAEB_config.p_vAEB_BrakeTorqueGain_noHBA,
+,7dd,40,55,0.01,0,2,,220368,620368,ff,p_vAEB_config.p_vAEB_BrakeTorqueGain_noHBA_FCW,
+,7dd,56,71,0.01,0,2,,220368,620368,ff,p_vAEB_config.p_vAEB_BrakeTorqueGain_noHBA_Prefill,
+,7dd,72,87,0.01,0,2,,220368,620368,ff,p_vAEB_config.p_vAEB_BrakeTorqueGain_noHBA_AEB,
+,7dd,88,103,0.01,0,2,,220368,620368,ff,p_vAEB_config.p_vAEB_BrakeTorqueGain_noHBA_HOLD,
+,7dd,104,119,0.01,0,2,,220368,620368,ff,p_vAEB_config.p_vAEB_BrakeTorqueGain_HBA,
+,7dd,120,135,0.01,0,2,,220368,620368,ff,p_vAEB_config.p_vAEB_BrakeTorqueGain_HBA_FCW,
+,7dd,136,151,0.01,0,2,,220368,620368,ff,p_vAEB_config.p_vAEB_BrakeTorqueGain_HBA_Prefill,
+,7dd,152,167,0.01,0,2,,220368,620368,ff,p_vAEB_config.p_vAEB_BrakeTorqueGain_HBA_AEB,
+,7dd,168,183,0.01,0,2,,220368,620368,ff,p_vAEB_config.p_vAEB_BrakeTorqueGain_HBA_HOLD,
+,7dd,24,39,0.01,0,2,,220369,620369,ff,p_vAEB._DecelerationValue,
+,7dd,40,55,0.01,0,2,,220369,620369,ff,p_vAEB._DecelerationValue_FCW,
+,7dd,56,71,0.01,0,2,,220369,620369,ff,p_vAEB._DecelerationValue_Prefill,
+,7dd,72,87,0.01,0,2,,220369,620369,ff,p_vAEB._DecelerationValue_AEB,
+,7dd,88,103,0.01,0,2,,220369,620369,ff,p_vAEB._DecelerationValue_HOLD,
+,7dd,24,31,1,0,0,,220370,620370,ff,p_VAEB_SensibilityTriggerState,
+,7dd,24,31,1,0,0,,220371,620371,ff,DID_customShield_ADR,0:Not present;1:DMS ECU;2:IVI
+,7dd,24,24,1,0,0,,220372,620372,ff,DID_customShield_SetectedMemFactory.p_CustomShield_ELKS_SelectedMemFactory,0:selected;1:Not selected
+,7dd,25,25,1,0,0,,220372,620372,ff,DID_customShield_SetectedMemFactory.p_CustomShield_ELKA_SelectedMemFactory,0:selected;1:Not selected
+,7dd,26,26,1,0,0,,220372,620372,ff,DID_customShield_SetectedMemFactory.p_CustomShield_WDA_SelectedMemFactory,0:selected;1:Not selected
+,7dd,27,27,1,0,0,,220372,620372,ff,DID_customShield_SetectedMemFactory.p_CustomShield_ISA_SelectedMemFactory,0:selected;1:Not selected
+,7dd,28,28,1,0,0,,220372,620372,ff,DID_customShield_SetectedMemFactory.p_CustomShield_BSWson_SelectedMemFactory,0:selected;1:Not selected
+,7dd,29,29,1,0,0,,220372,620372,ff,DID_customShield_SetectedMemFactory.p_CustomShield_Distraction_SelectedMemFactory,0:selected;1:Not selected
+,7dd,30,30,1,0,0,,220372,620372,ff,DID_customShield_SetectedMemFactory.p_CustomShield_Fatigue_SelectedMemFactory,0:selected;1:Not selected
+,7dd,31,31,1,0,0,,220372,620372,ff,DID_customShield_SetectedMemFactory.reserved,0:selected;1:Not selected
+,7dd,24,24,1,0,0,,221000,621000,ff,DID_DEV_LSS.Dev_LSS_LaneInformation,0:OFF;1:ON
+,7dd,25,25,1,0,0,,221000,621000,ff,DID_DEV_LSS.Dev_LSS_LaneEmulation,0:OFF;1:ON
+,7dd,26,26,1,0,0,,221000,621000,ff,DID_DEV_LSS.Dev_Config_LSS_1,0:OFF;1:ON
+,7dd,27,27,1,0,0,,221000,621000,ff,DID_DEV_LSS.Dev_Config_LSS_2,0:OFF;1:ON
+,7dd,28,28,1,0,0,,221000,621000,ff,DID_DEV_LSS.Dev_Config_HOD,0:OFF;1:ON
+,7dd,24,24,1,0,0,,221001,621001,ff,DLC_XCP_CRC_CHECK.DLC_Check_enable,0:Disabled;1:Enabled
+,7dd,25,25,1,0,0,,221001,621001,ff,DLC_XCP_CRC_CHECK.XCP_Protocol_Activation,0:OFF;1:ON
+,7dd,26,26,1,0,0,,221001,621001,ff,DLC_XCP_CRC_CHECK.CRC_CLK_DEV.CRC_CLK,0:OFF;1:ON
+,7dd,24,24,1,0,0,,221002,621002,ff,Safety_Monitoring ITS1_ITS2.Safety_Monitoring.ITS1_CAN_MAC_Enable,0:Disabled;1:Enabled
+,7dd,25,25,1,0,0,,221002,621002,ff,Safety_Monitoring ITS1_ITS2.Safety_Monitoring.ITS1_CAN_CRC_Enable,0:Disabled;1:Enabled
+,7dd,26,26,1,0,0,,221002,621002,ff,Safety_Monitoring ITS1_ITS2.Safety_Monitoring.ITS1_CAN_clock_Enable,0:Disabled;1:Enabled
+,7dd,28,28,1,0,0,,221002,621002,ff,Safety_Monitoring ITS1_ITS2.Safety_Monitoring.ITS2_CAN_MAC_Enable,0:Disabled;1:Enabled
+,7dd,29,29,1,0,0,,221002,621002,ff,Safety_Monitoring ITS1_ITS2.Safety_Monitoring.ITS2_CAN_CRC_Enable,0:Disabled;1:Enabled
+,7dd,30,30,1,0,0,,221002,621002,ff,Safety_Monitoring ITS1_ITS2.Safety_Monitoring.ITS2_CAN_clock_Enable,0:Disabled;1:Enabled
+,7dd,24,24,1,0,0,,221003,621003,ff,Safety_Monitoring ITS3_ITS4.Safety_Monitoring.ITS3_CAN_MAC_Enable,0:Disabled;1:Enabled
+,7dd,25,25,1,0,0,,221003,621003,ff,Safety_Monitoring ITS3_ITS4.Safety_Monitoring.ITS3_CAN_CRC_Enable,0:Disabled;1:Enabled
+,7dd,26,26,1,0,0,,221003,621003,ff,Safety_Monitoring ITS3_ITS4.Safety_Monitoring.ITS3_CAN_clock_Enable,0:Disabled;1:Enabled
+,7dd,28,28,1,0,0,,221003,621003,ff,Safety_Monitoring ITS3_ITS4.Safety_Monitoring.ITS4_CAN_MAC_Enable,0:Disabled;1:Enabled
+,7dd,29,29,1,0,0,,221003,621003,ff,Safety_Monitoring ITS3_ITS4.Safety_Monitoring.ITS4_CAN_CRC_Enable,0:Disabled;1:Enabled
+,7dd,30,30,1,0,0,,221003,621003,ff,Safety_Monitoring ITS3_ITS4.Safety_Monitoring.ITS4_CAN_clock_Enable,0:Disabled;1:Enabled
+,7dd,24,24,1,0,0,,221004,621004,ff,Dev_Reaction_Mask.BCM,0:Reaction On;1:Reaction Off
+,7dd,25,25,1,0,0,,221004,621004,ff,Dev_Reaction_Mask.ECM,0:Reaction On;1:Reaction Off
+,7dd,26,26,1,0,0,,221004,621004,ff,Dev_Reaction_Mask.VDC,0:Reaction On;1:Reaction Off
+,7dd,27,27,1,0,0,,221004,621004,ff,Dev_Reaction_Mask.Meter,0:Reaction On;1:Reaction Off
+,7dd,28,28,1,0,0,,221004,621004,ff,Dev_Reaction_Mask.HFM,0:Reaction On;1:Reaction Off
+,7dd,29,29,1,0,0,,221004,621004,ff,Dev_Reaction_Mask.IVI,0:Reaction On;1:Reaction Off
+,7dd,30,30,1,0,0,,221004,621004,ff,Dev_Reaction_Mask.Aiming_Misalignment,0:Reaction On;1:Reaction Off
+,7dd,31,31,1,0,0,,221004,621004,ff,Dev_Reaction_Mask.ATCU,0:Reaction On;1:Reaction Off
+,7dd,32,32,1,0,0,,221004,621004,ff,Dev_Reaction_Mask.HEVC,0:Reaction On;1:Reaction Off
+,7dd,33,33,1,0,0,,221004,621004,ff,Dev_Reaction_Mask.CDM,0:Reaction On;1:Reaction Off
+,7dd,34,34,1,0,0,,221004,621004,ff,Dev_Reaction_Mask.Airbag,0:Reaction On;1:Reaction Off
+,7dd,35,35,1,0,0,,221004,621004,ff,Dev_Reaction_Mask.USM,0:Reaction On;1:Reaction Off
+,7dd,36,36,1,0,0,,221004,621004,ff,Dev_Reaction_Mask.AVM,0:Reaction On;1:Reaction Off
+,7dd,37,37,1,0,0,,221004,621004,ff,Dev_Reaction_Mask.SONAR,0:Reaction On;1:Reaction Off
+,7dd,38,38,1,0,0,,221004,621004,ff,Dev_Reaction_Mask.STRG,0:Reaction On;1:Reaction Off
+,7dd,39,39,1,0,0,,221004,621004,ff,Dev_Reaction_Mask.FWD,0:Reaction On;1:Reaction Off
+,7dd,40,40,1,0,0,,221004,621004,ff,Dev_Reaction_Mask.EPS,0:Reaction On;1:Reaction Off
+,7dd,41,41,1,0,0,,221004,621004,ff,Dev_Reaction_Mask.EBA,0:Reaction On;1:Reaction Off
+,7dd,42,42,1,0,0,,221004,621004,ff,Dev_Reaction_Mask.SRRL,0:Reaction On;1:Reaction Off
+,7dd,43,43,1,0,0,,221004,621004,ff,Dev_Reaction_Mask.SRRR,0:Reaction On;1:Reaction Off
+,7dd,44,44,1,0,0,,221004,621004,ff,Dev_Reaction_Mask.HVAC,0:Reaction On;1:Reaction Off
+,7dd,45,45,1,0,0,,221004,621004,ff,Dev_Reaction_Mask.DMC,0:Reaction On;1:Reaction Off
+,7dd,46,46,1,0,0,,221004,621004,ff,Dev_Reaction_Mask.EPKB,0:Reaction On;1:Reaction Off
+,7dd,47,47,1,0,0,,221004,621004,ff,Dev_Reaction_Mask.SRFR2,0:Reaction On;1:Reaction Off
+,7dd,24,35,1,0,0,ms,221005,621005,ff,V_x_P_tng._DiagActAuthorT1,
+,7dd,36,47,1,0,0,ms,221005,621005,ff,V_x_P_tng._DiagActAuthorT2,
+,7dd,48,55,1,0,0,km/h,221005,621005,ff,V_x_P_tng._DiagActAuthorVhSpeed,
+,7dd,24,31,1,0,0,,221100,621100,ff,V_x_P_tng_GearBoxType,0:P_fix_x_GearBox_AT;1:P_fix_x_GearBox_CVT;2:P_fix_x_GearBox_MANUAL
+,7dd,24,55,0.01,0,2,m,221101,621101,1ff,V_x_P_tng_m_ownVehicleWidth,
+,7dd,24,55,0.0001,0,2,m,221105,621105,1ff,V_x_P_tng_m_WheelRadius,
+,7dd,31,31,1,0,0,,221107,621107,ff,F_x_RenaultConfigurationFinished,0:ECU is not configured in Renault plant.;1:ECU is configured in Renault plant.
+,7dd,24,25,1,0,0,,221120,621120,ff,OEM_Type,0:Renault;1:Nissan;2:Mitsubishi;3:Not used
+,7dd,31,31,1,0,0,,221300,621300,ff,V_x_P_tng_EPedalManagement,0:No Epedal Management;1:With Epedal Management
+,7dd,24,24,1,0,0,,221500,621500,ff,LSS_Configuration.LSS_F_x_LSS_MainConfig_ArchitectureType,
+,7dd,26,26,1,0,0,,221500,621500,ff,LSS_Configuration.LSS_F_x_LSS_ArchitectureType,0:C1AHS;1:C1ARun2
+,7dd,27,28,1,0,0,,221500,621500,ff,LSS_Configuration.LSS_V_x_LSS_Actuator_Configuration,0:Steering;1:Braking;2:Steering+Braking
+,7dd,29,29,1,0,0,,221500,621500,ff,LSS_Configuration.LSS_F_x_LSS_EPS_Type,0:Motor Add-On;1:Torque Add-On
+,7dd,24,24,1,0,0,,221501,621501,ff,LSS_F_x_LSS_MasterInhibition,0:LSS Not Inhibited;1:LSS Inhibited
+,7dd,24,25,1,0,0,,221502,621502,ff,LSS_LKA_RWS_LDW_Flag.LSS_V_x_LDW_Configuration,0:LDW Not Activated;1:Sound LDW activated;2:Haptic LDW activated
+,7dd,26,26,1,0,0,,221502,621502,ff,LSS_LKA_RWS_LDW_Flag.LSS_V_x_LKA_Configuration,0:LKA Not Activated;1:LKA Activated
+,7dd,27,27,1,0,0,,221502,621502,ff,LSS_LKA_RWS_LDW_Flag.LSS_V_x_RWS_Configuration,0:RWS Not Activated;1:RWS Activated
+,7dd,24,24,1,0,0,,221506,621506,ff,LSS_ELKA_Configuration.LSS_F_x_LSS_ELKA_OV_Configuration,0:Deactivated;1:Activated
+,7dd,25,25,1,0,0,,221506,621506,ff,LSS_ELKA_Configuration.LSS_F_x_LSS_ELKA_OC_Configuration,0:Deactivated;1:Activated
+,7dd,26,26,1,0,0,,221506,621506,ff,LSS_ELKA_Configuration.LSS_F_x_LSS_ELKA_RE_Configuration,0:Deactivated;1:Activated
+,7dd,27,27,1,0,0,,221506,621506,ff,LSS_ELKA_Configuration.LSS_F_x_LSS_ELKA_SL_Configuration,0:Deactivated;1:Activated
+,7dd,24,24,1,0,0,,221507,621507,ff,LSS_FromMem_Config.LSS_F_x_LDW_ActivationState_FromMem,0:Deactivated;1:Activated
+,7dd,25,25,1,0,0,,221507,621507,ff,LSS_FromMem_Config.LSS_F_x_LKA_ActivationState_FromMem,0:Deactivated;1:Activated
+,7dd,26,27,1,0,0,,221507,621507,ff,LSS_FromMem_Config.LSS_V_x_LDW_SensibilityState_FromMem,0:Not requested (Not used);1:Low time requested;2:Middle time requested;3:Hight time requested
+,7dd,24,33,0.01,0,2,,221508,621508,1ff,LSS_Button.ButtonVoltage,
+,7dd,24,24,1,0,0,,221509,621509,ff,F_x.LatButton._LCA_SelectedMem,0:Deactivated;1:activated
+,7dd,25,25,1,0,0,,221509,621509,ff,F_x.LatButton._LKA_SelectedMem,0:Deactivated;1:activated
+,7dd,26,26,1,0,0,,221509,621509,ff,F_x.LatButton._LDW_SelectedMem,0:Deactivated;1:activated
+,7dd,27,27,1,0,0,,221509,621509,ff,F_x.LatButton._FunctionActivatedMem,0:Deactivated;1:activated
+,7dd,24,25,1,0,0,,22150A,62150A,ff,V_x_P_tng_x.LSS_Haptic_LDW,0:None;1:Braking only;2:Steering Only;3:Both
+,7dd,24,24,1,0,0,,22150B,62150B,ff,F_x_GSR2_Config.F_x_SWEET400_Configuration,0:Config disabled;1:Config enabled
+,7dd,25,25,1,0,0,,22150B,62150B,ff,F_x_GSR2_Config.F_x_LDW_DefaultOn_Configuration,0:Default OFF;1:Default ON
+,7dd,26,26,1,0,0,,22150B,62150B,ff,F_x_GSR2_Config.F_x_LKA_DefaultOn_Configuration,0:Default OFF;1:Default ON
+,7dd,27,27,1,0,0,,22150B,62150B,ff,F_x_GSR2_Config.F_x_LKADL_Configuration,0:feature not present;1:feature present
+,7dd,28,28,1,0,0,,22150B,62150B,ff,F_x_GSR2_Config.F_x_LKADL_DefaultON_Configuration,0:Default OFF;1:Default ON
+,7dd,24,24,1,0,0,,22150C,62150C,ff,LSS_F_x_LKADL_ActivationState,0:Previous state memorized OFF;1:Previous state memorized ON
+,7dd,24,24,1,0,0,,22150D,62150D,ff,SWAS_Presence,0:SWAS not present;1:SWAS present
+,7dd,24,24,1,0,0,,22150E,62150E,ff,CustomShield_Presence,0:CS not present;1:CS present
+,7dd,24,31,1,0,0,%,221514,621514,ff,LSS_Button.Lat_Button_DayIntensity,
+,7dd,32,39,1,0,0,%,221514,621514,ff,LSS_Button.Lat_Button_NightIntensity,
+,7dd,24,39,0.001,0,2,N·m,221515,621515,ff,V_nm_GetCalibTrqOnlineEEIF,
+,7dd,24,24,1,0,0,,221605,621605,ff,V_x_P_tng_AEB_sca_DiagDiAEB,0:AEB function activated;1:AEB function deactivated
+,7dd,24,24,1,0,0,,221606,621606,ff,V_x_P_tng_AEB_sca_AEBCfg,0:AEB reactivity activated;1:AEB reactivity deactivated
+,7dd,24,24,1,0,0,,221607,621607,ff,V_x_P_tng_AEB_sca_DiagDi.CarLgt,0:Deactivated;1:Activated
+,7dd,25,25,1,0,0,,221607,621607,ff,V_x_P_tng_AEB_sca_DiagDi.Ped,0:Deactivated;1:Activated
+,7dd,26,26,1,0,0,,221607,621607,ff,V_x_P_tng_AEB_sca_DiagDi.Cyc,0:Deactivated;1:Activated
+,7dd,27,27,1,0,0,,221607,621607,ff,V_x_P_tng_AEB_sca_DiagDi.LTA,0:Deactivated;1:Activated
+,7dd,28,28,1,0,0,,221607,621607,ff,V_x_P_tng_AEB_sca_DiagDi.RTA,0:Deactivated;1:Activated
+,7dd,29,29,1,0,0,,221607,621607,ff,V_x_P_tng_AEB_sca_DiagDi.TAP,0:Deactivated;1:Activated
+,7dd,24,34,0.1,0,1,s,221608,621608,ff,p_VAEB_Inhibition_Clutch_Stationary,
+,7dd,24,38,0.1,0,1,°,221609,621609,1ff,AEBS_Steeringwheel_Pos_Inhib_Max,
+,7dd,24,34,0.01,0,2,m/s²,22160A,62160A,1ff,AEBS_LatAccInhibMax,
+,7dd,24,34,0.1,0,1,°/s,22160B,62160B,1ff,AEBS_YawrateInhibMax,
+,7dd,24,24,1,0,0,,221661,621661,ff,V_x_P_tng_AVM_presence,0:Without AVM;1:With AVM
+,7dd,31,31,1,0,0,,221662,621662,ff,EBA_Presence,0:EBA present;1:EBA not present
+,7dd,24,31,1,0,0,,221663,621663,ff,V_x_P_tng_BrakeSystemType,0:P_fix_x_ClassicBrakeSystemType;1:P_fix_x_iBoosterBrakeSystemType
+,7dd,24,24,1,0,0,,221664,621664,ff,V_x_P_tng_EPKBManagement,0:Electronic ParKing Brake Not available;1:Electronic ParKing Brake Available
+,7dd,24,31,1,0,0,,221665,621665,ff,V_x_P_tng_EngineType,0:P_fix_x_EngineType_CLASSIC;1:P_fix_x_EngineType_PHEV;2:P_fix_x_EngineType_EV;3:P_fix_x_EngineType_HEV
+,7dd,24,24,1,0,0,,221667,621667,ff,V_x_P_tng_LeftRightSteeringWheel,0:P_fix_x_SteeringWheelRight;1:P_fix_x_SteeringWheelLeft
+,7dd,24,24,1,0,0,,221668,621668,ff,V_x_P_tng_MEXManagement,0:P_fix_x_NoMEXManagementInVehicle;1:P_fix_x_MEXManagementInVehicle
+,7dd,24,26,1,0,0,,221669,621669,ff,MPUConf.reserved1,
+,7dd,27,27,1,0,0,,221669,621669,ff,MPUConf.V_x_P_tng_MPUManagement,0:P_fix_x_MPUByCluster;1:P_fix_x_MPUByNav
+,7dd,28,30,1,0,0,,221669,621669,ff,MPUConf.reserved2,
+,7dd,31,31,1,0,0,,221669,621669,ff,MPUConf.V_x_P_tng_MPUULC,0:ULC_Not_Present;1:ULC_Present
+,7dd,24,31,1,0,0,,221670,621670,ff,V_x_P_tng_VehDriveSystemType,0:P_fix_x_FrontWD;1:P_fix_x_RearWD;2:P_fix_x_4WD
+,7dd,24,24,1,0,0,,221671,621671,ff,V_x_P_tng_WheelTypeManagement,0:P_fix_x_WheelType_NO4WS;1:P_fix_x_WheelType_4WS
+,7dd,24,47,0.0001,0,2,m,221672,621672,ff,ego_len,
+,7dd,24,47,0.0001,0,2,m,221673,621673,ff,ego_rearaxel,
+,7dd,24,47,0.0001,0,2,m,221674,621674,ff,ego_frontaxel,
+,7dd,24,39,0.01,0,2,km/h,221690,621690,ff,Vehicle_Speed,
+,7dd,24,24,1,0,0,,221720,621720,ff,V_x_P_tng_IVI_presence,0:Without IVI;1:with IVI
+,7dd,24,26,1,0,0,,221743,621743,ff,AEB.Config.AEB.BrakeWheelTorqueOrder2,0:No Brake Request;1:Brake Torque AEBS moderate;2:Brake Torque AEBS strong;4:Brake Torque AEBS Maximum;5:Not used;6:Not used2;7:unavailable
+,7dd,27,28,1,0,0,,221743,621743,ff,AEB.Config.AEB.VehicleAlertRequest2,0:No AEB vehicle alert;1:AEB vehicle Approach alert;2:AEB vehicle Collision alert;3:AEB vehicle Alert reminder
+,7dd,24,39,0.001,0,2,N·m,22174A,62174A,ff,V_nm_GetStrTrqDiffLatestEeprom,
+,7dd,24,39,0.001,0,2,N·m,22174B,62174B,ff,V_nm_GetStrTrqDiffEolEeprom,
+,7dd,24,39,0.001,0,2,N·m,22174C,62174C,ff,V_nm_GetStrTrqDiffConsutEeprom,
+,7dd,24,39,1,0,0,°C,22174E,62174E,1ff,V_degC_ExternalTemperature,
+,7dd,24,31,1,0,0,,22174F,62174F,ff,V_x_StrTrqCalibNGReason,0:No error;1:Friction torque excess;2:No HOD during calibration;3:Steering angle not following to command;4:EPS Not Ready;5:Fail detected;6:Innappropriate gear position;7:Steering wheel angle excess;8:Main SW ON;9:Low engine rotation;10:Vehicle not stopped
+,7dd,24,24,1,0,0,,221750,621750,ff,F_x_LSS_HOD_Configuration,0:HOD flag from EPS;1:HOD flag from internal SW
+,7dd,24,27,1,0,0,,221857,621857,ff,sVHC.GearLeverPosition_v2CAN,0:Parking - P;1:Reverse - R;2:Neutral - N;3:Drive - D;4:Manual mode - M;5:L;6:Ds;7:Confirmed lever position (no switch signal);8:B (Brake);15:Not available (init or lever switched failure)
+,7dd,28,29,1,0,0,,221857,621857,ff,sVHC.Reserved,
+,7dd,30,31,1,0,0,,221857,621857,ff,sVHC.RearGearEngagedCAN,0:Not used;1:Rear Gear not Engaged;2:Rear Gear Engaged;3:unavailable
+,7dd,24,24,1,0,0,,222000,622000,ff,Systems_Config.ACC_Configuration,0:ACC not present;1:ACC present
+,7dd,24,24,1,0,0,,222001,622001,ff,Systems_Config.AEB_Configuration,0:AEB not present;1:AEB present
+,7dd,31,31,1,0,0,,222044,622044,ff,Calib_Config_finished.ConfigStatus,0:ECU is not configured;1:ECU is configured
+,7dd,24,55,1,0,0,,222045,622045,1ff,Coding_state,
+,7dd,31,31,1,0,0,,222059,622059,ff,Radnav.Radnav_configuration_status,0:Radnav not present;1:Radnav present
+,7dd,31,31,1,0,0,,22205A,62205A,ff,Heater_Element.Activation,0:Not Active;1:Active
+,7dd,24,25,1,0,0,,222060,622060,ff,HeaterElement_Configs.Heater_System_Presence,0:Heater system not present;1:Heater system present;2:Heated windshield present and heater system not present;3:Not Used
+,7dd,26,31,30,0,0,s,222060,622060,ff,HeaterElement_Configs.Heater_System.Tdegiv_cam_max,
+,7dd,32,36,1,0,0,°C,222060,622060,ff,HeaterElement_Configs.Heater_System.TempExt_max,
+,7dd,37,40,1,5,0,°C,222060,622060,1ff,HeaterElement_Configs.Heater_System.TempExt_activation,
+,7dd,41,44,1,0,0,,222060,622060,ff,HeaterElement_Configs.Heater_System.CycleMaxNbr,
+,7dd,29,31,1,0,0,,222066,622066,ff,IVI_type,0:IVI gen 1;1:IVI gen 2;2:IVC Reg C1A;3:IVC REG C1AHS Evo;4:No navigation
+,7dd,24,24,1,0,0,,222067,622067,ff,Coding_type,0:Triggered by routine (default value);1:Automatic application
+,7dd,41,41,1,0,0,,222068,622068,ff,Vehicle_config_P_sys_x_LeftRightSteeringWheel,0:steering wheel on right side;1:steering wheel on left side
+,7dd,31,31,1,0,0,,222069,622069,ff,ADB_ADB_Enable,0:ADB Not Present;1:ADB Present
+,7dd,31,31,1,0,0,,222079,622079,ff,AHL.AHL_enable,0:AHL Not Present;1:AHL Present
+,7dd,24,36,1,0,0,ms,222081,622081,ff,AHL_ADB_Config.DELAY_LOST_OC,
+,7dd,37,49,1,0,0,ms,222081,622081,ff,AHL_ADB_Config.DELAY_LOST_LEADING,
+,7dd,50,58,0.1,0,1,ms,222081,622081,ff,AHL_ADB_Config.DELAY_OVERTAKING_TRUCK,
+,7dd,59,65,0.1,0,1,ms,222081,622081,ff,AHL_ADB_Config.DELAY_OVERTAKING_VEHICLE,
+,7dd,66,71,0.1,1,1,,222081,622081,1ff,AHL_ADB_Config.ONCOMING_SENSITIVITY,
+,7dd,72,77,0.1,1,1,,222081,622081,1ff,AHL_ADB_Config.LEADING_SENSITIVITY,
+,7dd,78,78,0.01,1,2,lm,222081,622081,1ff,AHL_ADB_Config.ONCOMING_SENSITIVITY_DARK_SCENE,
+,7dd,86,86,0.01,1,2,lm,222081,622081,1ff,AHL_ADB_Config.LEADING_SENSITIVITY_DARK_SCENE,
+,7dd,94,106,1,0,0,ms,222081,622081,ff,AHL_ADB_Config.DELAY_OPPOSITE,
+,7dd,107,107,1,0,0,km/h,222081,622081,ff,AHL_ADB_Config.SPEED_THRES_INF,
+,7dd,115,115,1,0,0,km/h,222081,622081,ff,AHL_ADB_Config.SPEED_THRES_SUP,
+,7dd,123,133,0.01,0,2,°,222081,622081,ff,AHL_ADB_Config.LIT_AREA_THRES_IN,
+,7dd,134,144,0.01,0,2,°,222081,622081,ff,AHL_ADB_Config.LIT_AREA_THRES_OUT,
+,7dd,145,155,0.01,0,2,°,222081,622081,ff,AHL_ADB_Config.AMBIENT_LIGHT_THRES_SUP,
+,7dd,156,166,0.01,0,2,°,222081,622081,ff,AHL_ADB_Config.AMBIENT_LIGHT_THRES_INF,
+,7dd,24,35,1,0,0,m,222082,622082,ff,AHL_MAX1.AHL_MAX._ON_COMING_DISTANCE_DUAL,
+,7dd,36,47,1,0,0,m,222082,622082,ff,AHL_MAX1.AHL_MAX._ON_COMING_DISTANCE_SINGLE,
+,7dd,48,59,1,0,0,m,222082,622082,ff,AHL_MAX1.AHL_MAX._LEADING_DISTANCE_DUAL,
+,7dd,60,71,1,0,0,m,222082,622082,ff,AHL_MAX1.AHL_MAX._LEADING_DISTANCE_SINGLE,
+,7dd,24,24,1,0,0,,222083,622083,ff,AHL_MAX2.AHL_ADB_Config.DELAY_LOST_OC_V,0:FALSE;1:TRUE
+,7dd,25,25,1,0,0,,222083,622083,ff,AHL_MAX2.AHL_ADB_Config.DELAY_LOST_LEADING_V,0:FALSE;1:TRUE
+,7dd,26,26,1,0,0,,222083,622083,ff,AHL_MAX2.AHL_ADB_Config.DELAY_OVERTAKING_TRUCK_V,0:FALSE;1:TRUE
+,7dd,27,27,1,0,0,,222083,622083,ff,AHL_MAX2.AHL_ADB_Config.DELAY_OVERTAKING_VEHICLE_V,0:FALSE;1:TRUE
+,7dd,28,28,1,0,0,,222083,622083,ff,AHL_MAX2.AHL_ADB_Config.ONCOMING_SENSITIVITY_V,0:FALSE;1:TRUE
+,7dd,29,29,1,0,0,,222083,622083,ff,AHL_MAX2.AHL_ADB_Config.LEADING_SENSITIVITY_V,0:FALSE;1:TRUE
+,7dd,30,30,1,0,0,,222083,622083,ff,AHL_MAX2.AHL_ADB_Config.ONCOMING_SENSITIVITY_DARK_SCENE_V,0:FALSE;1:TRUE
+,7dd,31,31,1,0,0,,222083,622083,ff,AHL_MAX2.AHL_ADB_Config.LEADING_SENSITIVITY_DARK_SCENE_V,0:FALSE;1:TRUE
+,7dd,32,32,1,0,0,,222083,622083,ff,AHL_MAX2.AHL_ADB_Config.DELAY_OPPOSITE_V,0:FALSE;1:TRUE
+,7dd,33,33,1,0,0,,222083,622083,ff,AHL_MAX2.AHL_ADB_Config.SPEED_THRES_INF_V,0:FALSE;1:TRUE
+,7dd,34,34,1,0,0,,222083,622083,ff,AHL_MAX2.AHL_ADB_Config.SPEED_THRES_SUP_V,0:FALSE;1:TRUE
+,7dd,35,35,1,0,0,,222083,622083,ff,AHL_MAX2.AHL_ADB_Config.LIT_AREA_THRES_IN_V,0:FALSE;1:TRUE
+,7dd,36,36,1,0,0,,222083,622083,ff,AHL_MAX2.AHL_ADB_Config.LIT_AREA_THRES_OUT_V,0:FALSE;1:TRUE
+,7dd,37,37,1,0,0,,222083,622083,ff,AHL_MAX2.AHL_ADB_Config.AMBIENT_LIGHT_THRES_SUP_V,0:FALSE;1:TRUE
+,7dd,38,38,1,0,0,,222083,622083,ff,AHL_MAX2.AHL_ADB_Config.AMBIENT_LIGHT_THRES_INF_V,0:FALSE;1:TRUE
+,7dd,39,39,1,0,0,,222083,622083,ff,AHL_MAX2.AHL_MAX_ON_COMING_DISTANCE_DUAL_V,0:FALSE;1:TRUE
+,7dd,40,40,1,0,0,,222083,622083,ff,AHL_MAX2.AHL_MAX_ON_COMING_DISTANCE_SINGLE_V,0:FALSE;1:TRUE
+,7dd,41,41,1,0,0,,222083,622083,ff,AHL_MAX2.AHL_MAX_LEADING_DISTANCE_DUAL_V,0:FALSE;1:TRUE
+,7dd,42,42,1,0,0,,222083,622083,ff,AHL_MAX2.AHL_MAX_LEADING_DISTANCE_SINGLE_V,0:FALSE;1:TRUE
+,7dd,43,43,1,0,0,,222083,622083,ff,AHL_MAX2.LITNIGHT_LOGIC_V,0:FALSE;1:TRUE
+,7dd,24,24,1,0,0,,222090,622090,ff,ACC_Config.ACC_FLEET_SPEED_LIMITER,0:FALSE;1:TRUE
+,7dd,24,39,0.1,0,1,,222091,622091,ff,VehicleConfig.steering_ratio,
+,7dd,40,55,1,0,0,mm,222091,622091,ff,VehicleConfig.length_mm,
+,7dd,56,71,1,0,0,mm,222091,622091,ff,VehicleConfig.width_mm,
+,7dd,72,87,1,0,0,cm²,222091,622091,ff,VehicleConfig.drag_area_cm2,
+,7dd,88,103,1,0,0,mm,222091,622091,ff,VehicleConfig.wheel_base_mm,
+,7dd,104,119,1,0,0,mm,222091,622091,ff,VehicleConfig.track_width_rear_mm,
+,7dd,120,135,1,0,0,mm,222091,622091,ff,VehicleConfig.rear_axle_to_rear_mm,
+,7dd,136,151,1,0,0,mm,222091,622091,ff,VehicleConfig.front_axle_to_front_mm,
+,7dd,152,167,1,0,0,mm,222091,622091,ff,VehicleConfig.default_wheel_circ_front_mm,
+,7dd,168,183,1,0,0,mm,222091,622091,ff,VehicleConfig.default_wheel_circ_rear_mm,
+,7dd,184,199,1,0,0,mm,222091,622091,ff,VehicleConfig.default_wheel_diameter_mm,
+,7dd,200,200,1,0,0,,222091,622091,ff,VehicleConfig.steer_wheel_position,0:PASP_SWP_LH;1:PASP_SWP_RH
+,7dd,201,216,1,0,0,kg,222091,622091,ff,VehicleConfig.vehicle_curb_weight_kg,
+,7dd,217,232,1,0,0,,222091,622091,ff,VehicleConfig.ticks_per_wheel_rotation_front,
+,7dd,233,248,1,0,0,,222091,622091,ff,VehicleConfig.ticks_per_wheel_rotation_rear,
+,7dd,249,264,1,0,0,kg,222091,622091,ff,VehicleConfig.vehicle_gross_weight_kg,
+,7dd,265,266,1,0,0,,222091,622091,ff,VehicleConfig.drive_system,0:PASP_DS_2WD_REAR;1:PASP_DS_2WD_FRONT;2:PASP_DS_4WD
+,7dd,267,268,1,0,0,,222091,622091,ff,VehicleConfig.engine_type,0:PASP_ET_PETROL;1:PASP_ET_HEV;2:PASP_ET_DIESEL;3:PASP_ET_BEV
+,7dd,269,270,1,0,0,,222091,622091,ff,VehicleConfig.transmission_type,0:PASP_TT_UNKNOWN;1:PASP_TT_CVT;2:PASP_TT_MT;3:PASP_TT_AT
+,7dd,24,32,1,0,0,cm,222092,622092,ff,CameraMountPosition.dist_cam_to_front_bumper_cm,
+,7dd,33,42,1,0,0,cm,222092,622092,ff,CameraMountPosition.dist_cam_to_rear_axis_cm,
+,7dd,24,35,1,0,0,cm³,222093,622093,ff,TorqueControlConfig.brake_pressure_2_torque_cm3,
+,7dd,24,24,1,0,0,,222094,622094,ff,acc_available,0:DISABLE;1:ENABLE
+,7dd,24,24,1,0,0,,222095,622095,ff,dw_available,0:FALSE;1:TRUE
+,7dd,24,24,1,0,0,,222096,622096,ff,lsf_available,0:FALSE;1:TRUE
+,7dd,24,24,1,0,0,,222097,622097,ff,steer_wheel_switches_type,0:LEGACY;1:NEW
+,7dd,24,25,1,0,0,,222098,622098,ff,adas_package_list,0:BASIC;1:INTERMEDIATE;2:MAX
+,7dd,24,25,1,0,0,,222099,622099,ff,allowed_context_modes_acc.allowed_context_modes_acc,0:ALL_OFF;1:ONLY_AUTO_ALLOWED;2:ONLY_PROMPT_ALLOWED;3:ALL_ON
+,7dd,26,27,1,0,0,,222099,622099,ff,allowed_context_modes_acc.ALLOWED_CONTEXT_MODES_CC,0:ALL_OFF;1:ONLY_AUTO_ALLOWED;2:ONLY_PROMPT_ALLOWED;3:ALL_ON
+,7dd,28,29,1,0,0,,222099,622099,ff,allowed_context_modes_acc.ALLOWED_CONTEXT_MODES_SL,0:ALL_OFF;1:ONLY_AUTO_ALLOWED;2:ONLY_PROMPT_ALLOWED;3:ALL_ON
+,7dd,24,24,1,0,0,,22209A,62209A,ff,ACC_Config.ACC_USE_START_STOP,0:FALSE;1:TRUE
+,7dd,24,30,1,0,0,,22209B,62209B,ff,ACC_Fleet.reserved,
+,7dd,31,31,1,0,0,,22209B,62209B,ff,ACC_Fleet.acc_fleet_lim_enabled,0:FALSE;1:TRUE
+,7dd,32,39,1,0,0,,22209B,62209B,ff,ACC_Fleet.P_ACC_FLEET_LIM_SPD_KPH,
+,7dd,40,47,1,0,0,,22209B,62209B,ff,ACC_Fleet.P_ACC_FLEET_LIM_SPD_MPH,
+,7dd,24,30,1,0,0,,22209C,62209C,ff,ACC_restricted.reserved,
+,7dd,31,31,1,0,0,,22209C,62209C,ff,ACC_restricted.acc_restricted_speed_lim_enabled,0:FALSE;1:TRUE
+,7dd,32,39,1,0,0,,22209C,62209C,ff,ACC_restricted.P_ACC_RESTRICTED_LIM_SPD_KPH,
+,7dd,40,47,1,0,0,,22209C,62209C,ff,ACC_restricted.P_ACC_RESTRICTED_LIM_SPD_MPH,
+,7dd,24,39,1,0,0,,22209D,62209D,ff,P_DEFAULT_VEHICLE_WEIGHT_KG,
+,7dd,24,24,1,0,0,,222106,622106,ff,Input_output.control_optional_LED,0:OFF;1:ON
+,7dd,24,24,1,0,0,,222107,622107,ff,Custom_Shield_Button_State,0:OFF (button not pushed);1:ON  (button pushed)
+,7dd,24,24,1,0,0,,222108,622108,ff,Heater output state,0:OFF;1:ON
+,7dd,24,39,1,0,0,,222109,622109,ff,max_whl_pwt_trq_nm_9,
+,7dd,24,31,1,0,0,,22210A,62210A,ff,FrCam_Vehicle.Camera_Bottom,
+,7dd,32,43,0.01,0,2,m,22210A,62210A,ff,FrCam_Vehicle.Camera_Height,
+,7dd,44,59,1,0,0,mm,22210A,62210A,1ff,FrCam_Vehicle.Distance_camera_front_axle_center,
+,7dd,60,71,1,0,0,mm,22210A,62210A,ff,FrCam_Vehicle.Distance_front_axle_to_bumper,
+,7dd,72,87,1,0,0,mm,22210A,62210A,1ff,FrCam_Vehicle.Distance_camera_vehicle_centerline,
+,7dd,88,99,1,0,0,mm,22210A,62210A,ff,FrCam_Vehicle.Distance_camera_rear_axle_center,
+,7dd,24,31,1,0,0,mm,22210B,62210B,ff,Camera_Delta_Height,
+,7dd,24,24,1,0,0,,222112,622112,ff,P_ACC_DEF_OFFSET_ACT_STATE,0:Activated;1:Deactivated
+,7dd,24,24,1,0,0,,222113,622113,ff,P_ALLOW_ACC_ON_MEMORY,0:FALSE;1:TRUE
+,7dd,24,25,1,0,0,,222114,622114,ff,P_ACC_DIRECTION_PROMPT_MODE.P_ACC_DIRECTION_PROMPT_MODE,0:BOTH;1:DOWN ONLY;2:UP ONLY
+,7dd,26,27,1,0,0,,222114,622114,ff,P_ACC_DIRECTION_PROMPT_MODE.P_CCSL_DIRECTION_PROMPT_MODE,0:BOTH;1:DOWN ONLY;2:UP ONLY
+,7dd,24,26,1,0,0,,222115,622115,ff,P_SET_DISTANCES_NUM,
+,7dd,24,39,1,0,0,,222116,622116,ff,ACC._VEHICLE_MISSION_COUNTER,
+,7dd,40,65,0.01,0,2,,222116,622116,ff,ACC._REGULATION_DIST_COUNTER,
+,7dd,66,91,0.1,0,1,min,222116,622116,ff,ACC._REGULATION_TIME_COUNTER,
+,7dd,92,100,0.1,0,1,m/s,222116,622116,ff,ACC._AVG_REGUL_SPD,
+,7dd,101,116,1,0,0,,222116,622116,ff,ACC._ACTIVATION_COUNTER,
+,7dd,117,130,0.01,0,2,,222116,622116,ff,ACC._AVERAGE_ACTIVATION,
+,7dd,131,146,1,0,0,,222116,622116,ff,ACC._DEACTIVATION_COUNTER,
+,7dd,147,160,0.01,0,2,,222116,622116,ff,ACC._AVERAGE_DEACTIVATION,
+,7dd,161,176,1,0,0,,222116,622116,ff,ACC._STATE_OFF_COUNTER,
+,7dd,177,192,1,0,0,,222116,622116,ff,ACC._STATE_FAILURE_COUNTER,
+,7dd,193,208,1,0,0,,222116,622116,ff,ACC._STATE_WAITING_COUNTER,
+,7dd,209,224,1,0,0,,222116,622116,ff,ACC._STATE_SUSPENDED_COUNTER,
+,7dd,225,240,1,0,0,,222116,622116,ff,ACC._STATE_REGULATION_COUNTER,
+,7dd,241,256,1,0,0,,222116,622116,ff,ACC._STATE_IN_STOP_COUNTER,
+,7dd,257,272,1,0,0,,222116,622116,ff,ACC._STATE_OVERRIDE_COUNTER,
+,7dd,273,286,0.01,0,2,,222116,622116,ff,ACC._AVERAGE_FAILURE,
+,7dd,287,302,1,0,0,,222116,622116,ff,ACC._CANCEL_BY_BUTTON_COUNTER,
+,7dd,303,318,1,0,0,,222116,622116,ff,ACC._DEACTIV_BY_BUTTON_COUNTER,
+,7dd,319,334,1,0,0,,222116,622116,ff,ACC._DEACT_IN_STOP_COUNTER,
+,7dd,335,357,0.1,0,1,km,222116,622116,ff,ACC._DIST_PWT_REQ_COUNTER,
+,7dd,358,358,1,0,0,,222116,622116,ff,ACC._Reserved_1,
+,7dd,359,381,0.1,0,1,km,222116,622116,ff,ACC._DIST_BRK_REQ_COUNTER,
+,7dd,382,407,0.1,0,1,min,222116,622116,ff,ACC._DURATION_PWT_REQ_COUNTER,
+,7dd,408,408,1,0,0,,222116,622116,ff,ACC._Reserved_2,
+,7dd,409,434,0.1,0,1,min,222116,622116,ff,ACC._DURATION_BRK_REQ_COUNTER,
+,7dd,435,453,1,0,0,,222116,622116,ff,ACC._SET_TO_LEGAL_SPEED_COUNTER,
+,7dd,454,472,1,0,0,,222116,622116,ff,ACC._STANDSTILL_COUNTER,
+,7dd,473,488,1,0,0,,222116,622116,ff,ACC._BRAKING_FAILURE_COUNTER,
+,7dd,489,504,1,0,0,,222116,622116,ff,ACC._PWT_FAILURE_COUNTER,
+,7dd,505,520,1,0,0,,222116,622116,ff,ACC._STEERING_SWITCH_FAILURE_COUNTER,
+,7dd,521,536,1,0,0,,222116,622116,ff,ACC._STOP_LAMP_FAILURE_COUNTER,
+,7dd,537,552,1,0,0,,222116,622116,ff,ACC._CAN_FAILURE_COUNTER,
+,7dd,24,24,1,0,0,,222117,622117,ff,P_ACC_VHL_TYPE,0:Sweet400;1:Sweet110
+,7dd,24,24,1,0,0,,222118,622118,ff,P_SAIL_ENABLED,0:FALSE;1:TRUE
+,7dd,24,24,1,0,0,,222166,622166,ff,SBS_authentication.IP_reset_status_raised,0:Not confirmed;1:Confirmed
+,7dd,25,25,1,0,0,,222166,622166,ff,SBS_authentication.Failed_reading_of_external_flash,0:Not confirmed;1:Confirmed
+,7dd,26,26,1,0,0,,222166,622166,ff,SBS_authentication.1v8_out_of_threshold,0:Not confirmed;1:Confirmed
+,7dd,27,27,1,0,0,,222166,622166,ff,SBS_authentication.SBS size mismatch with expected size,0:Not confirmed;1:Confirmed
+,7dd,28,28,1,0,0,,222166,622166,ff,SBS_authentication.Confirmation_failure_occur_after6trials,0:Not confirmed;1:Confirmed
+,7dd,29,29,1,0,0,,222166,622166,ff,SBS_authentication.SBS _authentication_reserved,
+,7dd,30,31,1,0,0,,222166,622166,ff,SBS_authentication.EYEQ4_LOCK_FLAG,0:PASS;1:SBS authentication failure;2:EQ self authentication failure
+,7dd,24,31,1,0,0,,222401,622401,4ff,Snapshot.Ageing_Counter,
+,7dd,24,39,0.01,0,2,,222402,622402,4ff,Snapshot.Vehicle_Speed,
+,7dd,30,31,1,0,0,,222403,622403,4ff,Snapshot.Vehicle_Warning_State,0:No global  vehicle  Fault;1:SERV is ON (alert type R3);2:STOP is ON (alert type D3);3:SERV and STOP are ON (alert type R3& D3)
+,7dd,28,31,1,0,0,,222404,622404,4ff,Snapshot.Vehicle_Driving_Status,0:Sleeping;1:Not used_1;2:CutoffPending;3:AutoACC  - BatTempoLevel;4:Not used_2;5:IgnitionLevel;6:StartingInProgress;7:PowertrainRunning;8:AutoStart;9:EngineSystemStop;10:Not used_3;11:Not used_4;12:Not used_5;13:Not used_6;14:Not used_7;15:Unavailable
+,7dd,29,39,0.1,100,1,°/s,222405,622405,4ff,Snapshot.Yaw_Rate,
+,7dd,29,31,1,0,0,,222410,622410,4ff,Snapshot.GADE,"0:0b000 Sleep or Crank fault, Disable DiagMuxDTC;1:0b001 AutoACC fault, Disable DiagMuxDTC;2:0b010 ALL fault, Disable DiagMuxDTC;3:0b011 ALL fault, Enable DiagMuxDTC;4:0b100 FOTA switch fault, Disable DiagMuxDTC;5:0b101 Not used;6:0b110 Not used;7:0b111 Unavailable"
+,7dd,24,24,1,0,0,,222420,622420,4ff,DID_ InternalFailureSnapshot.o_sEH_PF_ID14_Fat_Err_23_raised,0:OK;1:NOK
+,7dd,25,25,1,0,0,,222420,622420,4ff,DID_ InternalFailureSnapshot.o_sEH_PF_ID14_Fat_Err_24_raised,0:OK;1:NOK
+,7dd,26,26,1,0,0,,222420,622420,4ff,DID_ InternalFailureSnapshot.o_sEH_PF_ID15_TR_1_raised,0:OK;1:NOK
+,7dd,27,27,1,0,0,,222420,622420,4ff,DID_ InternalFailureSnapshot.o_sEH_PF_ID28_1V0_H_raised,0:OK;1:NOK
+,7dd,28,28,1,0,0,,222420,622420,4ff,DID_ InternalFailureSnapshot.o_sEH_PF_ID29_1V0_L_raised,0:OK;1:NOK
+,7dd,29,29,1,0,0,,222420,622420,4ff,DID_ InternalFailureSnapshot.o_sEH_PF_ID30_1V0_MI_H_raised,0:OK;1:NOK
+,7dd,30,30,1,0,0,,222420,622420,4ff,DID_ InternalFailureSnapshot.o_sEH_PF_ID31_1V0_MI_L_raised,0:OK;1:NOK
+,7dd,31,31,1,0,0,,222420,622420,4ff,DID_ InternalFailureSnapshot.o_sEH_PF_ID32_1V0_PLL_H_raised,0:OK;1:NOK
+,7dd,32,32,1,0,0,,222420,622420,4ff,DID_ InternalFailureSnapshot.o_sEH_PF_ID33_1V0_PLL_L_raised,0:OK;1:NOK
+,7dd,33,33,1,0,0,,222420,622420,4ff,DID_ InternalFailureSnapshot.o_sEH_PF_ID34_1V1_H_raised,0:OK;1:NOK
+,7dd,34,34,1,0,0,,222420,622420,4ff,DID_ InternalFailureSnapshot.o_sEH_PF_ID35_1V1_L_raised,0:OK;1:NOK
+,7dd,35,35,1,0,0,,222420,622420,4ff,DID_ InternalFailureSnapshot.o_sEH_PF_ID36_1V25_H_raised,0:OK;1:NOK
+,7dd,36,36,1,0,0,,222420,622420,4ff,DID_ InternalFailureSnapshot.o_sEH_PF_ID37_1V25_L_raised,0:OK;1:NOK
+,7dd,37,37,1,0,0,,222420,622420,4ff,DID_ InternalFailureSnapshot.o_sEH_PF_ID38_1V8_RB_H_raised,0:OK;1:NOK
+,7dd,38,38,1,0,0,,222420,622420,4ff,DID_ InternalFailureSnapshot.o_sEH_PF_ID39_1V8_RB_L_raised,0:OK;1:NOK
+,7dd,39,39,1,0,0,,222420,622420,4ff,DID_ InternalFailureSnapshot.o_sEH_PF_ID40_1V8_H_raised,0:OK;1:NOK
+,7dd,40,40,1,0,0,,222420,622420,4ff,DID_ InternalFailureSnapshot.o_sEH_PF_ID41_1V8_L_raised,0:OK;1:NOK
+,7dd,41,41,1,0,0,,222420,622420,4ff,DID_ InternalFailureSnapshot.o_sEH_PF_ID42_3V3_IP_H_raised,0:OK;1:NOK
+,7dd,42,42,1,0,0,,222420,622420,4ff,DID_ InternalFailureSnapshot.o_sEH_PF_ID43_3V3_IP_L_raised,0:OK;1:NOK
+,7dd,43,43,1,0,0,,222420,622420,4ff,DID_ InternalFailureSnapshot.o_sEH_PF_ID46_5V0_H_raised,0:OK;1:NOK
+,7dd,44,44,1,0,0,,222420,622420,4ff,DID_ InternalFailureSnapshot.o_sEH_PF_ID47_5V0_L_raised,0:OK;1:NOK
+,7dd,45,45,1,0,0,,222420,622420,4ff,DID_ InternalFailureSnapshot.o_sEH_PF_3V3_IP_RB_H_raised,0:OK;1:NOK
+,7dd,46,46,1,0,0,,222420,622420,4ff,DID_ InternalFailureSnapshot.o_sEH_PF_3V3_IP_RB_L_raised,0:OK;1:NOK
+,7dd,47,47,1,0,0,,222420,622420,4ff,DID_ InternalFailureSnapshot.o_sEH_PF_1V5_RB_H_raised,0:OK;1:NOK
+,7dd,48,48,1,0,0,,222420,622420,4ff,DID_ InternalFailureSnapshot.o_sEH_PF_1V5_RB_L_raised,0:OK;1:NOK
+,7dd,49,49,1,0,0,,222420,622420,4ff,DID_ InternalFailureSnapshot.o_sEH_PF_3V3_H_raised,0:OK;1:NOK
+,7dd,50,50,1,0,0,,222420,622420,4ff,DID_ InternalFailureSnapshot.o_sEH_PF_3V3_L_raised,0:OK;1:NOK
+,7dd,51,51,1,0,0,,222420,622420,4ff,DID_ InternalFailureSnapshot.o_sEH_PF_1V8_DDR_H_raised,0:OK;1:NOK
+,7dd,52,52,1,0,0,,222420,622420,4ff,DID_ InternalFailureSnapshot.o_sEH_PF_1V8_DDR_L_raised,0:OK;1:NOK
+,7dd,53,53,1,0,0,,222420,622420,4ff,DID_ InternalFailureSnapshot.o_sEH_PF_ID66_L_TEM_raised,0:OK;1:NOK
+,7dd,54,54,1,0,0,,222420,622420,4ff,DID_ InternalFailureSnapshot.o_sEH_PF_ID84_HwRev_raised,0:OK;1:NOK
+,7dd,55,55,1,0,0,,222420,622420,4ff,DID_ InternalFailureSnapshot.o_sEH_PF_ID85_1V8_MIPI_H_raised,0:OK;1:NOK
+,7dd,56,56,1,0,0,,222420,622420,4ff,DID_ InternalFailureSnapshot.o_sEH_PF_ID86_1V8_MIPI_L_raised,0:OK;1:NOK
+,7dd,57,57,1,0,0,,222420,622420,4ff,DID_ InternalFailureSnapshot.o_sEH_PF_ID12_Rx_raised,0:OK;1:NOK
+,7dd,58,58,1,0,0,,222420,622420,4ff,DID_ InternalFailureSnapshot.o_sEH_PF_ID12_Rx_CRC_raised,0:OK;1:NOK
+,7dd,59,59,1,0,0,,222420,622420,4ff,DID_ InternalFailureSnapshot.o_sEH_PF_ID12_MCU_EQ_Rx_AC_raise,0:OK;1:NOK
+,7dd,60,60,1,0,0,,222420,622420,4ff,DID_ InternalFailureSnapshot.o_sEH_PF_ID13_CR_raised,0:OK;1:NOK
+,7dd,61,61,1,0,0,,222420,622420,4ff,DID_ InternalFailureSnapshot.o_sEH_PF_ID14_Fat_Err_10_raised,0:OK;1:NOK
+,7dd,62,62,1,0,0,,222420,622420,4ff,DID_ InternalFailureSnapshot.o_sEH_PF_ID14_Fat_Err_11_raised,0:OK;1:NOK
+,7dd,63,63,1,0,0,,222420,622420,4ff,DID_ InternalFailureSnapshot.o_sEH_PF_ID14_Fat_Err_20_raised,0:OK;1:NOK
+,7dd,64,64,1,0,0,,222420,622420,4ff,DID_ InternalFailureSnapshot.o_sEH_PF_ID14_Fat_Err_21_raised,0:OK;1:NOK
+,7dd,65,65,1,0,0,,222420,622420,4ff,DID_ InternalFailureSnapshot.o_sEH_PF_ID14_Fat_Err_22_raised,0:OK;1:NOK
+,7dd,66,66,1,0,0,,222420,622420,4ff,DID_ InternalFailureSnapshot.o_sEH_PF_ID14_Fat_Err_30_raised,0:OK;1:NOK
+,7dd,67,67,1,0,0,,222420,622420,4ff,DID_ InternalFailureSnapshot.o_sEH_PF_ID14_Fat_Err_40_raised,0:OK;1:NOK
+,7dd,68,68,1,0,0,,222420,622420,4ff,DID_ InternalFailureSnapshot.o_sEH_PF_ID14_Fat_Err_41_raised,0:OK;1:NOK
+,7dd,69,69,1,0,0,,222420,622420,4ff,DID_ InternalFailureSnapshot.o_sEH_PF_ID14_Fat_Err_50_raised,0:OK;1:NOK
+,7dd,70,70,1,0,0,,222420,622420,4ff,DID_ InternalFailureSnapshot.o_sEH_PF_ID14_Fat_Err_51_raised,0:OK;1:NOK
+,7dd,71,71,1,0,0,,222420,622420,4ff,DID_ InternalFailureSnapshot.o_sEH_PF_ID14_Fat_Err_52_raised,0:OK;1:NOK
+,7dd,72,72,1,0,0,,222420,622420,4ff,DID_ InternalFailureSnapshot.o_sEH_PF_ID14_Fat_Err_53_raised,0:OK;1:NOK
+,7dd,73,73,1,0,0,,222420,622420,4ff,DID_ InternalFailureSnapshot.o_sEH_PF_ID14_Fat_Err_70_raised,0:OK;1:NOK
+,7dd,74,74,1,0,0,,222420,622420,4ff,DID_ InternalFailureSnapshot.o_sEH_PF_ID14_Fat_Err_80_raised,0:OK;1:NOK
+,7dd,75,75,1,0,0,,222420,622420,4ff,DID_ InternalFailureSnapshot.o_sEH_PF_ID14_Fat_Err_81_raised,0:OK;1:NOK
+,7dd,76,76,1,0,0,,222420,622420,4ff,DID_ InternalFailureSnapshot.o_sEH_PF_ID14_Fat_Err_82_raised,0:OK;1:NOK
+,7dd,77,77,1,0,0,,222420,622420,4ff,DID_ InternalFailureSnapshot.o_sEH_PF_ID14_Fat_Err_83_raised,0:OK;1:NOK
+,7dd,78,78,1,0,0,,222420,622420,4ff,DID_ InternalFailureSnapshot.o_sEH_PF_ID14_Fat_Err_90_raised,0:OK;1:NOK
+,7dd,79,79,1,0,0,,222420,622420,4ff,DID_ InternalFailureSnapshot.o_sEH_PF_ID14_Fat_Err_127_raised,0:OK;1:NOK
+,7dd,80,80,1,0,0,,222420,622420,4ff,DID_ InternalFailureSnapshot.o_sEH_PF_ID14_Fat_Err_129_raised,0:OK;1:NOK
+,7dd,81,81,1,0,0,,222420,622420,4ff,DID_ InternalFailureSnapshot.o_sEH_PF_ID14_Fat_Err_140_raised,0:OK;1:NOK
+,7dd,82,82,1,0,0,,222420,622420,4ff,DID_ InternalFailureSnapshot.o_sEH_PF_ID15_TR_3_raised,0:OK;1:NOK
+,7dd,83,83,1,0,0,,222420,622420,4ff,DID_ InternalFailureSnapshot.o_sEH_PF_ID15_TR_4_raised,0:OK;1:NOK
+,7dd,84,84,1,0,0,,222420,622420,4ff,DID_ InternalFailureSnapshot.o_sEH_PF_ID15_TR_6_raised,0:OK;1:NOK
+,7dd,85,85,1,0,0,,222420,622420,4ff,DID_ InternalFailureSnapshot.o_sEH_PF_ID15_TR_7_raised,0:OK;1:NOK
+,7dd,86,86,1,0,0,,222420,622420,4ff,DID_ InternalFailureSnapshot.o_sEH_PF_ID15_TR_8_raised,0:OK;1:NOK
+,7dd,87,87,1,0,0,,222420,622420,4ff,DID_ InternalFailureSnapshot.o_sEH_PF_ID15_TR_9_raised,0:OK;1:NOK
+,7dd,88,88,1,0,0,,222420,622420,4ff,DID_ InternalFailureSnapshot.o_sEH_PF_ID15_TR_10_raised,0:OK;1:NOK
+,7dd,89,89,1,0,0,,222420,622420,4ff,DID_ InternalFailureSnapshot.o_sEH_PF_ID16_GPIO_BIST_raised,0:OK;1:NOK
+,7dd,90,90,1,0,0,,222420,622420,4ff,DID_ InternalFailureSnapshot.o_sEH_PF_ID17_Init_Res_Rsd_raise,0:OK;1:NOK
+,7dd,91,91,1,0,0,,222420,622420,4ff,DID_ InternalFailureSnapshot.o_sEH_PF_ID18_EQ_Init_TO_raised,0:OK;1:NOK
+,7dd,92,92,1,0,0,,222420,622420,4ff,DID_ InternalFailureSnapshot.o_sEH_PF_ID19_EQ_App_TO_raised,0:OK;1:NOK
+,7dd,93,93,1,0,0,,222420,622420,4ff,DID_ InternalFailureSnapshot.o_sEH_PF_ID20_SDMx_T1_raised,0:OK;1:NOK
+,7dd,94,94,1,0,0,,222420,622420,4ff,DID_ InternalFailureSnapshot.o_sEH_PF_ID21_SDMx_T2_raised,0:OK;1:NOK
+,7dd,95,95,1,0,0,,222420,622420,4ff,DID_ InternalFailureSnapshot.o_sEH_PF_ID22_SDMx_T3_raised,0:OK;1:NOK
+,7dd,96,96,1,0,0,,222420,622420,4ff,DID_ InternalFailureSnapshot.o_sEH_PF_ID24_SDMx_T5_raised,0:OK;1:NOK
+,7dd,97,97,1,0,0,,222420,622420,4ff,DID_ InternalFailureSnapshot.o_sEH_PF_SDMx_T6_raised,0:OK;1:NOK
+,7dd,98,98,1,0,0,,222420,622420,4ff,DID_ InternalFailureSnapshot.o_sEH_PF_SDMx_T7_raised,0:OK;1:NOK
+,7dd,99,99,1,0,0,,222420,622420,4ff,DID_ InternalFailureSnapshot.o_sEH_PF_SDMx_T8_raised,0:OK;1:NOK
+,7dd,100,100,1,0,0,,222420,622420,4ff,DID_ InternalFailureSnapshot.o_sEH_PF_ID25_EQ_EO_raised,0:OK;1:NOK
+,7dd,101,101,1,0,0,,222420,622420,4ff,DID_ InternalFailureSnapshot.o_sEH_PF_ID27_Core_Dump_raised,0:OK;1:NOK
+,7dd,102,102,1,0,0,,222420,622420,4ff,DID_ InternalFailureSnapshot.o_sEH_PF_ID72_EQSW_Comp_raised,0:OK;1:NOK
+,7dd,103,103,1,0,0,,222420,622420,4ff,DID_ InternalFailureSnapshot.o_sEH_PF_ID64_FC_High_TEM_raised,0:OK;1:NOK
+,7dd,104,104,1,0,0,,222420,622420,4ff,DID_ InternalFailureSnapshot.o_sEH_PF_ID_65_H_TEMP_raised,0:OK;1:NOK
+,7dd,24,31,1,0,0,,222421,622421,4ff,o_sEH_SnapshotMisalignmentDtc,
+,7dd,24,31,1,0,0,,222422,622422,4ff,o_sEH_SnapshotNotAlignedDtc,
+,7dd,24,24,1,0,0,,222423,622423,4ff,Snapshot_BCM.BCM_A111_Reserved1,0:OK;1:NOK
+,7dd,25,25,1,0,0,,222423,622423,4ff,Snapshot_BCM.BCM_A111_Reserved2,0:OK;1:NOK
+,7dd,26,26,1,0,0,,222423,622423,4ff,Snapshot_BCM.BCM_A111_Reserved3,0:OK;1:NOK
+,7dd,27,27,1,0,0,,222423,622423,4ff,Snapshot_BCM.BCM_A111_RearRightDoorState_Error,0:OK;1:NOK
+,7dd,28,28,1,0,0,,222423,622423,4ff,Snapshot_BCM.BCM_A111_DriverDoorState_Error,0:OK;1:NOK
+,7dd,29,29,1,0,0,,222423,622423,4ff,Snapshot_BCM.BCM_A111_RearLeftDoorState_Error,0:OK;1:NOK
+,7dd,30,30,1,0,0,,222423,622423,4ff,Snapshot_BCM.BCM_A111_PassengerDoorState_Error,0:OK;1:NOK
+,7dd,31,31,1,0,0,,222423,622423,4ff,Snapshot_BCM.BCM_A113_CRC,0:OK;1:NOK
+,7dd,32,32,1,0,0,,222423,622423,4ff,Snapshot_BCM.BCM_A113_Clock,0:OK;1:NOK
+,7dd,33,33,1,0,0,,222423,622423,4ff,Snapshot_BCM.BCM_A113_DriverSafetyBeltBuckleState_Error,0:OK;1:NOK
+,7dd,34,34,1,0,0,,222423,622423,4ff,Snapshot_BCM.BCM_A113_VehicleStates,0:OK;1:NOK
+,7dd,35,35,1,0,0,,222423,622423,4ff,Snapshot_BCM.BCM_A113_ClutchSwitchMinimumTravel,0:OK;1:NOK
+,7dd,36,36,1,0,0,,222423,622423,4ff,Snapshot_BCM.BCM_A113_DeliveryModeInformation_v2,0:OK;1:NOK
+,7dd,37,37,1,0,0,,222423,622423,4ff,Snapshot_BCM.BCM_A113_BrakeInfoStatus,0:OK;1:NOK
+,7dd,38,38,1,0,0,,222423,622423,4ff,Snapshot_BCM.BCM_A113_GADE_v2,0:OK;1:NOK
+,7dd,39,39,1,0,0,,222423,622423,4ff,Snapshot_BCM.BCM_A113_FlashingIndicatorStatus,0:OK;1:NOK
+,7dd,40,40,1,0,0,,222423,622423,4ff,Snapshot_BCM.BCM_A113_FlashingIndicatorCommandPosition,0:OK;1:NOK
+,7dd,41,41,1,0,0,,222423,622423,4ff,Snapshot_BCM.BCM_A113_FrontWipingRequest,0:OK;1:NOK
+,7dd,42,42,1,0,0,,222423,622423,4ff,Snapshot_BCM.BCM_A113_FrontWipingStatus,0:OK;1:NOK
+,7dd,43,43,1,0,0,,222423,622423,4ff,Snapshot_BCM.BCM_A113_StopLampDiagnosis_Error,0:OK;1:NOK
+,7dd,44,44,1,0,0,,222423,622423,4ff,Snapshot_BCM.BCM_A113_MAC_588_Error,0:OK;1:NOK
+,7dd,45,45,1,0,0,,222423,622423,4ff,Snapshot_BCM.BCM_A113_ClutchSwitchMaximumTravel_Error,0:OK;1:NOK
+,7dd,46,46,1,0,0,,222423,622423,4ff,Snapshot_BCM.BCM_A111_Reserved4,0:OK;1:NOK
+,7dd,47,47,1,0,0,,222423,622423,4ff,Snapshot_BCM.BCM_A111_Reserved5,0:OK;1:NOK
+,7dd,48,48,1,0,0,,222423,622423,4ff,Snapshot_BCM.BCM_A111_Reserved6,0:OK;1:NOK
+,7dd,49,49,1,0,0,,222423,622423,4ff,Snapshot_BCM.BCM_A111_Reserved7,0:OK;1:NOK
+,7dd,50,50,1,0,0,,222423,622423,4ff,Snapshot_BCM.BCM_A111_TailGateStatus_Error,0:OK;1:NOK
+,7dd,24,24,1,0,0,,222425,622425,4ff,Snapshot_VDC.BrakeWheelTorqueEstimation_Error,0:OK;1:NOK
+,7dd,25,25,1,0,0,,222425,622425,4ff,Snapshot_VDC.MinWheelTorqueForRelease_Error,0:OK;1:NOK
+,7dd,26,26,1,0,0,,222425,622425,4ff,Snapshot_VDC.BrakeVacuumStatus_Error,0:OK;1:NOK
+,7dd,27,27,1,0,0,,222425,622425,4ff,Snapshot_VDC.VehicleSpeedSign_Error,0:OK;1:NOK
+,7dd,28,28,1,0,0,,222425,622425,4ff,Snapshot_VDC.HDC_Status_Error,0:OK;1:NOK
+,7dd,29,29,1,0,0,,222425,622425,4ff,Snapshot_VDC.MAC_455_Error,0:OK;1:NOK
+,7dd,30,30,1,0,0,,222425,622425,4ff,Snapshot_VDC.DistanceTotalizer_Error,0:OK;1:NOK
+,7dd,31,31,1,0,0,,222425,622425,4ff,Snapshot_VDC.CRC_VDC_A3_Error,0:OK;1:NOK
+,7dd,32,32,1,0,0,,222425,622425,4ff,Snapshot_VDC.Clock_VDC_A3_Error,0:OK;1:NOK
+,7dd,33,33,1,0,0,,222425,622425,4ff,Snapshot_VDC.WheelSpeedRL_Error,0:OK;1:NOK
+,7dd,34,34,1,0,0,,222425,622425,4ff,Snapshot_VDC.WheelSpeedRR_Error,0:OK;1:NOK
+,7dd,35,35,1,0,0,,222425,622425,4ff,Snapshot_VDC.WheelTopFL_Error,0:OK;1:NOK
+,7dd,36,36,1,0,0,,222425,622425,4ff,Snapshot_VDC.WheelTopFR_Error,0:OK;1:NOK
+,7dd,37,37,1,0,0,,222425,622425,4ff,Snapshot_VDC.WheelTopRL_Error,0:OK;1:NOK
+,7dd,38,38,1,0,0,,222425,622425,4ff,Snapshot_VDC.WheelTopRR_Error,0:OK;1:NOK
+,7dd,39,39,1,0,0,,222425,622425,4ff,Snapshot_VDC.WheelDirectionRL_Error,0:OK;1:NOK
+,7dd,40,40,1,0,0,,222425,622425,4ff,Snapshot_VDC.WheelDirectionRR_Error,0:OK;1:NOK
+,7dd,41,41,1,0,0,,222425,622425,4ff,Snapshot_VDC.Clock_VDC_A4_Error,0:OK;1:NOK
+,7dd,42,42,1,0,0,,222425,622425,4ff,Snapshot_VDC.CRC_VDC_A4_Error,0:OK;1:NOK
+,7dd,43,43,1,0,0,,222425,622425,4ff,Snapshot_VDC.WheelSpeedFR_Error,0:OK;1:NOK
+,7dd,44,44,1,0,0,,222425,622425,4ff,Snapshot_VDC.WheelSpeedFL_Error,0:OK;1:NOK
+,7dd,45,45,1,0,0,,222425,622425,4ff,Snapshot_VDC.VehicleSpeed_Error,0:OK;1:NOK
+,7dd,46,46,1,0,0,,222425,622425,4ff,Snapshot_VDC.VehicleSpeedClock_Error,0:OK;1:NOK
+,7dd,47,47,1,0,0,,222425,622425,4ff,Snapshot_VDC.VehicleSpeedCRC_Error,0:OK;1:NOK
+,7dd,48,48,1,0,0,,222425,622425,4ff,Snapshot_VDC.VDC_StandStillStatus_Error,0:OK;1:NOK
+,7dd,49,49,1,0,0,,222425,622425,4ff,Snapshot_VDC.MAC_226_Error,0:OK;1:NOK
+,7dd,50,50,1,0,0,,222425,622425,4ff,Snapshot_VDC.CRC_VDC_A10_Error,0:OK;1:NOK
+,7dd,51,51,1,0,0,,222425,622425,4ff,Snapshot_VDC.Clock_VDC_A10_Error,0:OK;1:NOK
+,7dd,52,52,1,0,0,,222425,622425,4ff,Snapshot_VDC.AEB_BrakingPerformanceStatus_Error,0:OK;1:NOK
+,7dd,53,53,1,0,0,,222425,622425,4ff,Snapshot_VDC.BrakePedalPressedByDriver_Error,0:OK;1:NOK
+,7dd,54,54,1,0,0,,222425,622425,4ff,Snapshot_VDC.LongitudinalAccelCorrected_Error,0:OK;1:NOK
+,7dd,55,55,1,0,0,,222425,622425,4ff,Snapshot_VDC.LongitudinalAccelRaw_Error,0:OK;1:NOK
+,7dd,56,56,1,0,0,,222425,622425,4ff,Snapshot_VDC.TransversalAccelCorrected_Error,0:OK;1:NOK
+,7dd,57,57,1,0,0,,222425,622425,4ff,Snapshot_VDC.TransversalAccelRaw_Error,0:OK;1:NOK
+,7dd,58,58,1,0,0,,222425,622425,4ff,Snapshot_VDC.CRC_VDC_A6_Error,0:OK;1:NOK
+,7dd,59,59,1,0,0,,222425,622425,4ff,Snapshot_VDC.Clock_VDC_A6_Error,0:OK;1:NOK
+,7dd,60,60,1,0,0,,222425,622425,4ff,Snapshot_VDC.CRC_VDC_A5_Error,0:OK;1:NOK
+,7dd,61,61,1,0,0,,222425,622425,4ff,Snapshot_VDC.Clock_VDC_A5_Error,0:OK;1:NOK
+,7dd,62,62,1,0,0,,222425,622425,4ff,Snapshot_VDC.YawRateCorrected_Error,0:OK;1:NOK
+,7dd,63,63,1,0,0,,222425,622425,4ff,Snapshot_VDC.BrakingPressure_Error,0:OK;1:NOK
+,7dd,64,64,1,0,0,,222425,622425,4ff,Snapshot_VDC.SteerRackPinionAngleCorrect_Error,0:OK;1:NOK
+,7dd,65,65,1,0,0,,222425,622425,4ff,Snapshot_VDC.YawRateRaw_Error,0:OK;1:NOK
+,7dd,66,66,1,0,0,,222425,622425,4ff,Snapshot_VDC.MAC_1AB_Error,0:OK;1:NOK
+,7dd,24,24,1,0,0,,222426,622426,4ff,Snapshot_METER.FCW_SensibilityRequest_Error,0:OK;1:NOK
+,7dd,25,25,1,0,0,,222426,622426,4ff,Snapshot_METER.OffsetValue_Request_Error,0:OK;1:NOK
+,7dd,26,26,1,0,0,,222426,622426,4ff,Snapshot_METER.Clock_METER_A104_Error,0:OK;1:NOK
+,7dd,27,27,1,0,0,,222426,622426,4ff,Snapshot_METER.CRC_METER_A104_Error,0:OK;1:NOK
+,7dd,28,28,1,0,0,,222426,622426,4ff,Snapshot_METER.DayNightForBacklights_Error,0:OK;1:NOK
+,7dd,29,29,1,0,0,,222426,622426,4ff,Snapshot_METER.ParkingBrakeStatus_Error,0:OK;1:NOK
+,7dd,30,30,1,0,0,,222426,622426,4ff,Snapshot_METER.ExternalTemperature_Error,0:OK;1:NOK
+,7dd,31,31,1,0,0,,222426,622426,4ff,Snapshot_METER.MAC_451_Error,0:OK;1:NOK
+,7dd,32,32,1,0,0,,222426,622426,4ff,Snapshot_METER.AEB_FCWactivationRequest_Error,0:OK;1:NOK
+,7dd,28,28,1,0,0,,222428,622428,4ff,Snapshot_IVI.MM_NAV_CARTO_R1_FD_Error,0:OK;1:NOK
+,7dd,29,29,1,0,0,,222428,622428,4ff,Snapshot_IVI.ADAS_Shield_Request_Error,0:OK;1:NOK
+,7dd,30,30,1,0,0,,222428,622428,4ff,Snapshot_IVI.AEB_FCWactivationRequest2_Error,0:OK;1:NOK
+,7dd,31,31,1,0,0,,222428,622428,4ff,Snapshot_IVI.FCW_SensibilityRequest2_Error,0:OK;1:NOK
+,7dd,24,24,1,0,0,,22242A,62242A,4ff,Snapshot_EMC.VehicleSpeedDisplayedinkmh_Error,0:OK;1:NOK
+,7dd,25,25,1,0,0,,22242A,62242A,4ff,Snapshot_EMC.VehicleSpeedDisplayedinmph_Error,0:OK;1:NOK
+,7dd,26,26,1,0,0,,22242A,62242A,4ff,Snapshot_EMC.ADAS_MT_GearShiftInProgress_Error,0:OK;1:NOK
+,7dd,27,27,1,0,0,,22242A,62242A,4ff,Snapshot_EMC.CRC_ECM_A110_Error,0:OK;1:NOK
+,7dd,28,28,1,0,0,,22242A,62242A,4ff,Snapshot_EMC.Clock_ECM_A110_Error,0:OK;1:NOK
+,7dd,29,29,1,0,0,,22242A,62242A,4ff,Snapshot_EMC.RawSensor_Error,0:OK;1:NOK
+,7dd,30,30,1,0,0,,22242A,62242A,4ff,Snapshot_EMC.ECM_EstimatedPWTWheelTorque_Error,0:OK;1:NOK
+,7dd,31,31,1,0,0,,22242A,62242A,4ff,Snapshot_EMC.EngineRPM_Error,0:OK;1:NOK
+,7dd,32,32,1,0,0,,22242A,62242A,4ff,Snapshot_EMC.MAC_18C_Error,0:OK;1:NOK
+,7dd,33,33,1,0,0,,22242A,62242A,4ff,Snapshot_EMC.CRC_ECM_A108_Error,0:OK;1:NOK
+,7dd,34,34,1,0,0,,22242A,62242A,4ff,Snapshot_EMC.Clock_ECM_A108_Error,0:OK;1:NOK
+,7dd,35,35,1,0,0,,22242A,62242A,4ff,Snapshot_EMC.PedalError_Error,0:OK;1:NOK
+,7dd,36,36,1,0,0,,22242A,62242A,4ff,Snapshot_EMC.SteeringSwitchStatus_Error,0:OK;1:NOK
+,7dd,37,37,1,0,0,,22242A,62242A,4ff,Snapshot_EMC.MAC_45F_Error,0:OK;1:NOK
+,7dd,38,38,1,0,0,,22242A,62242A,4ff,Snapshot_EMC.DriverWheelTorqueRequest_Error,0:OK;1:NOK
+,7dd,39,39,1,0,0,,22242A,62242A,4ff,Snapshot_EMC.MaxInstantPowerTrainWheelTorque_Error,0:OK;1:NOK
+,7dd,40,40,1,0,0,,22242A,62242A,4ff,Snapshot_EMC.MaxPowerTrainWheelTorque_Error,0:OK;1:NOK
+,7dd,41,41,1,0,0,,22242A,62242A,4ff,Snapshot_EMC.MinPowerTrainWheelTorque_Error,0:OK;1:NOK
+,7dd,42,42,1,0,0,,22242A,62242A,4ff,Snapshot_EMC.Maintenance_Mode_Status_Error,0:OK;1:NOK
+,7dd,43,43,1,0,0,,22242A,62242A,4ff,Snapshot_EMC.ACC_SailingStatus_Error,0:OK;1:NOK
+,7dd,44,44,1,0,0,,22242A,62242A,4ff,Snapshot_EMC.SteeringSwitchStatus_v2_Error,0:OK;1:NOK
+,7dd,45,45,1,0,0,,22242A,62242A,4ff,Snapshot_EMC.CCSL_CurrentRegulationSpeed_Error,0:OK;1:NOK
+,7dd,46,46,1,0,0,,22242A,62242A,4ff,Snapshot_EMC.PowerTrainSetPoint_Error,0:OK;1:NOK
+,7dd,47,47,1,0,0,,22242A,62242A,4ff,Snapshot_EMC.StopAutoPhase_Error,0:OK;1:NOK
+,7dd,29,29,1,0,0,,22242B,62242B,4ff,Snapshot_FWS.175_4WS_AnglePosition,0:OK;1:NOK
+,7dd,30,30,1,0,0,,22242B,62242B,4ff,Snapshot_FWS.175_Clock,0:OK;1:NOK
+,7dd,31,31,1,0,0,,22242B,62242B,4ff,Snapshot_FWS.175_CRC,0:OK;1:NOK
+,7dd,24,24,1,0,0,,22242C,62242C,4ff,Snapshot_ATCU.CRC_ATCU_A108_Error,0:OK;1:NOK
+,7dd,25,25,1,0,0,,22242C,62242C,4ff,Snapshot_ATCU.Clock_ATCU_A108_Error,0:OK;1:NOK
+,7dd,26,26,1,0,0,,22242C,62242C,4ff,Snapshot_ATCU.GearLeverPosition_v2_Error,0:OK;1:NOK
+,7dd,27,27,1,0,0,,22242C,62242C,4ff,Snapshot_ATCU.MAC_12F_Error,0:OK;1:NOK
+,7dd,28,28,1,0,0,,22242C,62242C,4ff,Snapshot_ATCU.CRC_ATCU_A110_Error,0:OK;1:NOK
+,7dd,29,29,1,0,0,,22242C,62242C,4ff,Snapshot_ATCU.Clock_ATCU_A110_Error,0:OK;1:NOK
+,7dd,30,30,1,0,0,,22242C,62242C,4ff,Snapshot_ATCU.TransmRangeEngaged_Current_Error,0:OK;1:NOK
+,7dd,31,31,1,0,0,,22242C,62242C,4ff,Snapshot_ATCU.TransmRangeEngaged_Target_Error,0:OK;1:NOK
+,7dd,32,32,1,0,0,,22242C,62242C,4ff,Snapshot_ATCU.MAC_44C_Error,0:OK;1:NOK
+,7dd,31,31,1,0,0,,22242D,62242D,4ff,Snapshot_SWA.0A8_SteeringWheelRotationSpeed,0:OK;1:NOK
+,7dd,24,24,1,0,0,,22242E,62242E,4ff,Snapshot_USM.453_CRC_USM_A101,0:OK;1:NOK
+,7dd,25,25,1,0,0,,22242E,62242E,4ff,Snapshot_USM.453_Clock_USM_A101,0:OK;1:NOK
+,7dd,26,26,1,0,0,,22242E,62242E,4ff,Snapshot_USM.453_RearGearEngaged,0:OK;1:NOK
+,7dd,27,27,1,0,0,,22242E,62242E,4ff,Snapshot_USM.453_NeutralContact,0:OK;1:NOK
+,7dd,28,28,1,0,0,,22242E,62242E,4ff,Snapshot_USM.453_MAC_453_Error,0:OK;1:NOK
+,7dd,24,24,1,0,0,,22242F,62242F,4ff,Snapshot_ACU.020_PassengerPresenceState_Error,0:OK;1:NOK
+,7dd,25,25,1,0,0,,22242F,62242F,4ff,Snapshot_ACU.020_PassengerSafetyBeltBuckleState_Error,0:OK;1:NOK
+,7dd,26,26,1,0,0,,22242F,62242F,4ff,Snapshot_ACU.020_AirbagCrashOrder_v3_Error,0:OK;1:NOK
+,7dd,27,27,1,0,0,,22242F,62242F,4ff,Snapshot_ACU.020_MAC_020_Error,0:OK;1:NOK
+,7dd,24,31,1,0,0,,222550,622550,ff,Dt_ADSP_err_did_info_dtc0_SYS_CFG,
+,7dd,24,31,1,0,0,,222551,622551,ff,Dt_ADSP_err_did_info_dtc1_VAR_CFG,
+,7dd,24,31,1,0,0,,222552,622552,ff,Dt_ADSP_err_did_info_dtc2_NVM,
+,7dd,24,31,1,0,0,,222553,622553,ff,Dt_ADSP_err_did_info_dtc3_E2E_CFG,
+,7dd,24,31,1,0,0,,222554,622554,ff,Dt_ADSP_err_did_info_dtc4_GEN_INPUT_DATA,
+,7dd,24,31,1,0,0,,222555,622555,ff,Dt_ADSP_err_did_info_dtc5_ME4_INPUT_DATA,
+,7dd,24,31,1,0,0,,222556,622556,ff,Dt_ADSP_err_did_info_dtc6_GEN_PLF,
+,7dd,24,31,1,0,0,,222557,622557,ff,Dt_ADSP_err_did_info_dtc7_GEN,
+,7dd,24,24,1,0,0,,223002,623002,ff,EDR.Enable,0:OFF;1:ON
+,7dd,24,25,1,0,0,,224008,624008,ff,TSR_OSP_config.Reserved,0:Not Present;1:TSR Mode on;2:OSP Mode on
+,7dd,26,26,1,0,0,,224008,624008,ff,TSR_OSP_config.EXTENDED_SIGN_EXT_TRAFFIC_SIGN,0:Extented Traffic Sign zone not active;1:Extented Traffic Sign zone active
+,7dd,27,27,1,0,0,,224008,624008,ff,TSR_OSP_config.EXTENDED_SIGN_COUNT_MODE,0:counter in time;1:counter in space
+,7dd,28,28,1,0,0,,224008,624008,ff,TSR_OSP_config.OSP_NAVSPEEDSELECTION,0:use of only verified speed limits;1:use of all speed_limits
+,7dd,29,44,1,0,0,,224008,624008,ff,TSR_OSP_config.EXTENDED_SIGN_COUNT_GIVEWAY,
+,7dd,45,56,1,0,0,s,224008,624008,ff,TSR_OSP_config.NATIONAL_SPEED_TYPE_COUNTER,
+,7dd,57,57,1,0,0,,224008,624008,ff,TSR_OSP_config.EXTERNALTEMPERATURE_STRATEGY,0:No External Temperature Filter;1:External Temperature Filter
+,7dd,58,58,1,0,0,,224008,624008,ff,TSR_OSP_config.TSR_TRAILER_STRATEGY,0:TrailerPresence No filter;1:TrailerPresence filter
+,7dd,59,59,1,0,0,,224008,624008,ff,TSR_OSP_config.NATIONAL_SPEED_START_ACTIVATION_STATUS,0:previous status;1:OSP ON
+,7dd,60,60,1,0,0,,224008,624008,ff,TSR_OSP_config.NATIONAL_SPEED_TYPE_COUNTER_MODE,0:timer in time;1:timer in distance
+,7dd,61,76,1,0,0,,224008,624008,ff,TSR_OSP_config.EXTENDED_SIGN_COUNT_NOENTRY,
+,7dd,77,77,1,0,0,,224008,624008,ff,TSR_OSP_config.SL_LINK,0:Not Present;1:Present
+,7dd,78,78,1,0,0,,224008,624008,ff,TSR_OSP_config.CC_Link,0:Not Present;1:Present
+,7dd,79,79,1,0,0,,224008,624008,ff,TSR_OSP_config.ACC_Link,0:Not Present;1:Present
+,7dd,80,91,1,0,0,,224008,624008,ff,TSR_OSP_config.NO_OVERTAKE_BEGIN_COUNT,
+,7dd,92,92,1,0,0,,224008,624008,ff,TSR_OSP_config.NO_OVERTAKE_BEGIN_MODE,0:second;1:meter
+,7dd,93,108,1,0,0,,224008,624008,ff,TSR_OSP_config.EXTENDED_SIGN_COUNT_NOOVERTAKE,
+,7dd,109,124,1,0,0,,224008,624008,ff,TSR_OSP_config.EXTENDED_SIGN_COUNT_ONEWAY,
+,7dd,125,140,1,0,0,,224008,624008,ff,TSR_OSP_config.EXTENDED_SIGN_COUNT_STOP,
+,7dd,141,141,1,0,0,,224008,624008,ff,TSR_OSP_config.PROHIB_WARN_PROHIBITORY_NO_OVERTAKING_SIGN,0:False;1:True
+,7dd,142,142,1,0,0,,224008,624008,ff,TSR_OSP_config.PROHIB_WARN_PROHIBITORY_NO_OVERTAKING_HEAVY_GOODS_SIGN,0:False;1:True
+,7dd,143,143,1,0,0,,224008,624008,ff,TSR_OSP_config.PROHIB_WARN_WARNING_SLIPPERY_ROAD_SIGN,0:False;1:True
+,7dd,144,144,1,0,0,,224008,624008,ff,TSR_OSP_config.PROHIB_WARN_WARNING_CURVE_LEFT_SIGN_,0:False;1:True
+,7dd,145,145,1,0,0,,224008,624008,ff,TSR_OSP_config.PROHIB_WARN_WARNING_CURVE_RIGHT_SIGN,0:False;1:True
+,7dd,146,146,1,0,0,,224008,624008,ff,TSR_OSP_config.PROHIB_WARN_WARNING_DOUBLE_CURVE_LEFT_SIGN,0:False;1:True
+,7dd,147,147,1,0,0,,224008,624008,ff,TSR_OSP_config.PROHIB_WARN_WARNING_DOUBLE_CURVE_RIGHT_SIGN,0:False;1:True
+,7dd,148,148,1,0,0,,224008,624008,ff,TSR_OSP_config.PROHIB_WARN_WARNING_CHILDREN_SIGN,0:False;1:True
+,7dd,149,149,1,0,0,,224008,624008,ff,TSR_OSP_config.PROHIB_WARN_WARNING_CROSSROADS_SIGN,0:False;1:True
+,7dd,150,150,1,0,0,,224008,624008,ff,TSR_OSP_config.PROHIB_WARN_WARNING_ROADWORKS_AHEAD_SIGN,0:False;1:True
+,7dd,151,151,1,0,0,,224008,624008,ff,TSR_OSP_config.PROHIB_WARN_WARNING_OTHER_DANGER_SIGN,0:False;1:True
+,7dd,152,152,1,0,0,,224008,624008,ff,TSR_OSP_config.PROHIB_WARN_PROHIBITORY_NO_ENTRY_SIGN_,0:False;1:True
+,7dd,153,153,1,0,0,,224008,624008,ff,TSR_OSP_config.PROHIB_WARN_PROHIBITORY_NO_TRAILERS_SIGN_,0:False;1:True
+,7dd,154,154,1,0,0,,224008,624008,ff,TSR_OSP_config.PROHIB_WARN_PROHIBITORY_CLOSED_ALL_VEHICLES_SIGN,0:False;1:True
+,7dd,155,155,1,0,0,,224008,624008,ff,TSR_OSP_config.PROHIB_WARN_PROHIBITORY_NO_MOTOR_VEHICLES_SIGN,0:False;1:True
+,7dd,156,156,1,0,0,,224008,624008,ff,TSR_OSP_config.PROHIB_WARN_PROHIBITORY_NO_CAR_SIGN,0:False;1:True
+,7dd,157,157,1,0,0,,224008,624008,ff,TSR_OSP_config.PROHIB_WARN_PROHIBITORY_NO_HEAVY_GOODS_SIGN,0:False;1:True
+,7dd,158,158,1,0,0,,224008,624008,ff,TSR_OSP_config.PROHIB_WARN_PROHIBITORY_NO_POLLUTANT_SIGN,0:False;1:True
+,7dd,159,159,1,0,0,,224008,624008,ff,TSR_OSP_config.PROHIB_WARN_PROHIBITORY_NO_DANGEROUS_SIGN,0:False;1:True
+,7dd,160,160,1,0,0,,224008,624008,ff,TSR_OSP_config.PROHIB_WARN_PROHIBITORY_NO_EXPLOSIVES_SIGN,0:False;1:True
+,7dd,161,161,1,0,0,,224008,624008,ff,TSR_OSP_config.PROHIB_WARN_PROHIBITORY_NO_BUSES_SIGN,0:False;1:True
+,7dd,162,162,1,0,0,,224008,624008,ff,TSR_OSP_config.PROHIB_WARN_PRIORITY_STOP_SIGN,0:False;1:True
+,7dd,163,163,1,0,0,,224008,624008,ff,TSR_OSP_config.PROHIB_WARN_WARNING_STOP_AHEAD_SIGN,0:False;1:True
+,7dd,164,164,1,0,0,,224008,624008,ff,TSR_OSP_config.PROHIB_WARN_PRIORITY_YIELD_SIGN,0:False;1:True
+,7dd,165,165,1,0,0,,224008,624008,ff,TSR_OSP_config.PROHIB_WARN_PRIORITY_YIELD_AHEAD_SIGN,0:False;1:True
+,7dd,166,166,1,0,0,,224008,624008,ff,TSR_OSP_config.PROHIB_WARN_SPECIAL_ONE_WAY_SIGN,0:False;1:True
+,7dd,167,167,1,0,0,,224008,624008,ff,TSR_OSP_config.PROHIB_WARN_WARNING_TRAFFIC_SIGNALS_AHEAD_SIGN,0:False;1:True
+,7dd,168,168,1,0,0,,224008,624008,ff,TSR_OSP_config.PROHIB_WARN_PROHIBITORY_NO_TURN_RED_SIGN,0:False;1:True
+,7dd,169,169,1,0,0,,224008,624008,ff,TSR_OSP_config.PROHIB_WARN_PROHIBITORY_NO_UTURN_SIGN,0:False;1:True
+,7dd,170,170,1,0,0,,224008,624008,ff,TSR_OSP_config.PROHIB_WARN_PROHIBITORY_NO_LEFT_TURN_SIGN,0:False;1:True
+,7dd,171,182,1,0,0,s,224008,624008,ff,TSR_OSP_config.PROHIB_WARN_EXTENDED_SIGN_COUNT,
+,7dd,189,189,1,0,0,,224008,624008,ff,TSR_OSP_config.TSRGeneric_STRATEGY,0:Generic sign No filter;1:Generic sign filter
+,7dd,24,28,1,0,0,°C,224009,624009,ff,TSR_OSP_calib.SNOW_MAX_TEMPERATURE,
+,7dd,29,29,1,0,0,s,224009,624009,ff,TSR_OSP_calib.max_period_intermittent,
+,7dd,37,37,1,0,0,s,224009,624009,ff,TSR_OSP_calib.maxcountwipers,
+,7dd,45,45,1,0,0,ms,224009,624009,ff,TSR_OSP_calib.rain_active_delay,
+,7dd,53,53,1,0,0,ms,224009,624009,ff,TSR_OSP_calib.rain_not_active_delay,
+,7dd,61,61,1,0,0,,224009,624009,ff,TSR_OSP_calib.rain_strategy_selection,0:external signal rain vehicle status;1:Internal Strategy based on external signal Front Wiping Status
+,7dd,62,66,1,0,0,km/h,224009,624009,ff,TSR_OSP_calib.RECORD_SPEED_THD,
+,7dd,67,67,1,0,0,s,224009,624009,ff,TSR_OSP_calib.Overspeed_detect_time,
+,7dd,75,75,1,0,0,km/h,224009,624009,ff,TSR_OSP_calib.Overspeed_tolerance_kmh,
+,7dd,83,83,1,0,0,mph,224009,624009,ff,TSR_OSP_calib.Overspeed_tolerance_mph,
+,7dd,91,91,1,0,0,s,224009,624009,ff,TSR_OSP_calib.Start_detect_rain,
+,7dd,99,99,1,0,0,s,224009,624009,ff,TSR_OSP_calib.Stop_detect_rain,
+,7dd,24,39,0.0004,0,2,°,224021,624021,1ff,Autofix.Aiming Roll dynamic,
+,7dd,40,55,0.0004,0,2,°,224021,624021,1ff,Autofix.Aiming Pitch dynamic,
+,7dd,56,71,0.0004,0,2,°,224021,624021,1ff,Autofix.Aiming Yaw dynamic,
+,7dd,72,87,1,0,0,px,224021,624021,1ff,Autofix.roll_delta_error,
+,7dd,88,103,1,0,0,px,224021,624021,1ff,Autofix.pitch_delta_error,
+,7dd,104,119,1,0,0,px,224021,624021,1ff,Autofix.yaw_delta_error,
+,7dd,120,120,1,0,0,,224021,624021,ff,Autofix._Returned_First_Value,0:No correction in last session;1:Correction done in last session
+,7dd,24,39,20,0,0,mm,224022,624022,ff,TAC2_Param.targets_separation_distance,
+,7dd,40,47,50,0,0,mm,224022,624022,ff,TAC2_Param.targets_distance_to_front_axle,
+,7dd,48,55,10,0,0,mm,224022,624022,ff,TAC2_Param.targets_upper_height,
+,7dd,56,63,10,0,0,mm,224022,624022,ff,TAC2_Param.targets_lower_height,
+,7dd,64,71,10,0,0,mm,224022,624022,ff,TAC2_Param.targets_size,
+,7dd,72,75,1,0,0,,224022,624022,ff,TAC2_Param.target_type,0:Dummy Target;1:Horizontal Rects w/ 2 SP;2:Round Targets w/ 1 SP;3:Vertical Rects w/4 SP;4:Rectangles w/ 1 SP;5:Three targets with two SPs: a
+,7dd,76,77,1,0,0,,224022,624022,ff,TAC2_Param.Alignment_Axe_Offset,0:Vehicle align between target;1:Vehicle align with right target;2:Vehicle align with left target
+,7dd,24,24,1,0,0,,224023,624023,ff,Diag_Dev.DiagActivationAutorization,
+,7dd,25,25,1,0,0,,224023,624023,ff,Diag_Dev.VhStateCondition,
+,7dd,24,39,1,0,0,m,224024,624024,ff,TIMER.OVER_130_SL_DISPLAY_MAX_DIST,
+,7dd,40,47,1,0,0,s,224024,624024,ff,TIMER.OVER_130_SL_MIN_TIME,
+,7dd,48,55,1,0,0,s,224024,624024,ff,TIMER.OVER_130_SL_EXT_TIME,
+,7dd,56,71,1,0,0,m,224024,624024,ff,TIMER.90_130_HW_SL_DISPLAY_MAX_DIST,
+,7dd,72,79,1,0,0,s,224024,624024,ff,TIMER.90_130_HW_SL_MIN_TIME,
+,7dd,80,87,1,0,0,s,224024,624024,ff,TIMER.90_130_HW_SL_EXT_TIME,
+,7dd,88,103,1,0,0,m,224024,624024,ff,TIMER.90_130_NOT_HW_SL_DISPLAY_MAX_DIST,
+,7dd,104,111,1,0,0,s,224024,624024,ff,TIMER.90_130_NOT_HW_SL_MIN_TIME,
+,7dd,112,119,1,0,0,s,224024,624024,ff,TIMER.90_130_NOT_HW_SL_EXT_TIME,
+,7dd,120,135,1,0,0,m,224024,624024,ff,TIMER.60_80_HW_SL_DISPLAY_MAX_DIST,
+,7dd,136,143,1,0,0,s,224024,624024,ff,TIMER.60_80_HW_SL_MIN_TIME,
+,7dd,144,151,1,0,0,s,224024,624024,ff,TIMER.60_80_HW_SL_EXT_TIME,
+,7dd,152,167,1,0,0,m,224024,624024,ff,TIMER.60_80_NOT_HW_SL_DISPLAY_MAX_DIST,
+,7dd,168,175,1,0,0,s,224024,624024,ff,TIMER.60_80_NOT_HW_SL_MIN_TIME,
+,7dd,176,183,1,0,0,s,224024,624024,ff,TIMER.60_80_NOT_HW_SL_EXT_TIME,
+,7dd,184,199,1,0,0,m,224024,624024,ff,TIMER.RESERVED,
+,7dd,200,215,1,0,0,m,224024,624024,ff,TIMER.10_50_HW_SL_DISPLAY_MAX_DIST,
+,7dd,216,223,1,0,0,s,224024,624024,ff,TIMER.10_50_HW_SL_MIN_TIME,
+,7dd,224,231,1,0,0,s,224024,624024,ff,TIMER.10_50_HW_SL_EXT_TIME,
+,7dd,232,247,1,0,0,m,224024,624024,ff,TIMER.10_50_NO_HW_SL_DISPLAY_MAX_DIST,
+,7dd,248,255,1,0,0,s,224024,624024,ff,TIMER.10_50_NOT_HW_SL_MIN_TIME,
+,7dd,256,263,1,0,0,s,224024,624024,ff,TIMER.10_50_NOT_HW_SL_EXT_TIME,
+,7dd,264,279,1,0,0,m,224024,624024,ff,TIMER.ENDOF_HW_SL_DISPLAY_MAX_DIST,
+,7dd,280,287,1,0,0,s,224024,624024,ff,TIMER.ENDOF_HW_SL_MIN_TIME,
+,7dd,288,295,1,0,0,s,224024,624024,ff,TIMER.ENDOF_HW_SL_EXT_TIME,
+,7dd,296,311,1,0,0,m,224024,624024,ff,TIMER.ENDOF_NOT_HW_SL_DISPLAY_MAX_DIST,
+,7dd,312,319,1,0,0,s,224024,624024,ff,TIMER.ENDOF_NOT_HW_SL_MIN_TIME,
+,7dd,320,327,1,0,0,s,224024,624024,ff,TIMER.ENDOF_NOT_HW_SL_EXT_TIME,
+,7dd,328,343,1,0,0,m,224024,624024,ff,TIMER.SCHOOL_ZONE_DIST,
+,7dd,344,359,1,0,0,s,224024,624024,ff,TIMER.SCHOOL_ZONE_TIME,
+,7dd,360,375,1,0,0,m,224024,624024,ff,TIMER.90_130_HW,
+,7dd,376,391,1,0,0,m,224024,624024,ff,TIMER.60_80_HW,
+,7dd,392,407,1,0,0,m,224024,624024,ff,TIMER.10_50_HW,
+,7dd,408,423,1,0,0,m,224024,624024,ff,TIMER.90_130_NOT_HW,
+,7dd,424,439,1,0,0,m,224024,624024,ff,TIMER.60_80_NOT_HW,
+,7dd,440,455,1,0,0,m,224024,624024,ff,TIMER.10_50_NOT_HW,
+,7dd,456,471,1,0,0,s,224024,624024,ff,TIMER.SL_WITH_SUPP,
+,7dd,472,487,1,0,0,m,224024,624024,ff,TIMER.TRAILER_90_130_HW_SL_MAX_DIST,
+,7dd,488,503,1,0,0,m,224024,624024,ff,TIMER.TRAILER_60_80_HW_SL_MAX_DIST,
+,7dd,504,519,1,0,0,m,224024,624024,ff,TIMER.TRAILER_10_50_HW_SL_MAX_DIST,
+,7dd,520,527,1,0,0,s,224024,624024,ff,TIMER.TRAILER_90_130_HW_SL_EXT_TIME,
+,7dd,528,535,1,0,0,s,224024,624024,ff,TIMER.TRAILER_60_80_HW_SL_EXT_TIME,
+,7dd,536,543,1,0,0,s,224024,624024,ff,TIMER.TRAILER_10_50_HW_SL_EXT_TIME,
+,7dd,544,551,1,0,0,s,224024,624024,ff,TIMER.TRAILER_90_130_HW_SL_MIN_TIME,
+,7dd,552,559,1,0,0,s,224024,624024,ff,TIMER.TRAILER_60_80_HW_SL_MIN_TIME,
+,7dd,560,567,1,0,0,s,224024,624024,ff,TIMER.TRAILER_10_50_HW_SL_MIN_TIME,
+,7dd,568,583,1,0,0,m,224024,624024,ff,TIMER.TRAILER_90_130_NOT_HW_SL_MAX_DIST,
+,7dd,584,599,1,0,0,m,224024,624024,ff,TIMER.TRAILER_60_80_NOT_HW_SL_MAX_DIST,
+,7dd,600,615,1,0,0,m,224024,624024,ff,TIMER.TRAILER_10_50_NOT_HW_SL_MAX_DIST,
+,7dd,616,623,1,0,0,s,224024,624024,ff,TIMER.TRAILER_90_130_NOT_HW_SL_EXT_TIME,
+,7dd,624,631,1,0,0,s,224024,624024,ff,TIMER.TRAILER_60_80_NOT_HW_SL_EXT_TIME,
+,7dd,632,639,1,0,0,s,224024,624024,ff,TIMER.TRAILER_10_50_NOT_HW_SL_EXT_TIME,
+,7dd,640,647,1,0,0,s,224024,624024,ff,TIMER.TRAILER_90_130_NOT_HW_SL_MIN_TIME,
+,7dd,648,655,1,0,0,s,224024,624024,ff,TIMER.TRAILER_60_80_NOT_HW_SL_MIN_TIME,
+,7dd,656,663,1,0,0,s,224024,624024,ff,TIMER.TRAILER_10_50_NOT_HW_SL_MIN_TIME,
+,7dd,664,679,1,0,0,m,224024,624024,ff,TIMER.ARROW_90_130_HW_SL_MAX_DIST,
+,7dd,680,695,1,0,0,m,224024,624024,ff,TIMER.ARROW_60_80_HW_SL_MAX_DIST,
+,7dd,696,711,1,0,0,m,224024,624024,ff,TIMER.ARROW_10_50_HW_SL_MAX_DIST,
+,7dd,712,719,1,0,0,s,224024,624024,ff,TIMER.ARROW_90_130_HW_SL_EXT_TIME,
+,7dd,720,727,1,0,0,s,224024,624024,ff,TIMER.ARROW_60_80_HW_SL_EXT_TIME,
+,7dd,728,735,1,0,0,s,224024,624024,ff,TIMER.ARROW_10_50_HW_SL_EXT_TIME,
+,7dd,736,743,1,0,0,s,224024,624024,ff,TIMER.ARROW_90_130_HW_SL_MIN_TIME,
+,7dd,744,751,1,0,0,s,224024,624024,ff,TIMER.ARROW_60_80_HW_SL_MIN_TIME,
+,7dd,752,759,1,0,0,s,224024,624024,ff,TIMER.ARROW_10_50_HW_SL_MIN_TIME,
+,7dd,760,775,1,0,0,m,224024,624024,ff,TIMER.ARROW_90_130_NOT_HW_SL_MAX_DIST,
+,7dd,776,791,1,0,0,m,224024,624024,ff,TIMER.ARROW_60_80_NOT_HW_SL_MAX_DIST,
+,7dd,792,807,1,0,0,m,224024,624024,ff,TIMER.ARROW_10_50_NOT_HW_SL_MAX_DIST,
+,7dd,808,815,1,0,0,s,224024,624024,ff,TIMER.ARROW_90_130_NOT_HW_SL_EXT_TIME,
+,7dd,816,823,1,0,0,s,224024,624024,ff,TIMER.ARROW_60_80_NOT_HW_SL_EXT_TIME,
+,7dd,824,831,1,0,0,s,224024,624024,ff,TIMER.ARROW_10_50_NOT_HW_SL_EXT_TIME,
+,7dd,832,839,1,0,0,s,224024,624024,ff,TIMER.ARROW_90_130_NOT_HW_SL_MIN_TIME,
+,7dd,840,847,1,0,0,s,224024,624024,ff,TIMER.ARROW_60_80_NOT_HW_SL_MIN_TIME,
+,7dd,848,855,1,0,0,s,224024,624024,ff,TIMER.ARROW_10_50_NOT_HW_SL_MIN_TIME,
+,7dd,856,871,1,0,0,m,224024,624024,ff,TIMER.GENERIC_90_130_HW_SL_MAX_DIST,
+,7dd,872,887,1,0,0,m,224024,624024,ff,TIMER.GENERIC_60_80_HW_SL_MAX_DIST,
+,7dd,888,903,1,0,0,m,224024,624024,ff,TIMER.GENERIC_10_50_HW_SL_MAX_DIST,
+,7dd,904,911,1,0,0,s,224024,624024,ff,TIMER.GENERIC_90_130_HW_SL_EXT_TIME,
+,7dd,912,919,1,0,0,s,224024,624024,ff,TIMER.GENERIC_60_80_HW_SL_EXT_TIME,
+,7dd,920,927,1,0,0,s,224024,624024,ff,TIMER.GENERIC_10_50_HW_SL_EXT_TIME,
+,7dd,928,935,1,0,0,s,224024,624024,ff,TIMER.GENERIC_90_130_HW_SL_MIN_TIME,
+,7dd,936,943,1,0,0,s,224024,624024,ff,TIMER.GENERIC_60_80_HW_SL_MIN_TIME,
+,7dd,944,951,1,0,0,s,224024,624024,ff,TIMER.GENERIC_10_50_HW_SL_MIN_TIME,
+,7dd,952,967,1,0,0,m,224024,624024,ff,TIMER.GENERIC_90_130_NOT_HW_SL_MAX_DIST,
+,7dd,968,983,1,0,0,m,224024,624024,ff,TIMER.GENERIC_60_80_NOT_HW_SL_MAX_DIST,
+,7dd,984,999,1,0,0,m,224024,624024,ff,TIMER.GENERIC_10_50_NOT_HW_SL_MAX_DIST,
+,7dd,1000,1007,1,0,0,s,224024,624024,ff,TIMER.GENERIC_90_130_NOT_HW_SL_EXT_TIME,
+,7dd,1008,1015,1,0,0,s,224024,624024,ff,TIMER.GENERIC_60_80_NOT_HW_SL_EXT_TIME,
+,7dd,1016,1023,1,0,0,s,224024,624024,ff,TIMER.GENERIC_10_50_NOT_HW_SL_EXT_TIME,
+,7dd,1024,1031,1,0,0,s,224024,624024,ff,TIMER.GENERIC_90_130_NOT_HW_SL_MIN_TIME,
+,7dd,1032,1039,1,0,0,s,224024,624024,ff,TIMER.GENERIC_60_80_NOT_HW_SL_MIN_TIME,
+,7dd,1040,1047,1,0,0,s,224024,624024,ff,TIMER.GENERIC_10_50_NOT_HW_SL_MIN_TIME,
+,7dd,1048,1063,1,0,0,m,224024,624024,ff,TIMER.SCHOOL_90_130_HW_SL_MAX_DIST,
+,7dd,1064,1079,1,0,0,m,224024,624024,ff,TIMER.SCHOOL_60_80_HW_SL_MAX_DIST,
+,7dd,1080,1095,1,0,0,m,224024,624024,ff,TIMER.SCHOOL_10_50_HW_SL_MAX_DIST,
+,7dd,1096,1103,1,0,0,s,224024,624024,ff,TIMER.SCHOOL_90_130_HW_SL_EXT_TIME,
+,7dd,1104,1111,1,0,0,s,224024,624024,ff,TIMER.SCHOOL_60_80_HW_SL_EXT_TIME,
+,7dd,1112,1119,1,0,0,s,224024,624024,ff,TIMER.SCHOOL_10_50_HW_SL_EXT_TIME,
+,7dd,1120,1127,1,0,0,s,224024,624024,ff,TIMER.SCHOOL_90_130_HW_SL_MIN_TIME,
+,7dd,1128,1135,1,0,0,s,224024,624024,ff,TIMER.SCHOOL_60_80_HW_SL_MIN_TIME,
+,7dd,1136,1143,1,0,0,s,224024,624024,ff,TIMER.SCHOOL_10_50_HW_SL_MIN_TIME,
+,7dd,1144,1159,1,0,0,m,224024,624024,ff,TIMER.SCHOOL_90_130_NOT_HW_SL_MAX_DIST,
+,7dd,1160,1175,1,0,0,m,224024,624024,ff,TIMER.SCHOOL_60_80_NOT_HW_SL_MAX_DIST,
+,7dd,1176,1191,1,0,0,m,224024,624024,ff,TIMER.SCHOOL_10_50_NOT_HW_SL_MAX_DIST,
+,7dd,1192,1199,1,0,0,s,224024,624024,ff,TIMER.SCHOOL_90_130_NOT_HW_SL_EXT_TIME,
+,7dd,1200,1207,1,0,0,s,224024,624024,ff,TIMER.SCHOOL_60_80_NOT_HW_SL_EXT_TIME,
+,7dd,1208,1215,1,0,0,s,224024,624024,ff,TIMER.SCHOOL_10_50_NOT_HW_SL_EXT_TIME,
+,7dd,1216,1223,1,0,0,s,224024,624024,ff,TIMER.SCHOOL_90_130_NOT_HW_SL_MIN_TIME,
+,7dd,1224,1231,1,0,0,s,224024,624024,ff,TIMER.SCHOOL_60_80_NOT_HW_SL_MIN_TIME,
+,7dd,1232,1239,1,0,0,s,224024,624024,ff,TIMER.SCHOOL_10_50_NOT_HW_SL_MIN_TIME,
+,7dd,1240,1255,1,0,0,m,224024,624024,ff,TIMER.SNOW_90_130_HW_SL_MAX_DIST,
+,7dd,1256,1271,1,0,0,m,224024,624024,ff,TIMER.SNOW_60_80_HW_SL_MAX_DIST,
+,7dd,1272,1287,1,0,0,m,224024,624024,ff,TIMER.SNOW_10_50_HW_SL_MAX_DIST,
+,7dd,1288,1295,1,0,0,s,224024,624024,ff,TIMER.SNOW_90_130_HW_SL_EXT_TIME,
+,7dd,1296,1303,1,0,0,s,224024,624024,ff,TIMER.SNOW_60_80_HW_SL_EXT_TIME,
+,7dd,1304,1311,1,0,0,s,224024,624024,ff,TIMER.SNOW_10_50_HW_SL_EXT_TIME,
+,7dd,1312,1319,1,0,0,s,224024,624024,ff,TIMER.SNOW_90_130_HW_SL_MIN_TIME,
+,7dd,1320,1327,1,0,0,s,224024,624024,ff,TIMER.SNOW_60_80_HW_SL_MIN_TIME,
+,7dd,1328,1335,1,0,0,s,224024,624024,ff,TIMER.SNOW_10_50_HW_SL_MIN_TIME,
+,7dd,1336,1351,1,0,0,m,224024,624024,ff,TIMER.SNOW_90_130_NOT_HW_SL_MAX_DIST,
+,7dd,1352,1367,1,0,0,m,224024,624024,ff,TIMER.SNOW_60_80_NOT_HW_SL_MAX_DIST,
+,7dd,1368,1383,1,0,0,m,224024,624024,ff,TIMER.SNOW_10_50_NOT_HW_SL_MAX_DIST,
+,7dd,1384,1391,1,0,0,s,224024,624024,ff,TIMER.SNOW_90_130_NOT_HW_SL_EXT_TIME,
+,7dd,1392,1399,1,0,0,s,224024,624024,ff,TIMER.SNOW_60_80_NOT_HW_SL_EXT_TIME,
+,7dd,1400,1407,1,0,0,s,224024,624024,ff,TIMER.SNOW_10_50_NOT_HW_SL_EXT_TIME,
+,7dd,1408,1415,1,0,0,s,224024,624024,ff,TIMER.SNOW_90_130_NOT_HW_SL_MIN_TIME,
+,7dd,1416,1423,1,0,0,s,224024,624024,ff,TIMER.SNOW_60_80_NOT_HW_SL_MIN_TIME,
+,7dd,1424,1431,1,0,0,s,224024,624024,ff,TIMER.SNOW_10_50_NOT_HW_SL_MIN_TIME,
+,7dd,24,24,1,0,0,,224027,624027,ff,p_ISA_tachometre_presence,0:FALSE;1:TRUE
+,7dd,24,30,0.1,0,1,km,224028,624028,ff,p_MapMode_maximum_distance,
+,7dd,24,51,0.01,0,2,km,224033,624033,ff,Plant_Alignment_recorder_DID.Mileage,
+,7dd,52,52,1,0,0,,224033,624033,ff,Plant_Alignment_recorder_DID.Routine_result,0:NOK;1:OK
+,7dd,53,68,0.0004,0,2,°,224033,624033,1ff,Plant_Alignment_recorder_DID.Angles_Roll,
+,7dd,69,84,0.0004,0,2,,224033,624033,1ff,Plant_Alignment_recorder_DID.Angles_Pitch,
+,7dd,85,100,0.0004,0,2,,224033,624033,1ff,Plant_Alignment_recorder_DID.Angles_Yaw,
+,7dd,24,31,1,0,0,,224034,624034,ff,Aftersales_Alignment_recorder_DID.Routine_result_0,"0:Undefined;1:OK;2:TAC2 = NOK (Target not found Error) / SPC = NOK (Internal Error);3:TAC2 = NOK (Roll angle too large Error) / SPC = NOK (Timeout Error);4:TAC2 = NOK (Foe out of tolerance Error) / SPC = NOK (Roll Out of Range Error);5:TAC2 = NOK (Params load Failed Error) / SPC = NOK (Pitch Out of Range Error);6:TAC2 = NOK (Bad Params distance Error) / SPC = NOK (Yaw Out of Range Error);7:TAC2 = NOK (Bad Params square side size Error) / SPC = NOK (Roll+Pitch Out of Range Error);8:TAC2 = NOK (Bad Params yaw Error) / SPC = NOK (Roll+Yaw Out of Range Error);9:TAC2 = NOK (Bad Params horizon Error) / SPC = NOK (Pitch+Yaw Out of Range Error);10:TAC2 = NOK (Too many targets Error) / SPC = NOK (Roll+Pitch+Yaw Out of Range Error);11:TAC2 = NOK (General Run Error) / SPC = NOK (Combination Error of Internal, Timeout or OOR);12:TAC2 = NOK (Left Target not found Error) / SPC = NOK (Run Timeout Error);13:TAC2 = NOK (Middle Target not found Error);14:TAC2 = NOK (Right target not found Error);15:TAC2 = NOK (Not enough saddle points Error);16:TAC2 = NOK (Process Timeout Error) / SPC = NOK (Process Timeout Error);17:TAC2 = NOK (RunTimeout Error) / SPC = NOK (RunTimeout Error);18:TAC2 = NOK (Calibration values OOR - Host decision) / SPC = NOK (Calibration values OOR - Host decision);19:TAC2 = NOK (CRC EyeQ Error) / SPC = NOK (CRC EyeQ Error);31:TAC2 = NOK (Undefined Error) / SPC = NOK (Undefined Error)"
+,7dd,32,47,0.0004,0,2,°,224034,624034,1ff,Aftersales_Alignment_recorder_DID.Angles_Roll_0,
+,7dd,48,63,0.0004,0,2,°,224034,624034,1ff,Aftersales_Alignment_recorder_DID.Angles_Pitch_0,
+,7dd,64,79,0.0004,0,2,°,224034,624034,1ff,Aftersales_Alignment_recorder_DID.Angles_Yaw_0,
+,7dd,80,82,1,0,0,,224034,624034,ff,Aftersales_Alignment_recorder_DID.Reserved_0,
+,7dd,83,83,1,0,0,,224034,624034,ff,Aftersales_Alignment_recorder_DID.Mode_0,0:Static;1:Dynamic
+,7dd,84,111,0.01,0,2,km,224034,624034,ff,Aftersales_Alignment_recorder_DID.Mileage_0,
+,7dd,112,114,1,0,0,,224034,624034,ff,Aftersales_Alignment_recorder_DID.Reserved_00,
+,7dd,115,119,0.0004,0,2,°,224034,624034,ff,Aftersales_Alignment_recorder_DID.Counter_0,
+,7dd,120,127,1,0,0,,224034,624034,ff,Aftersales_Alignment_recorder_DID.Routine_result_1,"0:Undefined;1:OK;2:TAC2 = NOK (Target not found Error) / SPC = NOK (Internal Error);3:TAC2 = NOK (Roll angle too large Error) / SPC = NOK (Timeout Error);4:TAC2 = NOK (Foe out of tolerance Error) / SPC = NOK (Roll Out of Range Error);5:TAC2 = NOK (Params load Failed Error) / SPC = NOK (Pitch Out of Range Error);6:TAC2 = NOK (Bad Params distance Error) / SPC = NOK (Yaw Out of Range Error);7:TAC2 = NOK (Bad Params square side size Error) / SPC = NOK (Roll+Pitch Out of Range Error);8:TAC2 = NOK (Bad Params yaw Error) / SPC = NOK (Roll+Yaw Out of Range Error);9:TAC2 = NOK (Bad Params horizon Error) / SPC = NOK (Pitch+Yaw Out of Range Error);10:TAC2 = NOK (Too many targets Error) / SPC = NOK (Roll+Pitch+Yaw Out of Range Error);11:TAC2 = NOK (General Run Error) / SPC = NOK (Combination Error of Internal, Timeout or OOR);12:TAC2 = NOK (Left Target not found Error) / SPC = NOK (Run Timeout Error);13:TAC2 = NOK (Middle Target not found Error);14:TAC2 = NOK (Right target not found Error);15:TAC2 = NOK (Not enough saddle points Error);16:TAC2 = NOK (Process Timeout Error) / SPC = NOK (Process Timeout Error);17:TAC2 = NOK (RunTimeout Error) / SPC = NOK (RunTimeout Error);18:TAC2 = NOK (Calibration values OOR - Host decision) / SPC = NOK (Calibration values OOR - Host decision);19:TAC2 = NOK (CRC EyeQ Error) / SPC = NOK (CRC EyeQ Error);31:TAC2 = NOK (Undefined Error) / SPC = NOK (Undefined Error)"
+,7dd,128,143,0.0004,0,2,°,224034,624034,1ff,Aftersales_Alignment_recorder_DID.Angles_Roll_1,
+,7dd,144,159,0.0004,0,2,°,224034,624034,1ff,Aftersales_Alignment_recorder_DID.Angles_Pitch_1,
+,7dd,160,175,0.0004,0,2,°,224034,624034,1ff,Aftersales_Alignment_recorder_DID.Angles_Yaw_1,
+,7dd,176,178,1,0,0,,224034,624034,ff,Aftersales_Alignment_recorder_DID.Reserved_1,
+,7dd,179,179,1,0,0,,224034,624034,ff,Aftersales_Alignment_recorder_DID.Mode_1,0:Static;1:Dynamic
+,7dd,180,207,0.01,0,2,km,224034,624034,ff,Aftersales_Alignment_recorder_DID.Mileage_1,
+,7dd,208,210,1,0,0,,224034,624034,ff,Aftersales_Alignment_recorder_DID.Reserved_01,
+,7dd,211,215,0.0004,0,2,°,224034,624034,ff,Aftersales_Alignment_recorder_DID.Counter_1,
+,7dd,216,223,1,0,0,,224034,624034,ff,Aftersales_Alignment_recorder_DID.Routine_result_2,"0:Undefined;1:OK;2:TAC2 = NOK (Target not found Error) / SPC = NOK (Internal Error);3:TAC2 = NOK (Roll angle too large Error) / SPC = NOK (Timeout Error);4:TAC2 = NOK (Foe out of tolerance Error) / SPC = NOK (Roll Out of Range Error);5:TAC2 = NOK (Params load Failed Error) / SPC = NOK (Pitch Out of Range Error);6:TAC2 = NOK (Bad Params distance Error) / SPC = NOK (Yaw Out of Range Error);7:TAC2 = NOK (Bad Params square side size Error) / SPC = NOK (Roll+Pitch Out of Range Error);8:TAC2 = NOK (Bad Params yaw Error) / SPC = NOK (Roll+Yaw Out of Range Error);9:TAC2 = NOK (Bad Params horizon Error) / SPC = NOK (Pitch+Yaw Out of Range Error);10:TAC2 = NOK (Too many targets Error) / SPC = NOK (Roll+Pitch+Yaw Out of Range Error);11:TAC2 = NOK (General Run Error) / SPC = NOK (Combination Error of Internal, Timeout or OOR);12:TAC2 = NOK (Left Target not found Error) / SPC = NOK (Run Timeout Error);13:TAC2 = NOK (Middle Target not found Error);14:TAC2 = NOK (Right target not found Error);15:TAC2 = NOK (Not enough saddle points Error);16:TAC2 = NOK (Process Timeout Error) / SPC = NOK (Process Timeout Error);17:TAC2 = NOK (RunTimeout Error) / SPC = NOK (RunTimeout Error);18:TAC2 = NOK (Calibration values OOR - Host decision) / SPC = NOK (Calibration values OOR - Host decision);19:TAC2 = NOK (CRC EyeQ Error) / SPC = NOK (CRC EyeQ Error);31:TAC2 = NOK (Undefined Error) / SPC = NOK (Undefined Error)"
+,7dd,224,239,0.0004,0,2,°,224034,624034,1ff,Aftersales_Alignment_recorder_DID.Angles_Roll_2,
+,7dd,240,255,0.0004,0,2,°,224034,624034,1ff,Aftersales_Alignment_recorder_DID.Angles_Pitch_2,
+,7dd,256,271,0.0004,0,2,°,224034,624034,1ff,Aftersales_Alignment_recorder_DID.Angles_Yaw_2,
+,7dd,272,274,1,0,0,,224034,624034,ff,Aftersales_Alignment_recorder_DID.Reserved_2,
+,7dd,275,275,1,0,0,,224034,624034,ff,Aftersales_Alignment_recorder_DID.Mode_2,0:Static;1:Dynamic
+,7dd,276,303,0.01,0,2,km,224034,624034,ff,Aftersales_Alignment_recorder_DID.Mileage_2,
+,7dd,304,306,1,0,0,,224034,624034,ff,Aftersales_Alignment_recorder_DID.Reserved_02,
+,7dd,307,311,0.0004,0,2,°,224034,624034,ff,Aftersales_Alignment_recorder_DID.Counter_2,
+,7dd,312,319,1,0,0,,224034,624034,ff,Aftersales_Alignment_recorder_DID.Routine_result_3,"0:Undefined;1:OK;2:TAC2 = NOK (Target not found Error) / SPC = NOK (Internal Error);3:TAC2 = NOK (Roll angle too large Error) / SPC = NOK (Timeout Error);4:TAC2 = NOK (Foe out of tolerance Error) / SPC = NOK (Roll Out of Range Error);5:TAC2 = NOK (Params load Failed Error) / SPC = NOK (Pitch Out of Range Error);6:TAC2 = NOK (Bad Params distance Error) / SPC = NOK (Yaw Out of Range Error);7:TAC2 = NOK (Bad Params square side size Error) / SPC = NOK (Roll+Pitch Out of Range Error);8:TAC2 = NOK (Bad Params yaw Error) / SPC = NOK (Roll+Yaw Out of Range Error);9:TAC2 = NOK (Bad Params horizon Error) / SPC = NOK (Pitch+Yaw Out of Range Error);10:TAC2 = NOK (Too many targets Error) / SPC = NOK (Roll+Pitch+Yaw Out of Range Error);11:TAC2 = NOK (General Run Error) / SPC = NOK (Combination Error of Internal, Timeout or OOR);12:TAC2 = NOK (Left Target not found Error) / SPC = NOK (Run Timeout Error);13:TAC2 = NOK (Middle Target not found Error);14:TAC2 = NOK (Right target not found Error);15:TAC2 = NOK (Not enough saddle points Error);16:TAC2 = NOK (Process Timeout Error) / SPC = NOK (Process Timeout Error);17:TAC2 = NOK (RunTimeout Error) / SPC = NOK (RunTimeout Error);18:TAC2 = NOK (Calibration values OOR - Host decision) / SPC = NOK (Calibration values OOR - Host decision);19:TAC2 = NOK (CRC EyeQ Error) / SPC = NOK (CRC EyeQ Error);31:TAC2 = NOK (Undefined Error) / SPC = NOK (Undefined Error)"
+,7dd,320,335,0.0004,0,2,°,224034,624034,1ff,Aftersales_Alignment_recorder_DID.Angles_Roll_3,
+,7dd,336,351,0.0004,0,2,°,224034,624034,1ff,Aftersales_Alignment_recorder_DID.Angles_Pitch_3,
+,7dd,352,367,0.0004,0,2,°,224034,624034,1ff,Aftersales_Alignment_recorder_DID.Angles_Yaw_3,
+,7dd,368,370,1,0,0,,224034,624034,ff,Aftersales_Alignment_recorder_DID.Reserved_3,
+,7dd,371,371,1,0,0,,224034,624034,ff,Aftersales_Alignment_recorder_DID.Mode_3,0:Static;1:Dynamic
+,7dd,372,399,0.01,0,2,km,224034,624034,ff,Aftersales_Alignment_recorder_DID.Mileage_3,
+,7dd,400,402,1,0,0,,224034,624034,ff,Aftersales_Alignment_recorder_DID.Reserved_03,
+,7dd,403,407,0.0004,0,2,°,224034,624034,ff,Aftersales_Alignment_recorder_DID.Counter_3,
+,7dd,408,415,1,0,0,,224034,624034,ff,Aftersales_Alignment_recorder_DID.Routine_result_4,"0:Undefined;1:OK;2:TAC2 = NOK (Target not found Error) / SPC = NOK (Internal Error);3:TAC2 = NOK (Roll angle too large Error) / SPC = NOK (Timeout Error);4:TAC2 = NOK (Foe out of tolerance Error) / SPC = NOK (Roll Out of Range Error);5:TAC2 = NOK (Params load Failed Error) / SPC = NOK (Pitch Out of Range Error);6:TAC2 = NOK (Bad Params distance Error) / SPC = NOK (Yaw Out of Range Error);7:TAC2 = NOK (Bad Params square side size Error) / SPC = NOK (Roll+Pitch Out of Range Error);8:TAC2 = NOK (Bad Params yaw Error) / SPC = NOK (Roll+Yaw Out of Range Error);9:TAC2 = NOK (Bad Params horizon Error) / SPC = NOK (Pitch+Yaw Out of Range Error);10:TAC2 = NOK (Too many targets Error) / SPC = NOK (Roll+Pitch+Yaw Out of Range Error);11:TAC2 = NOK (General Run Error) / SPC = NOK (Combination Error of Internal, Timeout or OOR);12:TAC2 = NOK (Left Target not found Error) / SPC = NOK (Run Timeout Error);13:TAC2 = NOK (Middle Target not found Error);14:TAC2 = NOK (Right target not found Error);15:TAC2 = NOK (Not enough saddle points Error);16:TAC2 = NOK (Process Timeout Error) / SPC = NOK (Process Timeout Error);17:TAC2 = NOK (RunTimeout Error) / SPC = NOK (RunTimeout Error);18:TAC2 = NOK (Calibration values OOR - Host decision) / SPC = NOK (Calibration values OOR - Host decision);19:TAC2 = NOK (CRC EyeQ Error) / SPC = NOK (CRC EyeQ Error);31:TAC2 = NOK (Undefined Error) / SPC = NOK (Undefined Error)"
+,7dd,416,431,0.0004,0,2,°,224034,624034,1ff,Aftersales_Alignment_recorder_DID.Angles_Roll_4,
+,7dd,432,447,0.0004,0,2,°,224034,624034,1ff,Aftersales_Alignment_recorder_DID.Angles_Pitch_4,
+,7dd,448,463,0.0004,0,2,°,224034,624034,1ff,Aftersales_Alignment_recorder_DID.Angles_Yaw_4,
+,7dd,464,466,1,0,0,,224034,624034,ff,Aftersales_Alignment_recorder_DID.Reserved_4,
+,7dd,467,467,1,0,0,,224034,624034,ff,Aftersales_Alignment_recorder_DID.Mode_4,0:Static;1:Dynamic
+,7dd,468,495,0.01,0,2,km,224034,624034,ff,Aftersales_Alignment_recorder_DID.Mileage_4,
+,7dd,496,498,1,0,0,,224034,624034,ff,Aftersales_Alignment_recorder_DID.Reserved_04,
+,7dd,499,503,0.0004,0,2,°,224034,624034,ff,Aftersales_Alignment_recorder_DID.Counter_4,
+,7dd,504,511,1,0,0,,224034,624034,ff,Aftersales_Alignment_recorder_DID.Routine_result_5,"0:Undefined;1:OK;2:TAC2 = NOK (Target not found Error) / SPC = NOK (Internal Error);3:TAC2 = NOK (Roll angle too large Error) / SPC = NOK (Timeout Error);4:TAC2 = NOK (Foe out of tolerance Error) / SPC = NOK (Roll Out of Range Error);5:TAC2 = NOK (Params load Failed Error) / SPC = NOK (Pitch Out of Range Error);6:TAC2 = NOK (Bad Params distance Error) / SPC = NOK (Yaw Out of Range Error);7:TAC2 = NOK (Bad Params square side size Error) / SPC = NOK (Roll+Pitch Out of Range Error);8:TAC2 = NOK (Bad Params yaw Error) / SPC = NOK (Roll+Yaw Out of Range Error);9:TAC2 = NOK (Bad Params horizon Error) / SPC = NOK (Pitch+Yaw Out of Range Error);10:TAC2 = NOK (Too many targets Error) / SPC = NOK (Roll+Pitch+Yaw Out of Range Error);11:TAC2 = NOK (General Run Error) / SPC = NOK (Combination Error of Internal, Timeout or OOR);12:TAC2 = NOK (Left Target not found Error) / SPC = NOK (Run Timeout Error);13:TAC2 = NOK (Middle Target not found Error);14:TAC2 = NOK (Right target not found Error);15:TAC2 = NOK (Not enough saddle points Error);16:TAC2 = NOK (Process Timeout Error) / SPC = NOK (Process Timeout Error);17:TAC2 = NOK (RunTimeout Error) / SPC = NOK (RunTimeout Error);18:TAC2 = NOK (Calibration values OOR - Host decision) / SPC = NOK (Calibration values OOR - Host decision);19:TAC2 = NOK (CRC EyeQ Error) / SPC = NOK (CRC EyeQ Error);31:TAC2 = NOK (Undefined Error) / SPC = NOK (Undefined Error)"
+,7dd,512,527,0.0004,0,2,°,224034,624034,1ff,Aftersales_Alignment_recorder_DID.Angles_Roll_5,
+,7dd,528,543,0.0004,0,2,°,224034,624034,1ff,Aftersales_Alignment_recorder_DID.Angles_Pitch_5,
+,7dd,544,559,0.0004,0,2,°,224034,624034,1ff,Aftersales_Alignment_recorder_DID.Angles_Yaw_5,
+,7dd,560,562,1,0,0,,224034,624034,ff,Aftersales_Alignment_recorder_DID.Reserved_5,
+,7dd,563,563,1,0,0,,224034,624034,ff,Aftersales_Alignment_recorder_DID.Mode_5,0:Static;1:Dynamic
+,7dd,564,591,0.01,0,2,km,224034,624034,ff,Aftersales_Alignment_recorder_DID.Mileage_5,
+,7dd,592,594,1,0,0,,224034,624034,ff,Aftersales_Alignment_recorder_DID.Reserved_05,
+,7dd,595,599,0.0004,0,2,°,224034,624034,ff,Aftersales_Alignment_recorder_DID.Counter_5,
+,7dd,600,607,1,0,0,,224034,624034,ff,Aftersales_Alignment_recorder_DID.Routine_result_6,"0:Undefined;1:OK;2:TAC2 = NOK (Target not found Error) / SPC = NOK (Internal Error);3:TAC2 = NOK (Roll angle too large Error) / SPC = NOK (Timeout Error);4:TAC2 = NOK (Foe out of tolerance Error) / SPC = NOK (Roll Out of Range Error);5:TAC2 = NOK (Params load Failed Error) / SPC = NOK (Pitch Out of Range Error);6:TAC2 = NOK (Bad Params distance Error) / SPC = NOK (Yaw Out of Range Error);7:TAC2 = NOK (Bad Params square side size Error) / SPC = NOK (Roll+Pitch Out of Range Error);8:TAC2 = NOK (Bad Params yaw Error) / SPC = NOK (Roll+Yaw Out of Range Error);9:TAC2 = NOK (Bad Params horizon Error) / SPC = NOK (Pitch+Yaw Out of Range Error);10:TAC2 = NOK (Too many targets Error) / SPC = NOK (Roll+Pitch+Yaw Out of Range Error);11:TAC2 = NOK (General Run Error) / SPC = NOK (Combination Error of Internal, Timeout or OOR);12:TAC2 = NOK (Left Target not found Error) / SPC = NOK (Run Timeout Error);13:TAC2 = NOK (Middle Target not found Error);14:TAC2 = NOK (Right target not found Error);15:TAC2 = NOK (Not enough saddle points Error);16:TAC2 = NOK (Process Timeout Error) / SPC = NOK (Process Timeout Error);17:TAC2 = NOK (RunTimeout Error) / SPC = NOK (RunTimeout Error);18:TAC2 = NOK (Calibration values OOR - Host decision) / SPC = NOK (Calibration values OOR - Host decision);19:TAC2 = NOK (CRC EyeQ Error) / SPC = NOK (CRC EyeQ Error);31:TAC2 = NOK (Undefined Error) / SPC = NOK (Undefined Error)"
+,7dd,608,623,0.0004,0,2,°,224034,624034,1ff,Aftersales_Alignment_recorder_DID.Angles_Roll_6,
+,7dd,624,639,0.0004,0,2,°,224034,624034,1ff,Aftersales_Alignment_recorder_DID.Angles_Pitch_6,
+,7dd,640,655,0.0004,0,2,°,224034,624034,1ff,Aftersales_Alignment_recorder_DID.Angles_Yaw_6,
+,7dd,656,658,1,0,0,,224034,624034,ff,Aftersales_Alignment_recorder_DID.Reserved_6,
+,7dd,659,659,1,0,0,,224034,624034,ff,Aftersales_Alignment_recorder_DID.Mode_6,0:Static;1:Dynamic
+,7dd,660,687,0.01,0,2,km,224034,624034,ff,Aftersales_Alignment_recorder_DID.Mileage_6,
+,7dd,688,690,1,0,0,,224034,624034,ff,Aftersales_Alignment_recorder_DID.Reserved_06,
+,7dd,691,695,0.0004,0,2,°,224034,624034,ff,Aftersales_Alignment_recorder_DID.Counter_6,
+,7dd,696,703,1,0,0,,224034,624034,ff,Aftersales_Alignment_recorder_DID.Routine_result_7,"0:Undefined;1:OK;2:TAC2 = NOK (Target not found Error) / SPC = NOK (Internal Error);3:TAC2 = NOK (Roll angle too large Error) / SPC = NOK (Timeout Error);4:TAC2 = NOK (Foe out of tolerance Error) / SPC = NOK (Roll Out of Range Error);5:TAC2 = NOK (Params load Failed Error) / SPC = NOK (Pitch Out of Range Error);6:TAC2 = NOK (Bad Params distance Error) / SPC = NOK (Yaw Out of Range Error);7:TAC2 = NOK (Bad Params square side size Error) / SPC = NOK (Roll+Pitch Out of Range Error);8:TAC2 = NOK (Bad Params yaw Error) / SPC = NOK (Roll+Yaw Out of Range Error);9:TAC2 = NOK (Bad Params horizon Error) / SPC = NOK (Pitch+Yaw Out of Range Error);10:TAC2 = NOK (Too many targets Error) / SPC = NOK (Roll+Pitch+Yaw Out of Range Error);11:TAC2 = NOK (General Run Error) / SPC = NOK (Combination Error of Internal, Timeout or OOR);12:TAC2 = NOK (Left Target not found Error) / SPC = NOK (Run Timeout Error);13:TAC2 = NOK (Middle Target not found Error);14:TAC2 = NOK (Right target not found Error);15:TAC2 = NOK (Not enough saddle points Error);16:TAC2 = NOK (Process Timeout Error) / SPC = NOK (Process Timeout Error);17:TAC2 = NOK (RunTimeout Error) / SPC = NOK (RunTimeout Error);18:TAC2 = NOK (Calibration values OOR - Host decision) / SPC = NOK (Calibration values OOR - Host decision);19:TAC2 = NOK (CRC EyeQ Error) / SPC = NOK (CRC EyeQ Error);31:TAC2 = NOK (Undefined Error) / SPC = NOK (Undefined Error)"
+,7dd,704,719,0.0004,0,2,°,224034,624034,1ff,Aftersales_Alignment_recorder_DID.Angles_Roll_7,
+,7dd,720,735,0.0004,0,2,°,224034,624034,1ff,Aftersales_Alignment_recorder_DID.Angles_Pitch_7,
+,7dd,736,751,0.0004,0,2,°,224034,624034,1ff,Aftersales_Alignment_recorder_DID.Angles_Yaw_7,
+,7dd,752,754,1,0,0,,224034,624034,ff,Aftersales_Alignment_recorder_DID.Reserved_7,
+,7dd,755,755,1,0,0,,224034,624034,ff,Aftersales_Alignment_recorder_DID.Mode_7,0:Static;1:Dynamic
+,7dd,756,783,0.01,0,2,km,224034,624034,ff,Aftersales_Alignment_recorder_DID.Mileage_7,
+,7dd,784,786,1,0,0,,224034,624034,ff,Aftersales_Alignment_recorder_DID.Reserved_07,
+,7dd,787,791,0.0004,0,2,°,224034,624034,ff,Aftersales_Alignment_recorder_DID.Counter_7,
+,7dd,792,799,1,0,0,,224034,624034,ff,Aftersales_Alignment_recorder_DID.Routine_result_8,"0:Undefined;1:OK;2:TAC2 = NOK (Target not found Error) / SPC = NOK (Internal Error);3:TAC2 = NOK (Roll angle too large Error) / SPC = NOK (Timeout Error);4:TAC2 = NOK (Foe out of tolerance Error) / SPC = NOK (Roll Out of Range Error);5:TAC2 = NOK (Params load Failed Error) / SPC = NOK (Pitch Out of Range Error);6:TAC2 = NOK (Bad Params distance Error) / SPC = NOK (Yaw Out of Range Error);7:TAC2 = NOK (Bad Params square side size Error) / SPC = NOK (Roll+Pitch Out of Range Error);8:TAC2 = NOK (Bad Params yaw Error) / SPC = NOK (Roll+Yaw Out of Range Error);9:TAC2 = NOK (Bad Params horizon Error) / SPC = NOK (Pitch+Yaw Out of Range Error);10:TAC2 = NOK (Too many targets Error) / SPC = NOK (Roll+Pitch+Yaw Out of Range Error);11:TAC2 = NOK (General Run Error) / SPC = NOK (Combination Error of Internal, Timeout or OOR);12:TAC2 = NOK (Left Target not found Error) / SPC = NOK (Run Timeout Error);13:TAC2 = NOK (Middle Target not found Error);14:TAC2 = NOK (Right target not found Error);15:TAC2 = NOK (Not enough saddle points Error);16:TAC2 = NOK (Process Timeout Error) / SPC = NOK (Process Timeout Error);17:TAC2 = NOK (RunTimeout Error) / SPC = NOK (RunTimeout Error);18:TAC2 = NOK (Calibration values OOR - Host decision) / SPC = NOK (Calibration values OOR - Host decision);19:TAC2 = NOK (CRC EyeQ Error) / SPC = NOK (CRC EyeQ Error);31:TAC2 = NOK (Undefined Error) / SPC = NOK (Undefined Error)"
+,7dd,800,815,0.0004,0,2,°,224034,624034,1ff,Aftersales_Alignment_recorder_DID.Angles_Roll_8,
+,7dd,816,831,0.0004,0,2,°,224034,624034,1ff,Aftersales_Alignment_recorder_DID.Angles_Pitch_8,
+,7dd,832,847,0.0004,0,2,°,224034,624034,1ff,Aftersales_Alignment_recorder_DID.Angles_Yaw_8,
+,7dd,848,850,1,0,0,,224034,624034,ff,Aftersales_Alignment_recorder_DID.Reserved_8,
+,7dd,851,851,1,0,0,,224034,624034,ff,Aftersales_Alignment_recorder_DID.Mode_8,0:Static;1:Dynamic
+,7dd,852,879,0.01,0,2,km,224034,624034,ff,Aftersales_Alignment_recorder_DID.Mileage_8,
+,7dd,880,882,1,0,0,,224034,624034,ff,Aftersales_Alignment_recorder_DID.Reserved_08,
+,7dd,883,887,0.0004,0,2,°,224034,624034,ff,Aftersales_Alignment_recorder_DID.Counter_8,
+,7dd,888,895,1,0,0,,224034,624034,ff,Aftersales_Alignment_recorder_DID.Routine_result_9,"0:Undefined;1:OK;2:TAC2 = NOK (Target not found Error) / SPC = NOK (Internal Error);3:TAC2 = NOK (Roll angle too large Error) / SPC = NOK (Timeout Error);4:TAC2 = NOK (Foe out of tolerance Error) / SPC = NOK (Roll Out of Range Error);5:TAC2 = NOK (Params load Failed Error) / SPC = NOK (Pitch Out of Range Error);6:TAC2 = NOK (Bad Params distance Error) / SPC = NOK (Yaw Out of Range Error);7:TAC2 = NOK (Bad Params square side size Error) / SPC = NOK (Roll+Pitch Out of Range Error);8:TAC2 = NOK (Bad Params yaw Error) / SPC = NOK (Roll+Yaw Out of Range Error);9:TAC2 = NOK (Bad Params horizon Error) / SPC = NOK (Pitch+Yaw Out of Range Error);10:TAC2 = NOK (Too many targets Error) / SPC = NOK (Roll+Pitch+Yaw Out of Range Error);11:TAC2 = NOK (General Run Error) / SPC = NOK (Combination Error of Internal, Timeout or OOR);12:TAC2 = NOK (Left Target not found Error) / SPC = NOK (Run Timeout Error);13:TAC2 = NOK (Middle Target not found Error);14:TAC2 = NOK (Right target not found Error);15:TAC2 = NOK (Not enough saddle points Error);16:TAC2 = NOK (Process Timeout Error) / SPC = NOK (Process Timeout Error);17:TAC2 = NOK (RunTimeout Error) / SPC = NOK (RunTimeout Error);18:TAC2 = NOK (Calibration values OOR - Host decision) / SPC = NOK (Calibration values OOR - Host decision);19:TAC2 = NOK (CRC EyeQ Error) / SPC = NOK (CRC EyeQ Error);31:TAC2 = NOK (Undefined Error) / SPC = NOK (Undefined Error)"
+,7dd,896,911,0.0004,0,2,°,224034,624034,1ff,Aftersales_Alignment_recorder_DID.Angles_Roll_9,
+,7dd,912,927,0.0004,0,2,°,224034,624034,1ff,Aftersales_Alignment_recorder_DID.Angles_Pitch_9,
+,7dd,928,943,0.0004,0,2,°,224034,624034,1ff,Aftersales_Alignment_recorder_DID.Angles_Yaw_9,
+,7dd,944,946,1,0,0,,224034,624034,ff,Aftersales_Alignment_recorder_DID.Reserved_9,
+,7dd,947,947,1,0,0,,224034,624034,ff,Aftersales_Alignment_recorder_DID.Mode_9,0:Static;1:Dynamic
+,7dd,948,975,0.01,0,2,km,224034,624034,ff,Aftersales_Alignment_recorder_DID.Mileage_9,
+,7dd,976,978,1,0,0,,224034,624034,ff,Aftersales_Alignment_recorder_DID.Reserved_09,
+,7dd,979,983,0.0004,0,2,°,224034,624034,ff,Aftersales_Alignment_recorder_DID.Counter_9,
+,7dd,24,31,1,0,0,km/h,224040,624040,ff,Heater_Element_Activation_thresholds.Heater_Element.Activation_Vehicle_Speed_A,
+,7dd,32,39,1,0,0,km/h,224040,624040,ff,Heater_Element_Activation_thresholds.Heater_Element.Activation_Vehicle_Speed_B,
+,7dd,24,24,1,0,0,,225160,625160,ff,CFG_DW_Feature._PRESENCE,0:OFF;1:ON
+,7dd,25,25,1,0,0,,225160,625160,ff,CFG_DW_Feature._MODE,0:TIV;1:DIV
+,7dd,24,24,1,0,0,,225161,625161,ff,p_sTSY._ExtClockVariant,0:no external time sync;1:external time sync
+,7dd,25,25,1,0,0,ms,225161,625161,ff,p_sTSY._MaxDiffLocal,
+,7dd,33,48,1,0,0,ms,225161,625161,ff,p_sTSY._MaxDiffGlobal,
+,7dd,24,25,1,0,0,,22A804,62A804,ff,p_sCAL_AimingCalibrationStatus,0:Camera is not calibrated;1:Camera is calibrated;2:Camera is misaligned
+,7dd,24,24,1,0,0,,22A807,62A807,ff,p_sCAL_AimingDevCalRangeLimiter,0:Deactivated;1:Activated
+,7dd,24,24,1,0,0,,22A80D,62A80D,ff,p_sCAL_DebugCalibEnable,0:Calib debug frame emission disabled;1:Calib debug frame emission enabled
+,7dd,24,32,1,380,0,px,22A80E,62A80E,1ff,p_Vision.p_MinHorizion_Vision,
+,7dd,33,41,1,220,0,px,22A80E,62A80E,1ff,p_Vision.p_MaxHorizion_Vision,
+,7dd,42,50,0.0001220703125,0,2,rad,22A80E,62A80E,ff,p_Vision.p_MaxRoll_Vision,
+,7dd,51,57,1,100,0,px,22A80E,62A80E,1ff,p_Vision.p_MinYaw_Vision,
+,7dd,58,64,1,0,0,px,22A80E,62A80E,ff,p_Vision.p_MaxYaw_Vision,
+,7dd,65,71,1,0,0,,22A80E,62A80E,ff,p_Vision.reserved,
+,7dd,24,31,1,0,0,px,22A80F,62A80F,ff,p_Crop.p_ImageTop_Crop,
+,7dd,32,39,1,135,0,px,22A80F,62A80F,1ff,p_Crop.p_ImageBottom_Crop,
+,7dd,40,41,1,0,0,,22A80F,62A80F,ff,p_Crop.reserved_1,
+,7dd,24,30,1,35,0,px,22A811,62A811,1ff,sCAL_TAC_config.p_sCAL_TAC_MaxHorizion,
+,7dd,31,37,1,85,0,px,22A811,62A811,1ff,sCAL_TAC_config.p_sCAL_TAC_MinHorizion,
+,7dd,38,42,1,0,0,px,22A811,62A811,ff,sCAL_TAC_config.p_sCAL_TAC_MaxYaw,
+,7dd,43,47,1,25,0,px,22A811,62A811,1ff,sCAL_TAC_config.p_sCAL_TAC_MinYaw,
+,7dd,48,53,0.001,0,2,rad,22A811,62A811,ff,sCAL_TAC_config.p_sCAL_TAC_MaxRoll,
+,7dd,54,54,1,120,0,px,22A811,62A811,1ff,sCAL_TAC_config.p_sCAL_TAC_Bottom,
+,7dd,62,63,1,0,0,,22A811,62A811,ff,sCAL_TAC_config.reserved,
+,7dd,24,31,1,0,0,,22A815,62A815,ff,DynamicBottom_config.p_sCAL_DynamicBottomLimiter,
+,7dd,32,35,1,0,0,Pix,22A815,62A815,ff,DynamicBottom_config.p_sCAL_DynamicBottomTolerance,
+,7dd,36,36,1,0,0,,22A815,62A815,ff,DynamicBottom_config.p_sCAL_DynamicBottomStrategy,
+,7dd,31,31,1,0,0,,22A832,62A832,ff,p_VAEB_ResumeActivationStatus,0:Deactivated;1:Activated
+,7dd,24,39,1,0,0,,22A8A0,62A8A0,ff,o_sEH_PF_IntStorage._ErrID_0,
+,7dd,40,47,1,0,0,,22A8A0,62A8A0,ff,o_sEH_PF_IntStorage._ErrCnt_0,
+,7dd,48,63,1,0,0,,22A8A0,62A8A0,ff,o_sEH_PF_IntStorage._HostCnt_0,
+,7dd,64,95,1,0,0,µs,22A8A0,62A8A0,1ff,o_sEH_PF_IntStorage._Timestamp_0,
+,7dd,96,103,1,0,0,,22A8A0,62A8A0,1ff,o_sEH_PF_IntStorage._Temp_0,
+,7dd,104,119,1,0,0,,22A8A0,62A8A0,ff,o_sEH_PF_IntStorage._ErrID_1,
+,7dd,120,127,1,0,0,,22A8A0,62A8A0,ff,o_sEH_PF_IntStorage._ErrCnt_1,
+,7dd,128,143,1,0,0,,22A8A0,62A8A0,ff,o_sEH_PF_IntStorage._HostCnt_1,
+,7dd,144,175,1,0,0,µs,22A8A0,62A8A0,1ff,o_sEH_PF_IntStorage._Timestamp_1,
+,7dd,176,183,1,0,0,,22A8A0,62A8A0,1ff,o_sEH_PF_IntStorage._Temp_1,
+,7dd,184,199,1,0,0,,22A8A0,62A8A0,ff,o_sEH_PF_IntStorage._ErrID_2,
+,7dd,200,207,1,0,0,,22A8A0,62A8A0,ff,o_sEH_PF_IntStorage._ErrCnt_2,
+,7dd,208,223,1,0,0,,22A8A0,62A8A0,ff,o_sEH_PF_IntStorage._HostCnt_2,
+,7dd,224,255,1,0,0,µs,22A8A0,62A8A0,1ff,o_sEH_PF_IntStorage._Timestamp_2,
+,7dd,256,263,1,0,0,,22A8A0,62A8A0,1ff,o_sEH_PF_IntStorage._Temp_2,
+,7dd,264,279,1,0,0,,22A8A0,62A8A0,ff,o_sEH_PF_IntStorage._ErrID_3,
+,7dd,280,287,1,0,0,,22A8A0,62A8A0,ff,o_sEH_PF_IntStorage._ErrCnt_3,
+,7dd,288,303,1,0,0,,22A8A0,62A8A0,ff,o_sEH_PF_IntStorage._HostCnt_3,
+,7dd,304,335,1,0,0,µs,22A8A0,62A8A0,1ff,o_sEH_PF_IntStorage._Timestamp_3,
+,7dd,336,343,1,0,0,,22A8A0,62A8A0,1ff,o_sEH_PF_IntStorage._Temp_3,
+,7dd,344,359,1,0,0,,22A8A0,62A8A0,ff,o_sEH_PF_IntStorage._ErrID_4,
+,7dd,360,367,1,0,0,,22A8A0,62A8A0,ff,o_sEH_PF_IntStorage._ErrCnt_4,
+,7dd,368,383,1,0,0,,22A8A0,62A8A0,ff,o_sEH_PF_IntStorage._HostCnt_4,
+,7dd,384,415,1,0,0,µs,22A8A0,62A8A0,1ff,o_sEH_PF_IntStorage._Timestamp_4,
+,7dd,416,423,1,0,0,,22A8A0,62A8A0,1ff,o_sEH_PF_IntStorage._Temp_4,
+,7dd,424,439,1,0,0,,22A8A0,62A8A0,ff,o_sEH_PF_IntStorage._ErrID_5,
+,7dd,440,447,1,0,0,,22A8A0,62A8A0,ff,o_sEH_PF_IntStorage._ErrCnt_5,
+,7dd,448,463,1,0,0,,22A8A0,62A8A0,ff,o_sEH_PF_IntStorage._HostCnt_5,
+,7dd,464,495,1,0,0,µs,22A8A0,62A8A0,1ff,o_sEH_PF_IntStorage._Timestamp_5,
+,7dd,496,503,1,0,0,,22A8A0,62A8A0,1ff,o_sEH_PF_IntStorage._Temp_5,
+,7dd,504,519,1,0,0,,22A8A0,62A8A0,ff,o_sEH_PF_IntStorage._ErrID_6,
+,7dd,520,527,1,0,0,,22A8A0,62A8A0,ff,o_sEH_PF_IntStorage._ErrCnt_6,
+,7dd,528,543,1,0,0,,22A8A0,62A8A0,ff,o_sEH_PF_IntStorage._HostCnt_6,
+,7dd,544,575,1,0,0,µs,22A8A0,62A8A0,1ff,o_sEH_PF_IntStorage._Timestamp_6,
+,7dd,576,583,1,0,0,,22A8A0,62A8A0,1ff,o_sEH_PF_IntStorage._Temp_6,
+,7dd,584,599,1,0,0,,22A8A0,62A8A0,ff,o_sEH_PF_IntStorage._ErrID_7,
+,7dd,600,607,1,0,0,,22A8A0,62A8A0,ff,o_sEH_PF_IntStorage._ErrCnt_7,
+,7dd,608,623,1,0,0,,22A8A0,62A8A0,ff,o_sEH_PF_IntStorage._HostCnt_7,
+,7dd,624,655,1,0,0,µs,22A8A0,62A8A0,1ff,o_sEH_PF_IntStorage._Timestamp_7,
+,7dd,656,663,1,0,0,,22A8A0,62A8A0,1ff,o_sEH_PF_IntStorage._Temp_7,
+,7dd,664,679,1,0,0,,22A8A0,62A8A0,ff,o_sEH_PF_IntStorage._ErrID_8,
+,7dd,680,687,1,0,0,,22A8A0,62A8A0,ff,o_sEH_PF_IntStorage._ErrCnt_8,
+,7dd,688,703,1,0,0,,22A8A0,62A8A0,ff,o_sEH_PF_IntStorage._HostCnt_8,
+,7dd,704,735,1,0,0,µs,22A8A0,62A8A0,1ff,o_sEH_PF_IntStorage._Timestamp_8,
+,7dd,736,743,1,0,0,,22A8A0,62A8A0,1ff,o_sEH_PF_IntStorage._Temp_8,
+,7dd,744,759,1,0,0,,22A8A0,62A8A0,ff,o_sEH_PF_IntStorage._ErrID_9,
+,7dd,760,767,1,0,0,,22A8A0,62A8A0,ff,o_sEH_PF_IntStorage._ErrCnt_9,
+,7dd,768,783,1,0,0,,22A8A0,62A8A0,ff,o_sEH_PF_IntStorage._HostCnt_9,
+,7dd,784,815,1,0,0,µs,22A8A0,62A8A0,1ff,o_sEH_PF_IntStorage._Timestamp_9,
+,7dd,816,823,1,0,0,,22A8A0,62A8A0,1ff,o_sEH_PF_IntStorage._Temp_9,
+,7dd,824,839,1,0,0,,22A8A0,62A8A0,ff,o_sEH_PF_IntStorage._ErrID_10,
+,7dd,840,847,1,0,0,,22A8A0,62A8A0,ff,o_sEH_PF_IntStorage._ErrCnt_10,
+,7dd,848,863,1,0,0,,22A8A0,62A8A0,ff,o_sEH_PF_IntStorage._HostCnt_10,
+,7dd,864,895,1,0,0,µs,22A8A0,62A8A0,1ff,o_sEH_PF_IntStorage._Timestamp_10,
+,7dd,896,903,1,0,0,,22A8A0,62A8A0,1ff,o_sEH_PF_IntStorage._Temp_10,
+,7dd,904,919,1,0,0,,22A8A0,62A8A0,ff,o_sEH_PF_IntStorage._ErrID_11,
+,7dd,920,927,1,0,0,,22A8A0,62A8A0,ff,o_sEH_PF_IntStorage._ErrCnt_11,
+,7dd,928,943,1,0,0,,22A8A0,62A8A0,ff,o_sEH_PF_IntStorage._HostCnt_11,
+,7dd,944,975,1,0,0,µs,22A8A0,62A8A0,1ff,o_sEH_PF_IntStorage._Timestamp_11,
+,7dd,976,983,1,0,0,,22A8A0,62A8A0,1ff,o_sEH_PF_IntStorage._Temp_11,
+,7dd,984,999,1,0,0,,22A8A0,62A8A0,ff,o_sEH_PF_IntStorage._ErrID_12,
+,7dd,1000,1007,1,0,0,,22A8A0,62A8A0,ff,o_sEH_PF_IntStorage._ErrCnt_12,
+,7dd,1008,1023,1,0,0,,22A8A0,62A8A0,ff,o_sEH_PF_IntStorage._HostCnt_12,
+,7dd,1024,1055,1,0,0,µs,22A8A0,62A8A0,1ff,o_sEH_PF_IntStorage._Timestamp_12,
+,7dd,1056,1063,1,0,0,,22A8A0,62A8A0,1ff,o_sEH_PF_IntStorage._Temp_12,
+,7dd,1064,1079,1,0,0,,22A8A0,62A8A0,ff,o_sEH_PF_IntStorage._ErrID_13,
+,7dd,1080,1087,1,0,0,,22A8A0,62A8A0,ff,o_sEH_PF_IntStorage._ErrCnt_13,
+,7dd,1088,1103,1,0,0,,22A8A0,62A8A0,ff,o_sEH_PF_IntStorage._HostCnt_13,
+,7dd,1104,1135,1,0,0,µs,22A8A0,62A8A0,1ff,o_sEH_PF_IntStorage._Timestamp_13,
+,7dd,1136,1143,1,0,0,,22A8A0,62A8A0,1ff,o_sEH_PF_IntStorage._Temp_13,
+,7dd,1144,1159,1,0,0,,22A8A0,62A8A0,ff,o_sEH_PF_IntStorage._ErrID_14,
+,7dd,1160,1167,1,0,0,,22A8A0,62A8A0,ff,o_sEH_PF_IntStorage._ErrCnt_14,
+,7dd,1168,1183,1,0,0,,22A8A0,62A8A0,ff,o_sEH_PF_IntStorage._HostCnt_14,
+,7dd,1184,1215,1,0,0,µs,22A8A0,62A8A0,1ff,o_sEH_PF_IntStorage._Timestamp_14,
+,7dd,1216,1223,1,0,0,,22A8A0,62A8A0,1ff,o_sEH_PF_IntStorage._Temp_14,
+,7dd,1224,1239,1,0,0,,22A8A0,62A8A0,ff,o_sEH_PF_IntStorage._ErrID_15,
+,7dd,1240,1247,1,0,0,,22A8A0,62A8A0,ff,o_sEH_PF_IntStorage._ErrCnt_15,
+,7dd,1248,1263,1,0,0,,22A8A0,62A8A0,ff,o_sEH_PF_IntStorage._HostCnt_15,
+,7dd,1264,1295,1,0,0,µs,22A8A0,62A8A0,1ff,o_sEH_PF_IntStorage._Timestamp_15,
+,7dd,1296,1303,1,0,0,,22A8A0,62A8A0,1ff,o_sEH_PF_IntStorage._Temp_15,
+,7dd,1304,1319,1,0,0,,22A8A0,62A8A0,ff,o_sEH_PF_IntStorage._ErrID_16,
+,7dd,1320,1327,1,0,0,,22A8A0,62A8A0,ff,o_sEH_PF_IntStorage._ErrCnt_16,
+,7dd,1328,1343,1,0,0,,22A8A0,62A8A0,ff,o_sEH_PF_IntStorage._HostCnt_16,
+,7dd,1344,1375,1,0,0,µs,22A8A0,62A8A0,1ff,o_sEH_PF_IntStorage._Timestamp_16,
+,7dd,1376,1383,1,0,0,,22A8A0,62A8A0,1ff,o_sEH_PF_IntStorage._Temp_16,
+,7dd,1384,1399,1,0,0,,22A8A0,62A8A0,ff,o_sEH_PF_IntStorage._ErrID_17,
+,7dd,1400,1407,1,0,0,,22A8A0,62A8A0,ff,o_sEH_PF_IntStorage._ErrCnt_17,
+,7dd,1408,1423,1,0,0,,22A8A0,62A8A0,ff,o_sEH_PF_IntStorage._HostCnt_17,
+,7dd,1424,1455,1,0,0,µs,22A8A0,62A8A0,1ff,o_sEH_PF_IntStorage._Timestamp_17,
+,7dd,1456,1463,1,0,0,,22A8A0,62A8A0,1ff,o_sEH_PF_IntStorage._Temp_17,
+,7dd,1464,1479,1,0,0,,22A8A0,62A8A0,ff,o_sEH_PF_IntStorage._ErrID_18,
+,7dd,1480,1487,1,0,0,,22A8A0,62A8A0,ff,o_sEH_PF_IntStorage._ErrCnt_18,
+,7dd,1488,1503,1,0,0,,22A8A0,62A8A0,ff,o_sEH_PF_IntStorage._HostCnt_18,
+,7dd,1504,1535,1,0,0,µs,22A8A0,62A8A0,1ff,o_sEH_PF_IntStorage._Timestamp_18,
+,7dd,1536,1543,1,0,0,,22A8A0,62A8A0,1ff,o_sEH_PF_IntStorage._Temp_18,
+,7dd,1544,1559,1,0,0,,22A8A0,62A8A0,ff,o_sEH_PF_IntStorage._ErrID_19,
+,7dd,1560,1567,1,0,0,,22A8A0,62A8A0,ff,o_sEH_PF_IntStorage._ErrCnt_19,
+,7dd,1568,1583,1,0,0,,22A8A0,62A8A0,ff,o_sEH_PF_IntStorage._HostCnt_19,
+,7dd,1584,1615,1,0,0,µs,22A8A0,62A8A0,1ff,o_sEH_PF_IntStorage._Timestamp_19,
+,7dd,1616,1623,1,0,0,,22A8A0,62A8A0,1ff,o_sEH_PF_IntStorage._Temp_19,
+,7dd,1624,1639,1,0,0,,22A8A0,62A8A0,ff,o_sEH_PF_IntStorage._ErrID_20,
+,7dd,1640,1647,1,0,0,,22A8A0,62A8A0,ff,o_sEH_PF_IntStorage._ErrCnt_20,
+,7dd,1648,1663,1,0,0,,22A8A0,62A8A0,ff,o_sEH_PF_IntStorage._HostCnt_20,
+,7dd,1664,1695,1,0,0,µs,22A8A0,62A8A0,1ff,o_sEH_PF_IntStorage._Timestamp_20,
+,7dd,1696,1703,1,0,0,,22A8A0,62A8A0,1ff,o_sEH_PF_IntStorage._Temp_20,
+,7dd,1704,1719,1,0,0,,22A8A0,62A8A0,ff,o_sEH_PF_IntStorage._ErrID_21,
+,7dd,1720,1727,1,0,0,,22A8A0,62A8A0,ff,o_sEH_PF_IntStorage._ErrCnt_21,
+,7dd,1728,1743,1,0,0,,22A8A0,62A8A0,ff,o_sEH_PF_IntStorage._HostCnt_21,
+,7dd,1744,1775,1,0,0,µs,22A8A0,62A8A0,1ff,o_sEH_PF_IntStorage._Timestamp_21,
+,7dd,1776,1783,1,0,0,,22A8A0,62A8A0,1ff,o_sEH_PF_IntStorage._Temp_21,
+,7dd,1784,1799,1,0,0,,22A8A0,62A8A0,ff,o_sEH_PF_IntStorage._ErrID_22,
+,7dd,1800,1807,1,0,0,,22A8A0,62A8A0,ff,o_sEH_PF_IntStorage._ErrCnt_22,
+,7dd,1808,1823,1,0,0,,22A8A0,62A8A0,ff,o_sEH_PF_IntStorage._HostCnt_22,
+,7dd,1824,1855,1,0,0,µs,22A8A0,62A8A0,1ff,o_sEH_PF_IntStorage._Timestamp_22,
+,7dd,1856,1863,1,0,0,,22A8A0,62A8A0,1ff,o_sEH_PF_IntStorage._Temp_22,
+,7dd,1864,1879,1,0,0,,22A8A0,62A8A0,ff,o_sEH_PF_IntStorage._ErrID_23,
+,7dd,1880,1887,1,0,0,,22A8A0,62A8A0,ff,o_sEH_PF_IntStorage._ErrCnt_23,
+,7dd,1888,1903,1,0,0,,22A8A0,62A8A0,ff,o_sEH_PF_IntStorage._HostCnt_23,
+,7dd,1904,1935,1,0,0,µs,22A8A0,62A8A0,1ff,o_sEH_PF_IntStorage._Timestamp_23,
+,7dd,1936,1943,1,0,0,,22A8A0,62A8A0,1ff,o_sEH_PF_IntStorage._Temp_23,
+,7dd,1944,1959,1,0,0,,22A8A0,62A8A0,ff,o_sEH_PF_IntStorage._ErrID_24,
+,7dd,1960,1967,1,0,0,,22A8A0,62A8A0,ff,o_sEH_PF_IntStorage._ErrCnt_24,
+,7dd,1968,1983,1,0,0,,22A8A0,62A8A0,ff,o_sEH_PF_IntStorage._HostCnt_24,
+,7dd,1984,2015,1,0,0,µs,22A8A0,62A8A0,1ff,o_sEH_PF_IntStorage._Timestamp_24,
+,7dd,2016,2023,1,0,0,,22A8A0,62A8A0,1ff,o_sEH_PF_IntStorage._Temp_24,
+,7dd,2024,2039,1,0,0,,22A8A0,62A8A0,ff,o_sEH_PF_IntStorage._ErrID_25,
+,7dd,2040,2047,1,0,0,,22A8A0,62A8A0,ff,o_sEH_PF_IntStorage._ErrCnt_25,
+,7dd,2048,2063,1,0,0,,22A8A0,62A8A0,ff,o_sEH_PF_IntStorage._HostCnt_25,
+,7dd,2064,2095,1,0,0,µs,22A8A0,62A8A0,1ff,o_sEH_PF_IntStorage._Timestamp_25,
+,7dd,2096,2103,1,0,0,,22A8A0,62A8A0,1ff,o_sEH_PF_IntStorage._Temp_25,
+,7dd,2104,2119,1,0,0,,22A8A0,62A8A0,ff,o_sEH_PF_IntStorage._ErrID_26,
+,7dd,2120,2127,1,0,0,,22A8A0,62A8A0,ff,o_sEH_PF_IntStorage._ErrCnt_26,
+,7dd,2128,2143,1,0,0,,22A8A0,62A8A0,ff,o_sEH_PF_IntStorage._HostCnt_26,
+,7dd,2144,2175,1,0,0,µs,22A8A0,62A8A0,1ff,o_sEH_PF_IntStorage._Timestamp_26,
+,7dd,2176,2183,1,0,0,,22A8A0,62A8A0,1ff,o_sEH_PF_IntStorage._Temp_26,
+,7dd,2184,2199,1,0,0,,22A8A0,62A8A0,ff,o_sEH_PF_IntStorage._ErrID_27,
+,7dd,2200,2207,1,0,0,,22A8A0,62A8A0,ff,o_sEH_PF_IntStorage._ErrCnt_27,
+,7dd,2208,2223,1,0,0,,22A8A0,62A8A0,ff,o_sEH_PF_IntStorage._HostCnt_27,
+,7dd,2224,2255,1,0,0,µs,22A8A0,62A8A0,1ff,o_sEH_PF_IntStorage._Timestamp_27,
+,7dd,2256,2263,1,0,0,,22A8A0,62A8A0,1ff,o_sEH_PF_IntStorage._Temp_27,
+,7dd,2264,2279,1,0,0,,22A8A0,62A8A0,ff,o_sEH_PF_IntStorage._ErrID_28,
+,7dd,2280,2287,1,0,0,,22A8A0,62A8A0,ff,o_sEH_PF_IntStorage._ErrCnt_28,
+,7dd,2288,2303,1,0,0,,22A8A0,62A8A0,ff,o_sEH_PF_IntStorage._HostCnt_28,
+,7dd,2304,2335,1,0,0,µs,22A8A0,62A8A0,1ff,o_sEH_PF_IntStorage._Timestamp_28,
+,7dd,2336,2343,1,0,0,,22A8A0,62A8A0,1ff,o_sEH_PF_IntStorage._Temp_28,
+,7dd,2344,2359,1,0,0,,22A8A0,62A8A0,ff,o_sEH_PF_IntStorage._ErrID_29,
+,7dd,2360,2367,1,0,0,,22A8A0,62A8A0,ff,o_sEH_PF_IntStorage._ErrCnt_29,
+,7dd,2368,2383,1,0,0,,22A8A0,62A8A0,ff,o_sEH_PF_IntStorage._HostCnt_29,
+,7dd,2384,2415,1,0,0,µs,22A8A0,62A8A0,1ff,o_sEH_PF_IntStorage._Timestamp_29,
+,7dd,2416,2423,1,0,0,,22A8A0,62A8A0,1ff,o_sEH_PF_IntStorage._Temp_29,
+,7dd,24,39,1,0,0,°C,22A8C1,62A8C1,ff,EyeQTemperature.APP_EyeQTemperature1,
+,7dd,40,55,1,0,0,°C,22A8C1,62A8C1,ff,EyeQTemperature.APP_EyeQTemperature2,
+,7dd,56,63,1,0,0,°C,22A8C1,62A8C1,ff,EyeQTemperature.reserved,
+,7dd,64,71,1,0,0,°C,22A8C1,62A8C1,ff,EyeQTemperature.APP_Camera1_temperature_1,
+,7dd,72,79,1,0,0,,22A8C1,62A8C1,ff,EyeQTemperature.APP_Temperature_DDR,
+,7dd,80,95,1,0,0,,22A8C1,62A8C1,ff,EyeQTemperature.o_sPDR_PF_Temp_Eq4_Adc,
+,7dd,96,111,1,0,0,,22A8C1,62A8C1,ff,EyeQTemperature.o_sPDR_PF_Temp_Ddr_Adc,
+,7dd,24,39,1,0,0,,22EF01,62EF01,ff,Supplier_Fault_Code,1:EyeQEvt_DG_BootDiagMsgMissingErr;2:EyeQEvt_DG_ChallengeRepetitionErr;3:EyeQEvt_DG_DDRChipFailureErr;4:EyeQEvt_DG_EyeQSafetyMsgCRCErr;5:EyeQEvt_DG_EyeQStuckAtBISTErr;6:EyeQEvt_DG_EyeQStuckAtPARITYErr;7:EyeQEvt_DG_EyeQStuckAtPLLErr;8:EyeQEvt_DG_FatalErrAppCalErr;9:EyeQEvt_DG_FatalErrAppCamCCFT_CrcFailErr;10:EyeQEvt_DG_FatalErrAppErr;11:EyeQEvt_DG_FatalErrAppFSErr;12:EyeQEvt_DG_FatalErrAppGVPUstateTerErr;13:EyeQEvt_DG_FatalErrAppI2CVideoGrabFailErr;14:EyeQEvt_DG_FatalErrAppInitCameraInitErr;15:EyeQEvt_DG_FatalErrAppInitFailErr;16:EyeQEvt_DG_FatalErrAppPatternTestErr;17:EyeQEvt_DG_FatalErrApplI2cTimeoutErr;18:EyeQEvt_DG_FatalErrCamSelfResetErr;19:EyeQEvt_DG_FatalErrPLLCompErr;20:EyeQEvt_DG_FatalErrPVGeneralErr;21:EyeQEvt_DG_FatalErrPVverificationErr;22:EyeQEvt_DG_FlashMemoryFailureErr;23:EyeQEvt_DG_IPCEyeQCommDeadErr;24:EyeQEvt_DG_IPCEyeQInitCalErr;25:AutoCreatedDemEvent_EcuMConfiguration_ECUM_E_ALL_RUN_REQUESTS_KILLED;26:EyeQEvt_DG_IPCMECompatibilityErr;27:EyeQEvt_DG_InvalidRegionCodeErr;28:EyeQEvt_DG_LDWVerErr;29:EyeQEvt_DG_MissingFirstChallengeResponseErr;30:EyeQEvt_DG_MissingMsgErr;31:Reserved_Event;32:EyeQEvt_DG_SyncFrmIndexErr;33:EyeQEvt_DG_AppVerErr;34:EyeQEvt_DG_VehicleMsgTimeoutErr;35:EyeQEvt_DG_WrongChallengeResponseErr;36:IoHwAbEvt_PwrMgr_1V0PwrErr;37:IoHwAbEvt_PwrMgr_1V1PwrErr;38:IoHwAbEvt_PwrMgr_1V8PwrErr;39:IoHwAbEvt_PwrMgr_3V3MainPwrErr;40:IoHwAbEvt_PwrMgr_3V3PwrErr;41:IoHwAbEvt_PwrMgr_5V0PwrErr;42:IoHwAbEvt_PwrMgr_ImagerPwrErr;43:EyeQEvt_EyeQMgr_SysVerifiReqTRWErr;44:EyeQEvt_FS_SevereMisAlignPitchTimeoutErr;45:EyeQEvt_IPCDRV_BuffersMisalignmentErr;46:EyeQEvt_IPCDRV_PartialByteErr;47:EyeQEvt_IPC_ConsFrmNotRcvdErr;48:EyeQEvt_IPC_FrmCrcErr;49:EyeQEvt_IPC_ImproperFrmSizeErr;50:EyeQEvt_IPC_IncompleteMultiFrmErr;51:EyeQEvt_IPC_InvalidMESPHdrErr;52:EyeQEvt_IPC_MespRspTimeoutErr;53:EyeQEvt_IPC_RxBuffOverrunErr;54:EyeQEvt_IPC_UnKnwnAppIDErr;55:EyeQEvt_NvM_AutoFixCalPrimaryCrcErr;56:EyeQEvt_NvM_AutoFixCalSecondaryCrcErr;57:EyeQEvt_NvM_CamHwCalParamsCrcErr;58:EyeQEvt_NvM_CameraFocusedCrcErr;59:EyeQEvt_NvM_DriveSidePrimaryCrcErr;60:EyeQEvt_DG_CMNVerErr;61:EyeQEvt_NvM_DriveSideSecondaryCrcErr;62:EyeQEvt_NvM_EFLCrcErr;63:EyeQEvt_NvM_EyeQDataStatisticsCrcErr;64:EyeQEvt_NvM_EyeQSysCfgCrcErr;65:EyeQEvt_NvM_LastFSDataRcdPrimaryCrCErr;66:EyeQEvt_NvM_LastFSDataRcdSecondaryCrCErr;67:EyeQEvt_NvM_RegionCodePrimaryCrcErr;68:EyeQEvt_NvM_RegionCodeSecondaryCrcErr;69:EyeQEvt_NvM_SPCCalibrationPrimaryCrcErr;70:EyeQEvt_NvM_SPCCalibrationSecondaryCrcErr;71:EyeQEvt_NvM_SerialNumberPCBCrCErr;72:EyeQEvt_NvM_SetNextBootModeCrCErr;73:EyeQEvt_NvM_SetNextManualExposureValCrCErr;74:EyeQEvt_NvM_TagIDErr;75:EyeQEvt_NvM_ThermalShutdownParamsCrcErr;76:EyeQEvt_NvM_VehicleCalParamsCrcErr;77:EyeQEvt_ThermalDiag_AurixThermistorErr;78:EyeQEvt_ThermalDiag_DDRThermistorErr;79:EyeQEvt_ThermalDiag_EyeQThermistorErr;80:EyeQEvt_ThermalDiag_MainImagerThermistorErr;81:IoHwAbEvt_PwrMgr_VBATTErr;82:IoHwAbEvt_BoardRevInvalidErr;83:IoHwAbEvt_Heater_OpenCircuitErr;84:EyeQEvt_FS_OutOfFocusErr;85:EyeQEvt_EyeQMgr_SysVerifiReqErr;86:EyeQEvt_MiniCoreDumpErr;87:EyeQEvt_NvM_TAC2CalibrationSecondaryCrcErr;88:EyeQEvt_EyeQEDRAppError;89:IoHwAbEvt_ADC_ConverterDiagErr;90:EyeQEvt_NvM_TAC2CalibrationPrimaryCrcErr;91:IoHwAbEvt_PwrMgr_3V3_2V8PwrErr;92:EyeQEvt_FS_SevereMisAlignYawTimoutErr;93:IoHwAbEvt_ADC_BrokenWireDiagErr;94:EyeQEvt_NvM_SpeedFactorCalParamsCrcErr;95:IoHwAbEvt_PwrMgr_1V3PwrErr;96:EyeQEvt_EyeQMgr_EyeQOpModeTransErr;97:EyeQEvt_IoHwAb_ERROUTShortedtoGndErr;98:EyeQEvt_DG_EyeQFFSCorruptionErr;100:EyeQEvt_DG_CatalogIDInvalidErr;101:EyeQEvt_EyeQMgr_ERROUTFatalErr;102:SecurityEvt_EyeQSBS_AuthenticationErr;103:EyeQEvt_EyeQSUSD_SequenceErr;104:EyeQEvt_EyeQSUSD_BootAuthenticationErr;105:EyeQEvt_EyeQSUSD_AppAuthenticationErr;106:AutoCreatedDemEvent_NVM_E_INTEGRITY_FAILED;107:AutoCreatedDemEvent_NVM_E_LOSS_OF_REDUNDANCY;108:AutoCreatedDemEvent_NVM_E_QUEUE_OVERFLOW;109:AutoCreatedDemEvent_NVM_E_REQ_FAILED;110:AutoCreatedDemEvent_NVM_E_VERIFY_FAILED;111:AutoCreatedDemEvent_NVM_E_WRITE_PROTECTED;112:AutoCreatedDemEvent_NVM_E_WRONG_BLOCK_ID;113:AutoCreatedDemEvent_EcuMConfiguration_ECUM_E_CONFIGURATION_DATA_INCONSISTENT;114:EyeQEvt_DG_TFLSTVerErr;115:AutoCreatedDemEvent_EcuMConfiguration_ECUM_E_IMPROPER_CALLER;116:AutoCreatedDemEvent_EcuMConfiguration_ECUM_E_RAM_CHECK_FAILED;117:AutoCreatedDemEvent_EepInitConfiguration_EEP_E_COMPARE_FAILED;118:AutoCreatedDemEvent_EepInitConfiguration_EEP_E_READ_FAILED;120:AutoCreatedDemEvent_McuModuleConfiguration_MCU_E_CLOCK_FAILURE;121:EyeQEvt_IoHwAb_ERROUTShortedHighErr;122:EyeQEvt_IPC_FrmSeqErr;123:EyeQEvt_DG_MsgTimeOutErr;124:EyeQEvt_NvM_TargetCalParamsLimitsCrcErr;125:EyeQEvt_EyeQEDRReadError;126:EyeQEvt_NvM_SfrMtfvModeCrcErr;127:EyeQEvt_DG_LNREVerErr;128:EyeQEvt_IPCDRV_QSPI0StatusErrorFlagsErr;129:EyeQEvt_NvM_CamDistorParamsMainCrcErr;130:EyeQEvt_DG_FatalErrAppGrabCamFailedErr;131:EyeQEvt_DG_LNAPPVerErr;132:EyeQEvt_DG_TFLSPVerErr;134:MCU_E_CCU6_CLC_ENABLE_ERR;135:EyeQEvt_CMNMsgCrcErr;136:EyeQEvt_DG_FatalErrAppDdrDriftCompFailedErr;137:IoHwAbEvt_Heater_ShortToLoadErr;138:EyeQEvt_NvM_SafetyCriticalFuncConfigCrcErr;139:EyeQEvt_NvM_EnvironmentParamsCrcErr;140:EyeQEvt_DG_BOOTVerErr;141:EyeQEvt_DG_CONARVerErr;142:EyeQEvt_DG_FatalErrAppInitCamEepromErr;143:EyeQEvt_DG_HLBVerErr;144:EyeQEvt_DG_LNHSTVerErr;145:EyeQEvt_DG_LDMVerErr;146:EyeQEvt_DG_LSCSTVerErr;147:EyeQEvt_DG_AppDiagVerifiersNotOK;148:EyeQEvt_DG_HRVCVerErr;149:EyeQEvt_DG_HZDVerErr;150:EyeQEvt_DG_LNSTDVerErr;151:EyeQEvt_SafetyDiagBit04Err;152:EyeQEvt_DG_LNADJVerErr;153:EyeQEvt_SafetyDiagBit06Err;154:EyeQEvt_DG_SMNLINVerErr;155:SMU_E_SFF_FAILURE;156:SMU_E_SET_ALARM_STATUS_FAILURE;157:SMU_E_ACTIVATE_FSP_FAILURE;158:SMU_E_ACTIVATE_PES_FAILURE;159:SMU_E_RT_STOP_FAILURE;160:SMU_E_CORE_ALIVE_FAILURE;161:SMU_E_RELEASE_FSP_FAILURE;162:SMU_E_CLEAR_ALARM_STATUS_FAILURE;163:SMU_E_ACTIVATE_RUN_STATE_FAILURE;164:EyeQEvt_CALSTCWrongModeErr;165:EyeQEvt_SafetyDiagBit07Err;166:EyeQEvt_FLSFHdrCrcErr;167:EyeQEvt_FLSFObjCrcErr;168:MCU_E_PERIPHERAL_PLL_TIMEOUT_ERR;169:MCU_E_CLOCK_FAILURE;170:MCU_E_SYSTEM_PLL_TIMEOUT_ERR;171:MCU_E_SYSTEM_PLL_LOCK_LOSS;172:MCU_E_PERIPHERAL_PLL_LOCK_LOSS;173:MCU_E_PMSWCR_UPDATE_ERR;174:MCU_E_GTM_CLC_ENABLE_ERR;175:IoHwAbEvt_NvM_HeaterInfoCrcErr;176:EyeQEvt_SafetyDiagBit09Err;177:EyeQEvt_DG_FSPVerErr;178:MCU_E_CONVCTRL_CLC_ENABLE_ERR;179:EyeQEvt_IPCDRV_QSPI1StatusErrorFlagsErr;180:MCU_E_CCUCON_UPDATE_ERR;181:EyeQEvt_SafetyDiagBit11Err;182:IoHwAbEvt_Heater_OverCurrentErr;183:EyeQEvt_DG_FCFVRUVerErr;184:ADC_CLC_FAILURE;185:EyeQEvt_SafetyDiagBit13Err;187:EyeQEvt_DG_OBJTVerErr;188:EyeQEvt_SafetyDiagBit18Err;190:EyeQEvt_SafetyDiagBit21Err;191:EyeQEvt_DG_FCFVDVerErr;192:EyeQEvt_SafetyDiagBit24Err;193:MCU_E_CCU6_CLC_DISABLE_ERR;194:EyeQEvt_CALSTCHdrCrcErr;195:ADC_CONV_STOP_TIME;196:EyeQEvt_SafetyDiagBit25Err;197:EyeQEvt_DG_FatalErrAppCpsStlFailedErr;198:EyeQEvt_SafetyDiagBit26Err;199:EyeQEvt_SafetyDiagBit27Err;200:IoHwAbEvt_Heater_ShortToBattErr;201:MCU_E_GTM_CLC_DISABLE_ERR;202:EyeQEvt_DG_TFSVerErr;203:EyeQEvt_SafetyDiagBit29Err;204:MCU_E_GPT12_CLC_ENABLE_ERR;205:MCU_E_CONVCTRL_CLC_DISABLE_ERR;206:EyeQEvt_NvM_TAC2InitParamsCrcErr;207:EyeQEvt_DG_DFAVerErr;208:EyeQEvt_SafetyDiagBit30Err;209:AutoCreatedDemEvent_EepInitConfiguration_EEP_E_ERASE_FAILED;210:EyeQEvt_DG_SMNMRKVerErr;211:AutoCreatedDemEvent_EepInitConfiguration_EEP_E_WRITE_FAILED;212:EyeQEvt_DG_SAFETYVerErr;213:EyeQEvt_SafetyDiagBit31Err;214:EyeQEvt_DG_UnSupportedEyeQVersionErr;215:EyeQEvt_DG_SMNLNDVerErr;216:EyeQEvt_SafetyDiagBit33Err;217:EyeQEvt_CALSTCObjCrcErr;218:EyeQEvt_DG_CALDYNVerErr;219:EyeQEvt_SafetyDiagBit34Err;220:EyeQEvt_CALDYNObjCrcErr;221:EyeQEvt_SafetyDiagBit35Err;222:MCU_E_GPT12_CLC_DISABLE_ERR;223:EyeQEvt_DG_CALSTCVerErr;224:EyeQEvt_DG_SPVerErr;225:EyeQEvt_SafetyDiagBit36Err;226:EyeQEvt_DG_FatalErrEdrWroteToFlashErr;227:EyeQEvt_IPCDRV_QSPI2StatusErrorFlagsErr;228:EyeQEvt_SafetyDiagBit37Err;229:EyeQEvt_NvM_SecurityRNGInitCountCrcErr;230:EyeQEvt_DG_LSCRFVerErr;231:EyeQEvt_SafetyDiagBit38Err;232:EyeQEvt_DG_SFRVerErr;233:EyeQEvt_SafetyDiagBit39Err;234:EyeQEvt_DG_LSCVCVerErr;235:EyeQEvt_SafetyDiagBit40Err;236:EyeQEvt_CALDYNHdrCrcErr;237:EyeQEvt_SafetyDiagBit42Err;238:EyeQEvt_SafetyDiagBit43Err;239:EyeQEvt_CALDYNWrongModeErr;240:EyeQEvt_DG_RPFLVerErr;241:IoHwAbEvt_NvM_TagIDErr;242:EyeQEvt_DG_FLSFVerErr;243:EyeQEvt_ThermalDiag_AurixDieErr;244:EyeQEvt_SafetyDiagBit44Err;245:EyeQEvt_SafetyDiagBit45Err;246:EyeQEvt_SafetyDiagBit47Err;247:EyeQEvt_SafetyDiagBit48Err;248:EyeQEvt_SafetyDiagBit49Err;249:EyeQEvt_SafetyDiagBit50Err;250:EyeQEvt_SafetyDiagBit51Err;251:EyeQEvt_SafetyDiagBit52Err;252:EyeQEvt_SafetyDiagBit53Err;253:EyeQEvt_SafetyDiagBit54Err;254:EyeQEvt_EyeQMsgSizeMismatch;255:IoHwAbEvt_ADC_PullDownDiagErr;256:IoHwAbEvt_ExtFlashFailure;257:EyeQEvt_EyeQInputSignalIntegrityErr;258:EyeQ_Permanent_Fault;259:EyeQ_BOOT_Flash2_Man_Code;260:CANFD_DTC_Camera_Airbag_InvalidData;261:CANFD_DTC_Camera_BCM_FrameTimeout;262:CANFD_DTC_Camera_BCM_InvalidData;263:CANFD_DTC_Camera_CDM_InvalidData;264:CANFD_DTC_Camera_ECM_FrameTimeout;265:CANFD_DTC_Camera_CDM_FrameTimeout;266:CANFD_DTC_Camera_Meter_FrameTimeout;267:CANFD_DTC_Camera_Multimedia_FrameTimeout;268:ApplEvt_CANIN_BusOff_CANFD;269:CANFD_DTC_Camera_Multimedia_InvalidData;270:CANFD_DTC_Camera_SWA_FrameTimeout;271:CANFD_DTC_Camera_SWA_InvalidData;272:ApplEvt_Camera_Misalignement;273:CANFD_DTC_Camera_Meter_InvalidData;274:CANFD_DTC_Camera_4WS_FrameTimeout;275:CANFD_DTC_Camera_ADAS_InvalidData;276:CANFD_DTC_Camera_4WS_InvalidData;277:DTCMux_CANFD_FrameTimeout_ACU_A102C_FD;278:CANFD_DTC_Camera_ATCU_InvalidData;279:CANFD_DTC_Camera_Airbag_FrameTimeout;280:DTCMux_CANFD_FrameTimeout_STRG_SWA;281:DTCMux_CANFD_FrameTimeout_CDM_A112_FD;282:DTCMux_IC_FrameTimeout_ADAS_A2;283:DTCMux_IC_FrameTimeout_ATCU_A3;284:DTCMux_CANFD_FrameTimeout_ECM_A06C_FD;285:DTCMux_IC_FrameTimeout_BCM_A4;286:DTCMux_IC_FrameTimeout_BSWL_A1;287:DTCMux_CANFD_FrameTimeout_BCM_HVAC_A6_FD;288:DTCMux_IC_FrameTimeout_BSWR_A1;289:DTCMux_IC_FrameTimeout_ECM_A3;291:DTCMux_IC_FrameTimeout_EPS_A1;292:DTCMux_IC_FrameTimeout_FWS_R3;293:DTCMux_IC_FrameTimeout_IVI_UserSetPref_A2;294:DTCMux_CANFD_FrameTimeout_ECM_A114_FD;295:DTCMux_IC_FrameTimeout_METER_A3;296:DTCMux_IC_FrameTimeout_RADAR_A1;297:DTCMux_IC_FrameTimeout_STRG_A1;298:DTCMux_IC_FrameTimeout_USM_A1;299:DTCMux_CANFD_FrameTimeout_IVI_TIME_R1_FD;300:DTCMux_IC_FrameTimeout_VDC_A3;301:DTCMux_ITS_FrameTimeout_RADAR_ITS_A1;302:DTCMux_CANFD_FrameTimeout_IVI_MM_NAV_CARTO_R1_FD;303:DTC_Camera_4WS_FrameTimeout;305:DTC_Camera_BSWR_FrameTimeout;306:DTC_Camera_ADAS_FrameTimeout;307:DTCMux_CANFD_FrameTimeout_IVI_UserSetPref_A2_FD;308:DTC_Camera_ADAS_InvalidData;309:DTC_Camera_ATCU_FrameTimeout;310:DTCMux_CANFD_FrameTimeout_VDC_ESP_A116C_FD;311:DTC_Camera_ATCU_InvalidData;312:DTC_Camera_Airbag_FrameTimeout;313:DTC_Camera_Airbag_InvalidData;314:DTCMux_CANFD_FrameTimeout_IVI_MultiDrive_A1_FD;315:DTC_Camera_BCM_FrameTimeout;316:DTC_Camera_BCM_InvalidData;317:DTCMux_CANFD_FrameTimeout_METER_UserSetPref_A2_FD;318:DTC_Camera_BSWL_FrameTimeout;319:DTC_Camera_BSWL_InvalidData;320:DTC_Camera_BSWR_InvalidData;321:DTC_Camera_ECM_FrameTimeout;322:DTC_Camera_ECM_InvalidData;323:DTC_Camera_VDC_InvalidData;324:ApplEvt_FltEDRConfigInvalid;325:DTC_Camera_EPS_FrameTimeout;326:DTCMux_CANFD_FrameTimeout_FWS_A101_FD;327:DTC_Camera_EPS_InvalidData;328:DTC_Camera_IDM_FrameTimeout;329:ApplEvt_Sensor_Blockage;331:ApplEvt_Weather_Disturbances_Dev;332:ApplEvt_Out_of_Focus;333:DTCMux_CANFD_FrameTimeout_VDC_ESP_A114_FD;334:DTC_Camera_BCM_Clock_Frozen;335:DTC_Camera_EPS_Clock_Frozen;336:DTC_Camera_HEVC_ATCU_FrameTimeout;337:DTC_Camera_HEVC_ATCU_InvalidData;339:DTC_Camera_HEVC_ECM_InvalidData;340:DTC_Camera_IDM_InvalidData;341:DTCMux_CANFD_FrameTimeout_BCM_A13C_FD;342:CANFD_DTC_Camera_BCM_CRC_Error;343:DTCMux_CANFD_FrameTimeout_ATCU_A108C_FD;344:CANFD_DTC_Camera_BCM_Clock_Frozen;345:CANFD_DTC_Camera_ECM_Clock_Frozen;346:DTCMux_CANFD_FrameTimeout_BCM_A12C_FD;347:CANFD_DTC_Camera_ECM_CRC_Error;348:CANFD_DTC_Camera_HEVC_ECM_InvalidData;349:CANFD_DTC_Camera_HEVC_ECM_FrameTimeout;350:CANFD_DTC_Camera_ADAS_Clock_Frozen;351:CANFD_DTC_Camera_VDC_Clock_Frozen;352:CANFD_DTC_Camera_VDC_CRC_Error;353:CANFD_DTC_Camera_4WS_Clock_Frozen;354:CANFD_DTC_Camera_4WS_CRC_Error;355:CANFD_DTC_Camera_ADAS_CRC_Error;356:CANFD_DTC_Camera_ATCU_Clock_Frozen;357:CANFD_DTC_Camera_ATCU_CRC_Error;358:DTCMux_CANFD_FrameTimeout_METER_A104C_FD;359:DTCMux_CANFD_FrameTimeout_HEVC_ATCU_A108C_FD;360:DTCMux_CANFD_FrameTimeout_USM_A101C_FD;361:CANFD_DTC_Camera_HEVC_ATCU_FrameTimeout;362:CANFD_DTC_Camera_HEVC_ATCU_InvalidData;363:CANFD_DTC_Camera_USM_Clock_Frozen;364:CANFD_DTC_Camera_USM_CRC_Error;365:DTC_Camera_Meter_FrameTimeout;366:DTC_Camera_Meter_InvalidData;367:DTC_Camera_Multimedia_FrameTimeout;368:DTC_Camera_Radar_InvalidData;369:DTC_Camera_USM_FrameTimeout;370:DTCMux_CANFD_FrameTimeout_VDC_ESP_A117C_FD;371:DTC_Camera_USM_InvalidData;372:DTC_Camera_Multimedia_InvalidData;373:DTC_Camera_Radar_FrameTimeout;374:DTC_Camera_VDC_Clock_Frozen;375:DTC_Camera_VDC_CRC_Error;376:DTC_Camera_VDC_FrameTimeout;377:DTCMux_CANFD_FrameTimeout_ADAS_A14C_FD;378:DTCMux_CANFD_FrameTimeout_ADAS_A15C_FD;379:DTCMux_CANFD_FrameTimeout_ADAS_ACU_A06C_FD;380:ApplEvt_ECU_IncompleteCoding;382:ApplEvt_Oily_Windshield_Dev;384:DTCMux_CANFD_FrameTimeout_HEVC_ECM_A06C_FD;385:DTCMux_CANFD_FrameTimeout_HEVC_ECM_A07C_FD;386:DTCMux_IC_FrameTimeout_ATCU_A3_HEVC;387:DTC_Camera_4WS_CRC_Error;388:DTC_Camera_4WS_Clock_Frozen;389:CANFD_DTC_Camera_HEVC_ATCU_CRC_Error;390:CANFD_DTC_Camera_HEVC_ATCU_Clock_Frozen;391:WatchDogFault;392:Appl_CRCCheckFailed;393:DTCMux_IC_FrameTimeout_ECM_A3_HEVC;394:DTCMux_CANFD_FrameTimeout_HEVC_ECM_A114_FD;395:ApplEvt_CANIN_BusOff_ICCANC1A;396:ApplEvt_CANIN_BusOff_ITSCAN;397:ApplEvt_ECU_IncompleteConfig;398:ApplEvt_ECU_Overheating;399:ApplEvt_Ethernet_Off;400:ApplEvt_LDW_Switch_open_circuit;401:ApplEvt_LDW_Switch_jammed;402:ApplEvt_LDW_Switch_short_circuit_to_Vbat;403:ApplEvt_LDW_Switch_short_circuit_to_ground;404:ApplEvt_U_Battery_High;405:ApplEvt_U_Battery_Low;406:DTCMux_CANFD_FrameTimeout_ADAS_ACU_A08C_FD;407:DTCMux_CANFD_FrameTimeout_ADAS_ACU_A117C_FD;408:DTCMux_CANFD_FrameTimeout_ADAS_GlobalTimeStamp_Frame_FD;409:CANFD_DTC_Camera_ADAS_FrameTimeout;410:CANFD_DTC_Camera_ECM_InvalidData;411:CANFD_DTC_Camera_VDC_InvalidData;412:CANFD_DTC_Camera_ATCU_FrameTimeout;413:CANFD_DTC_Camera_USM_FrameTimeout;414:CANFD_DTC_Camera_USM_InvalidData;415:CANFD_DTC_Camera_VDC_FrameTimeout;416:CANFD_DTC_Camera_HEVC_ECM_Clock_Frozen;417:DTCMux_IC_FrameTimeout_ACU_A2;418:DTCMux_IC_FrameTimeout_HVAC_A6;419:DTCMux_IC_FrameTimeout_MM_NAV_CARTO_R1;420:DTCMux_IC_FrameTimeout_MULTIDRIVE_A1;421:CANFD_DTC_Camera_HEVC_ECM_CRC_Error;422:DTCMux_CANFD_FrameTimeout_IVI_R106_FD
+,7dd,24,151,1,0,0,,22F010,62F010,4ff,Fingerprint,
+,7dd,24,103,1,0,0,,22F011,62F011,2ff,IndexSrvData,
+,7dd,24,103,1,0,0,,22F012,62F012,2ff,Operational_Reference,
+,7dd,24,31,1,0,0,,22F014,62F014,ff,MAC_error_ECM.bit_status,
+,7dd,32,63,1,0,0,,22F014,62F014,2ff,MAC_error_ECM.Mileage,
+,7dd,64,111,1,0,0,,22F014,62F014,2ff,MAC_error_ECM.Full_ARC,
+,7dd,112,119,1,0,0,,22F014,62F014,ff,MAC_error_ECM.Synch_Failure_Counter,
+,7dd,24,55,0.01,0,2,km,22F0D0,62F0D0,4ff,Snapshot.DTC_Mileage_Last_Occurence,
+,7dd,24,31,1,0,0,,22F0D1,62F0D1,4ff,Snapshot.DTC_Occurence_Counter,
+,7dd,24,55,0.01,0,2,km,22F0D3,62F0D3,4ff,Snapshot.DTC_Mileage_First_Occurrence,
+,7dd,24,271,1,0,0,,22F180,62F180,4ff,BootVersion,
+,7dd,24,103,1,0,0,,22F187,62F187,2ff,vehicleManufacturerSparePartNumber,
+,7dd,24,103,1,0,0,,22F188,62F188,2ff,vehicleManufacturerECUSoftwareNumber,
+,7dd,24,103,1,0,0,,22F18A,62F18A,2ff,systemSupplierIdentifier,
+,7dd,24,183,1,0,0,,22F18C,62F18C,2ff,ECUSerialNumber,
+,7dd,24,159,1,0,0,,22F190,62F190,2ff,VIN,
+,7dd,24,103,1,0,0,,22F191,62F191,2ff,vehicleManufacturerECUHardwareNumber,
+,7dd,24,103,1,0,0,,22F192,62F192,2ff,systemSupplierECUHardwareNumber,
+,7dd,24,279,1,0,0,,22F194,62F194,2ff,systemSupplierECUSoftwareNumber,
+,7dd,24,279,1,0,0,,22F195,62F195,2ff,systemSupplierECUSoftwareVersionNumber,
+,7dd,24,31,1,0,0,,22F1A0,62F1A0,ff,diagnosticVersion,
+,7dd,24,103,1,0,0,,22F1A1,62F1A1,2ff,vehicleManufacturerSparePartNumber_N,
+,7dd,24,103,1,0,0,,22F1A2,62F1A2,2ff,ConfigurationDataReferenceAfterConfigurationProcess,

@@ -1,0 +1,5 @@
+a861,DSC_FAILURE
+c075,CAN_COMM_CIRCUIT
+e143,Communication Failure of EVC ECU
+e148,Communication Failure of ABS ECU
+e14f,Communication Failure of BCM ECU

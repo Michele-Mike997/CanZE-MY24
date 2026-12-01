@@ -1,0 +1,77 @@
+5b80,[C1B80] Calibration not completed
+5b81,[C1B81] Configuration not completed
+5b82,[C1B82] VMC Functional Abnormality
+5b83,[C1B83] Functional Abnormality VMC SafetyBag
+5b85,[C1B85] RollerBench manual Inhibition
+5b8b,[C1B8B] HNS Anomaly
+5b8c,[C1B8C] BMS Anomaly
+5b8d,[C1B8D] ADAS-AVM Anomaly
+5b8e,[C1B8E] METER_A104SC_FD_METER_A104 Clock abnormality
+5b8f,[C1B8F] USM Anomaly
+5b90,[C1B90] EPS Anomaly
+5b91,[C1B91] 4WS Anomaly
+5b92,[C1B92] BRAKE CONTROL SYSTEM Anomaly
+5b93,[C1B93] ENGINE/HEVC SYSTEM Anomaly
+5b94,[C1B94] ATCU SYSTEM Anomaly
+5b96,[C1B96] ADAS SYSTEM Anomaly
+5b97,[C1B97] BCM SYSTEM Anomaly
+5b98,[C1B98] WheelTorque Anomaly
+5b99,[C1B99] STBW_A101 Clock abnormality
+5b9a,[C1B9A] FRCAMERA_A111SC_FD_FRCAMERA_A111 Clock abnormality
+5ba1,[C1BA1] SONAR Anomaly
+5ba2,[C1BA2] STRG Anomaly
+5bb4,[C1BB4] CDM HW internal failure
+5bbe,[C1BBE] Current Anomaly FR
+5bbf,[C1BBF] Current Anomaly FL
+5bc0,[C1BC0] Airsusp Access Height switch
+5bc1,[C1BC1] Airsusp Luggage Upper switch
+5bc2,[C1BC2] Airsusp Luggage Lower switch
+5bc3,[C1BC3] CAN abnormality AirSUSP_N103 Clock abnormality
+5bc4,[C1BC4] vDIAG_AIRSUSP_HEIGHT_SENSOR_ERR = Permanent Failure (0b11)
+5bc7,[C1BC7] Current Anomaly RR
+5bc8,[C1BC8] Current Anomaly RL
+5bc9,[C1BC9] ECM/HEVC SYSTEM Anomlay
+5bca,[C1BCA] VDC SYSTEM Clock Anomaly
+5bcc,[C1BCC] BCM_StopLampDiagnosis Failure
+c076,[U0076] CAN Comm Fail (CH1-CAN)
+c07a,[U007A] CAN COMM Fail (PT-CAN)
+d327,[U1327] MAC Key
+da30,[U1A30] ECM/HEVC Anomaly
+da31,[U1A31] VDC Anomaly
+dcb0,[U1CB0] MAC ARC full
+e118,[U2118] HFM (Intelligent Key) Anomaly
+e140,[U2140] ECM Anomaly/ Error MAC
+e141,[U2141] ATCU Comm Fail Mac
+e143,[U2143] ECM/HEVC Anomaly/ Error Mac
+e14e,[U214E] Meter Anomaly
+e14f,[U214F] BCM Anomaly / Error MAC
+e152,[U2152] ADAS Anomaly / Error MAC
+e154,[U2154] IVI Anomaly
+e15b,[U215B] USM Anomaly
+e165,[U2165] SONAR Anomaly / Error MAC
+e16b,[U216B] FRCAMERA_A111SC_FD_FRCAMERA_A111 CAN abnormality
+e18b,[U218B] BMS Anomaly
+e248,[U2248] VDC Anomaly
+e319,[U2319] STBW_A101 abnormality
+e34a,[U234A] (AWD/4WD) Anomaly
+e356,[U2356] STRG_A1 abnormality
+e359,[U2359] EPS Anomaly
+e448,[U2448] VDC Anomaly
+e4a6,[U24A6] HNS Anomaly
+e541,[U2541] ATCU Anomaly
+e543,[U2543] ATCU/HEVC Anomaly
+e675,[U2675] AVM Anomaly
+ea03,[U2A03] CAN Comm fail (CH-FD)
+ea0a,[U2A0A] CAN Comm fail (ITS6-FD)
+ea0b,[U2A0B] CAN Comm fail (CH2-CAN)
+ea0e,[U2A0E] CAN Comm fail (CH2-FD)
+ea16,[U2A16] CH3-CAN communication system abnormality
+ea17,[U2A17] CH3-FD communication system abnormality
+ee43,[U2E43] HEVC CAN Comm fail (MAC)
+ee52,[U2E52] ADAS_A17SC_FD/ADAS_A140 abnormality
+ee65,[U2E65] SONAR_A06SC_FD Anomaly / Error MAC
+ee6b,[U2E6B] FrCamADAS_R103_FD absent
+ee75,[U2E75] AVM_A10SC_FD Anomaly / Error MAC
+ef04,[U2F04] 4WS CAN abnormality
+ef4a,[U2F4A] 4WD CAN Anomaly
+efbe,[U2FBE] CAN abnormality AirSUSP_N103

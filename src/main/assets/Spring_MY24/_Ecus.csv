@@ -1,0 +1,28 @@
+# Nome Descrittivo, ID Renault, Network (una o poiù), da ECU-ID (usato in fields), a ECU-ID, Sigla ECU, Alias(uno o più), ID risposta GetDtc (uno o più), Sessione richiesta
+# Se c'è più di un valore, separarli con punto e virgola
+#
+# 29 bit systems
+ABS-VDC,0,,18daf12d,18da2df1,ABS-VDC,ESC;ABS,5901ff,5003,0
+Vehicle Controle Module,0,,18daf1da,18dadaf1,EVC-HCM-VCM,EVC;SCH,5901ff,5003,0
+Lithium Battery Controller,0,,18daf1db,18dadbf1,LBC,-,5901ff,5003,0
+Lithium Battery Controller 2,0,,18daf1dc,18dadcf1,LBC2,-,5901ff,5003,0
+Battery Charger Block,0,,18daf1dd,18daddf1,BCB-OBC,BCB,5901ff,5003,0
+INV-ME,0,,18daf1df,18dadff1,INV-ME,-,5901ff,5003,0
+# 11 bit systems
+Integrated Dynamics Control Module,0,,700,70c,IDM,-,5901ff,5003,0
+Audio Unit,0,,732,712,RADIO,-,5901ff,5003,0
+Vehicle stability control,0,,761,73f,VSP,VSC,5901ff,5003,0
+Electrical Power Steering,0,,762,742,EPS,PAS,5901ff,5003,0
+Master Cluster,0,,763,743,TDB,CLUSTER;BIC,5901ff,5003,0
+Climate Control,0,,764,744,HVAC,CLIM;CLIMA;CLIMBOX,5901ff,5003,0
+Body Control Module,0,,765,745,UCH,BCM;UCH,5901ff,5003,0
+U Safety Module,0,,76d,74d,USM,UPC;UCM,5901ff,5003,0
+Parking Sonar,0,,76e,74e,SONAR,-,5901ff,5003,0
+Data Communication Module,0,,7da,7ca,DCM,TCU,5901ff,5003,0
+Front Camera,0,,7dd,7dc,FCAM,-,5901ff,5003,0
+# Solo su modello Extreme - no Expression
+Multimedia Interface Unit,0,,734,714,MIU,-,5901ff,5003,0
+Navigation-UCC-ITM,0,,767,747,Navigation-UCC-ITM,-,5901ff,5003,0
+# 0x800 - 0x8ff is reserved for CanZE's virtuals
+VirtualField computer,9999,V,800,800,VFC,-,,5003,0
+FreeFields,9998,V,801,801,FFC,-,,5003,0

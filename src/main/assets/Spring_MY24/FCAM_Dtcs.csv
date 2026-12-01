@@ -1,0 +1,112 @@
+5f04,Crash in previous mission
+5f10,AEB _CrashDetectionOutOfOrder
+5f44,BCM Function Failure
+5f48,AEB_BrakingPerformanceStatus
+5f49,Handsoff uncalibration
+5f51,ACC Failure
+5f76,SwaSensorInternalStatus NOK
+6500,ECU_InternalFailure_permanent
+6501,ECU_Overheating
+6502,ECU_Incomplete_Configuration
+6503,Camera Misalignement
+6504,Sensor Blockage
+6505,Out of Focus
+6506,ECU_InternalFailure_temporary
+6507,Power_Voltage_Disturbance
+6508,Incomplete coding
+6509,SBS auth
+650b,CustomShield ButtonFailure
+6510,BCM error
+6513,VDC error
+6514,Meter error
+6515,EBA Error
+6516,IVI error
+6517,EPS Error
+6518,ATCU Error
+6519,EPKB Error
+651a,HVAC Error
+651b,USM error
+6521,ECM error
+6529,ACU error
+6530,HEVC Error
+6532,FWD Error
+6533,HFM Error
+6536,AVM Error
+6537,CDM Error
+6538,SRFR2 Error
+6539,SONAR Error
+654a,STRG Error
+654b,IVC Error
+6550,ACC_SYS_CFG_ISSUE
+6551,ACC_VAR_CFG_ISSUE
+6552,ACC_NVM_ISSUE
+6553,ACC_E2E_ISSUE
+6554,ACC_GEN_INPUT_DATA_ISSUE
+6555,ACC_ME4_INPUT_DATA_ISSUE
+6556,ACC_GEN_PLF_ISSUE
+6557,ACC_GEN_ISSUE
+6560,ERRH_ISA_Interior
+6561,ERRH_ISA_Exterior_Blur_Image
+6562,ERRH_ISA_Exterior_Low_Sun
+6563,ERRH_ISA_Exterior_Splashes
+6564,ERRH_ISA_Exterior_Frozen_WSH
+6565,ERRH_ISA_Exterior_FOG
+6566,ERRH_ISA_Reconstructor_Init_TimeOut
+6567,ERRH_ISA_Reconstructor_Missing_ADASIS_Data
+6568,ERRH_ISA_Reconstructor_Error
+6573,Weather Disturbances
+6576,Oily Windshield
+6577,Heater_element
+6578,DMC Error
+d327,MAC virgin key
+dcb0,ARC Overflow
+e112,DTC_MUX_EBA
+e118,DTC_MUX_HFM
+e140,DTC_MUX_ECM_A8
+e141,DTC_MUX_ATCU_A3
+e143,DTC_MUX_HEVC
+e148,DTC_MUX_VDC_A3
+e14a,DTC_MUX_FWD
+e14e,DTC_MUX_METER_A3
+e14f,DTC_MUX_BCM_A4
+e150,DTC_MUX_ACU
+e154,DTC_MUX_IVI_A5
+e155,DTC_MUX_EPKB_A1
+e159,DTC_MUX_EPS_R4
+e15d,DTC_MUX_TCU
+e165,DTC_MUX_SONAR_
+e175,DTC_MUX_AVM_A8
+e176,DTC_MUX_CDM_A3
+e1a0,DTC_MUX_HVAC
+e28a,DTC_MUX_SRFR2 ERROR
+e29d,DTC_MUX_DMC ERROR
+e36c,DTC_MUX_SRRL
+e36e,DTC_MUX_SRRR
+e440,DTC_MUX_ECM
+e441,DTC_MUX_ATCU
+e448,DTC_MUX_VDC_
+e44e,DTC_MUX_METER
+e44f,DTC_MUX_BCM
+e454,DTC_MUX_IVI
+e455,DTC_MUX_EPKB
+e456,DTC_MUX_STRG
+e459,DTC_MUX_EPS
+e45b,DTC_MUX_USM
+e465,DTC_MUX_SONAR
+e475,DTC_MUX_AVM
+e476,DTC_MUX_CDM
+ea04,ITS1_CAN_ComFailure
+ea05,ITS4_CAN_ComFailure
+ea07,ITS2_CAN_ComFailure
+ea08,ITS3_CAN_ComFailure
+fd01,ECU Memory Block 01
+fd02,ECU Memory Block 02
+fd03,ECU Memory Block 03
+fd04,ECU Memory Block 04
+fd05,ECU Memory Block 05
+fd06,ECU Memory Block 06
+fd07,ECU Memory Block 07
+fd08,ECU Memory Block 08
+fd09,ECU Memory Block 09
+fd10,ECU Memory Block 10
+fd11,ECU Memory Block 11

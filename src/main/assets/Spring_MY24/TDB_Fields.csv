@@ -1,0 +1,980 @@
+,763,0,0,1,0,0,,1001,5001,ff,StartDiagnosticSession.Default,
+,763,0,0,1,0,0,,1003,5003,ff,StartDiagnosticSession.Extended,
+,763,24,31,1,0,0,,220101,620101,ff,Language_CF,0:Albanese;1:Arabic;2:Bulgarian;3:Chinese Mandarin(Simplified Chinese character);4:Croatian;5:Czech;6:Danish;7:Dutch;8:English (UK);9:Estonian;10:Finnish;11:French;12:German;13:Greek;14:Hebrew;15:Hindi;16:Hungarian;17:Indonesian (Bahasa);18:Italian;19:Japanese;20:Korean;21:Latvian;22:Lithuanian;23:Norwegian;24:Persian (Farsi / Iranian);25:Polish;26:Portuguese (Portugal);27:Portuguese Brazilian;28:Romanian;29:Russian;30:Serbian;31:Slovakian;32:Slovenian;33:Spanish (Castillan);34:Spanish Latin American (also Mexican);35:Swedish;36:Turkish;37:Ukrainian;38:Vietnamese;39:Predisposal for later evolutions (positive answer);255:Not used
+,763,24,31,1,0,0,,220102,620102,ff,GearboxType_CF,0:Manual gearbox;1:Automatic gearbox (Pluristable PRND);2:Automatic gearbox (ShiftByWire H-grid);3:Automatic gearbox (I-Shifter ICE PRND);4:Automatic gearbox (I-Shifter EV/PHEV PRNDB);5:Automatic gearbox (Pluristable PRNDL --> CVT);6:Automatic gearbox (Pluristable PRNDB --> EV/PHEV);7:Reserved;8:Automatic gearbox (I-Shifter ICE RND);9:Automatic gearbox (I-Shifter EV/PHEV RNDB)
+,763,24,31,1,0,0,,220103,620103,ff,CarburationType_CF,0:Petrol;1:Diesel;2:GNC;3:GPL;4:Petrol/GNC;5:Petrol/GPL;6:PHEV;7:EV;8:HEV;9:Hydrogen;10:Petrol/GPL/eAWD
+,763,24,31,1,0,0,,220104,620104,ff,DistanceUnit_CF,0:km;1:miles
+,763,24,31,1,0,0,,220105,620105,ff,VolumeUnit_CF,0:litre;1:gallon UK;2:gallon US
+,763,24,31,1,0,0,,220106,620106,ff,TripComputerType_CF,0:without Trip Computer;1:volume/mileage full;2:mileage/volume full;3:volume/mileage partial;4:mileage/volume partial
+,763,24,31,1,0,0,,220107,620107,ff,TyrePressureUnit_CF,0:bar;1:psi
+,763,24,31,1,0,0,,220108,620108,ff,VehicleGUIStyle_CF,0:Hatchback;1:Sedan;2:SUV;3:LCV/CDV
+,763,24,31,1,0,0,,220109,620109,ff,FrontSBRInhibition_CF,0:Front SBR not inhibited;1:Front SBR inhibited
+,763,24,31,1,0,0,,22010A,62010A,ff,ParkingBrakeType_CF,0:Manual Parking Brake;1:Assisted Parking Brake
+,763,24,24,1,0,0,,22010B,62010B,ff,TelltaleAutotestP1_CF.ABS,0:Not autotested;1:Autotested
+,763,25,25,1,0,0,,22010B,62010B,ff,TelltaleAutotestP1_CF.ESC,0:Not autotested;1:Autotested
+,763,26,26,1,0,0,,22010B,62010B,ff,TelltaleAutotestP1_CF.ESC_OFF,0:Not autotested;1:Autotested
+,763,27,27,1,0,0,,22010B,62010B,ff,TelltaleAutotestP1_CF.TPMS,0:Not autotested;1:Autotested
+,763,28,28,1,0,0,,22010B,62010B,ff,TelltaleAutotestP1_CF.StopStart_Unavailable,0:Not autotested;1:Autotested
+,763,29,29,1,0,0,,22010B,62010B,ff,TelltaleAutotestP1_CF.EPS,0:Not autotested;1:Autotested
+,763,30,30,1,0,0,,22010B,62010B,ff,TelltaleAutotestP1_CF.Airbag,0:Not autotested;1:Autotested
+,763,31,31,1,0,0,,22010B,62010B,ff,TelltaleAutotestP1_CF.HFP,0:Not autotested;1:Autotested
+,763,32,32,1,0,0,,22010B,62010B,ff,TelltaleAutotestP1_CF.GAS_LPG,0:Not autotested;1:Autotested
+,763,33,33,1,0,0,,22010B,62010B,ff,TelltaleAutotestP1_CF.FCW,0:Not autotested;1:Autotested
+,763,34,34,1,0,0,,22010B,62010B,ff,TelltaleAutotestP1_CF.UREA,0:Not autotested;1:Autotested
+,763,35,35,1,0,0,,22010B,62010B,ff,TelltaleAutotestP1_CF.Electrical_Failure,0:Not autotested;1:Autotested
+,763,36,36,1,0,0,,22010B,62010B,ff,TelltaleAutotestP1_CF.HV_Battery_too_hot,0:Not autotested;1:Autotested
+,763,38,38,1,0,0,,22010B,62010B,ff,TelltaleAutotestP1_CF.AEBS_failure_OFF,0:Not autotested;1:Autotested
+,763,39,39,1,0,0,,22010B,62010B,ff,TelltaleAutotestP1_CF.MiniFlex,0:Not autotested;1:Autotested
+,763,40,40,1,0,0,,22010B,62010B,ff,TelltaleAutotestP1_CF.MinorBrakingFailure,0:Not autotested;1:Autotested
+,763,41,41,1,0,0,,22010B,62010B,ff,TelltaleAutotestP1_CF.DPF,0:Not autotested;1:Autotested
+,763,42,42,1,0,0,,22010B,62010B,ff,TelltaleAutotestP1_CF.Fuel_cap_open,0:Not autotested;1:Autotested
+,763,43,43,1,0,0,,22010B,62010B,ff,TelltaleAutotestP1_CF.lightingFailure,0:Not autotested;1:Autotested
+,763,44,44,1,0,0,,22010B,62010B,ff,TelltaleAutotestP1_CF.LDW,0:Not autotested;1:Autotested
+,763,45,45,1,0,0,,22010B,62010B,ff,TelltaleAutotestP1_CF.AFS_Failure,0:Not autotested;1:Autotested
+,763,46,46,1,0,0,,22010B,62010B,ff,TelltaleAutotestP1_CF.ADAS_Hands_OFF_detection,0:Not autotested;1:Autotested
+,763,47,47,1,0,0,,22010B,62010B,ff,TelltaleAutotestP1_CF.Electrical_Failure_Major,0:Not autotested;1:Autotested
+,763,48,48,1,0,0,,22010B,62010B,ff,TelltaleAutotestP1_CF.Charge_failure,0:Not autotested;1:Autotested
+,763,49,49,1,0,0,,22010B,62010B,ff,TelltaleAutotestP1_CF.xEV_System_Failure,0:Not autotested;1:Autotested
+,763,50,50,1,0,0,,22010B,62010B,ff,TelltaleAutotestP1_CF.SBS_failure_OFF,0:Not autotested;1:Autotested
+,763,51,51,1,0,0,,22010B,62010B,ff,TelltaleAutotestP1_CF.Oil_Pressure,0:Not autotested;1:Autotested
+,763,52,52,1,0,0,,22010B,62010B,ff,TelltaleAutotestP1_CF.WaterTemp,0:Not autotested;1:Autotested
+,763,53,53,1,0,0,,22010B,62010B,ff,TelltaleAutotestP1_CF.FuelLow,0:Not autotested;1:Autotested
+,763,54,54,1,0,0,,22010B,62010B,ff,TelltaleAutotestP1_CF.EVTractionBatteryLow,0:Not autotested;1:Autotested
+,763,24,31,1,0,0,,22010C,62010C,ff,TACStrategy_CF,0:No Filter;1:Fast Filter only (Korean market);2:Full filter
+,763,24,31,1,0,0,,22010D,62010D,ff,UPAMMI_CF,0:without UPA MMI;1:with UPA without sound;2:with UPA with sound with temporary mute;3:with UPA with sound without temporary mute
+,763,24,31,1,0,0,,22010E,62010E,ff,TPMSMMI_CF,0:Without TPMS without TPW;1:With TPMS and reset;2:With TPW;3:With TPMS without reset
+,763,24,31,1,0,0,,22010F,62010F,ff,OverspeedWarningPresent_CF,0:Without overspeed warning;1:With overspeed warning (GCC countries);2:With overspeed warning (India)
+,763,24,24,1,0,0,,220110,620110,ff,DisplayableLanguage_P1_CF.Hindi,0:not displayable;1:displayable
+,763,25,25,1,0,0,,220110,620110,ff,DisplayableLanguage_P1_CF.Hebrew,0:not displayable;1:displayable
+,763,26,26,1,0,0,,220110,620110,ff,DisplayableLanguage_P1_CF.Greek,0:not displayable;1:displayable
+,763,27,27,1,0,0,,220110,620110,ff,DisplayableLanguage_P1_CF.German,0:not displayable;1:displayable
+,763,28,28,1,0,0,,220110,620110,ff,DisplayableLanguage_P1_CF.French,0:not displayable;1:displayable
+,763,29,29,1,0,0,,220110,620110,ff,DisplayableLanguage_P1_CF.Finnish,0:not displayable;1:displayable
+,763,30,30,1,0,0,,220110,620110,ff,DisplayableLanguage_P1_CF.Estonian,0:not displayable;1:displayable
+,763,31,31,1,0,0,,220110,620110,ff,DisplayableLanguage_P1_CF.English,0:not displayable;1:displayable
+,763,32,32,1,0,0,,220110,620110,ff,DisplayableLanguage_P1_CF.Dutch,0:not displayable;1:displayable
+,763,33,33,1,0,0,,220110,620110,ff,DisplayableLanguage_P1_CF.Danish,0:not displayable;1:displayable
+,763,34,34,1,0,0,,220110,620110,ff,DisplayableLanguage_P1_CF.Czech,0:not displayable;1:displayable
+,763,35,35,1,0,0,,220110,620110,ff,DisplayableLanguage_P1_CF.Croatian,0:not displayable;1:displayable
+,763,36,36,1,0,0,,220110,620110,ff,DisplayableLanguage_P1_CF.Chinese_Mandarin,0:not displayable;1:displayable
+,763,37,37,1,0,0,,220110,620110,ff,DisplayableLanguage_P1_CF.Bulgarian,0:not displayable;1:displayable
+,763,38,38,1,0,0,,220110,620110,ff,DisplayableLanguage_P1_CF.Arabic,0:not displayable;1:displayable
+,763,39,39,1,0,0,,220110,620110,ff,DisplayableLanguage_P1_CF.Albanese,0:not displayable;1:displayable
+,763,24,24,1,0,0,,220111,620111,ff,DisplayableLanguage_P2_CF.Slovakian,0:not displayable;1:displayable
+,763,25,25,1,0,0,,220111,620111,ff,DisplayableLanguage_P2_CF.Serbian,0:not displayable;1:displayable
+,763,26,26,1,0,0,,220111,620111,ff,DisplayableLanguage_P2_CF.Russian,0:not displayable;1:displayable
+,763,27,27,1,0,0,,220111,620111,ff,DisplayableLanguage_P2_CF.Romanian,0:not displayable;1:displayable
+,763,28,28,1,0,0,,220111,620111,ff,DisplayableLanguage_P2_CF.Portuguese_Brazilian,0:not displayable;1:displayable
+,763,29,29,1,0,0,,220111,620111,ff,DisplayableLanguage_P2_CF.Portuguese_Portugual,0:not displayable;1:displayable
+,763,30,30,1,0,0,,220111,620111,ff,DisplayableLanguage_P2_CF.Polish,0:not displayable;1:displayable
+,763,31,31,1,0,0,,220111,620111,ff,DisplayableLanguage_P2_CF.Persian_Farsi_Iranian,0:not displayable;1:displayable
+,763,32,32,1,0,0,,220111,620111,ff,DisplayableLanguage_P2_CF.Norwegian,0:not displayable;1:displayable
+,763,33,33,1,0,0,,220111,620111,ff,DisplayableLanguage_P2_CF.Lithuanian,0:not displayable;1:displayable
+,763,34,34,1,0,0,,220111,620111,ff,DisplayableLanguage_P2_CF.Latvian,0:not displayable;1:displayable
+,763,35,35,1,0,0,,220111,620111,ff,DisplayableLanguage_P2_CF.Korean,0:not displayable;1:displayable
+,763,36,36,1,0,0,,220111,620111,ff,DisplayableLanguage_P2_CF.Japanese,0:not displayable;1:displayable
+,763,37,37,1,0,0,,220111,620111,ff,DisplayableLanguage_P2_CF.Italian,0:not displayable;1:displayable
+,763,38,38,1,0,0,,220111,620111,ff,DisplayableLanguage_P2_CF.Indonesian_Bahasa,0:not displayable;1:displayable
+,763,39,39,1,0,0,,220111,620111,ff,DisplayableLanguage_P2_CF.Hungarian,0:not displayable;1:displayable
+,763,24,24,1,0,0,,220112,620112,ff,DisplayableLanguage_P3_CF.PredisposalB15,0:Predispo NO;1:Predispo Yes
+,763,25,25,1,0,0,,220112,620112,ff,DisplayableLanguage_P3_CF.PredisposalB14,0:Predispo NO;1:Predispo Yes
+,763,26,26,1,0,0,,220112,620112,ff,DisplayableLanguage_P3_CF.PredisposalB13,0:Predispo NO;1:Predispo Yes
+,763,27,27,1,0,0,,220112,620112,ff,DisplayableLanguage_P3_CF.PredisposalB12,0:Predispo NO;1:Predispo Yes
+,763,28,28,1,0,0,,220112,620112,ff,DisplayableLanguage_P3_CF.PredisposalB11,0:Predispo NO;1:Predispo Yes
+,763,29,29,1,0,0,,220112,620112,ff,DisplayableLanguage_P3_CF.PredisposalB10,0:Predispo NO;1:Predispo Yes
+,763,30,30,1,0,0,,220112,620112,ff,DisplayableLanguage_P3_CF.PredisposalB9,0:Predispo NO;1:Predispo Yes
+,763,31,31,1,0,0,,220112,620112,ff,DisplayableLanguage_P3_CF.PredisposalB8,0:Predispo NO;1:Predispo Yes
+,763,32,32,1,0,0,,220112,620112,ff,DisplayableLanguage_P3_CF.PredisposalB7,0:Predispo NO;1:Predispo Yes
+,763,33,33,1,0,0,,220112,620112,ff,DisplayableLanguage_P3_CF.Vietnamese,0:not displayable;1:displayable
+,763,34,34,1,0,0,,220112,620112,ff,DisplayableLanguage_P3_CF.Ukrainian,0:not displayable;1:displayable
+,763,35,35,1,0,0,,220112,620112,ff,DisplayableLanguage_P3_CF.Turkish,0:not displayable;1:displayable
+,763,36,36,1,0,0,,220112,620112,ff,DisplayableLanguage_P3_CF.Swedish,0:not displayable;1:displayable
+,763,37,37,1,0,0,,220112,620112,ff,DisplayableLanguage_P3_CF.Spanish_Latin_American,0:not displayable;1:displayable
+,763,38,38,1,0,0,,220112,620112,ff,DisplayableLanguage_P3_CF.Spanish_Castillan,0:not displayable;1:displayable
+,763,39,39,1,0,0,,220112,620112,ff,DisplayableLanguage_P3_CF.Slovenian,0:not displayable;1:displayable
+,763,25,25,1,0,0,,220113,620113,ff,ECUPresent_Part1_CF.NodeSRVM,0:Without NodeSRVM;1:With NodeSRVM
+,763,26,26,1,0,0,,220113,620113,ff,ECUPresent_Part1_CF.NodeBSWRadar,0:Without NodeBSWRadar;1:With NodeBSWRadar
+,763,27,27,1,0,0,,220113,620113,ff,ECUPresent_Part1_CF.NodeEBA,0:Without NodeEBA;1:With NodeEBA
+,763,28,28,1,0,0,,220113,620113,ff,ECUPresent_Part1_CF.NodeMBL,0:Without NodeMBL;1:With NodeMBL
+,763,33,33,1,0,0,,220113,620113,ff,ECUPresent_Part1_CF.NodeMULTIMEDIA_CANM,0:Without NodeMULTIMEDIA_CANM;1:With NodeMULTIMEDIA_CANM
+,763,36,36,1,0,0,,220113,620113,ff,ECUPresent_Part1_CF.NodeMAGIC_FOLDING,0:Without NodeMAGIC_FOLDING;1:With NodeMAGIC_FOLDING
+,763,37,37,1,0,0,,220113,620113,ff,ECUPresent_Part1_CF.NodeFRONT_CAMERA,0:Without NodeFRONT_CAMERA;1:With NodeFRONT_CAMERA
+,763,38,38,1,0,0,,220113,620113,ff,ECUPresent_Part1_CF.NodeRADAR,0:Without NodeRADAR;1:With NodeRADAR
+,763,39,39,1,0,0,,220113,620113,ff,ECUPresent_Part1_CF.NodeADAS_C1AREG,0:Without NodeADAS_C1AREG;1:With NodeADAS_C1AREG
+,763,42,42,1,0,0,,220113,620113,ff,ECUPresent_Part1_CF.NodeFWS,0:Without NodeFWS;1:With NodeFWS
+,763,43,43,1,0,0,,220113,620113,ff,ECUPresent_Part1_CF.NodeETC_4GRIP,0:Without NodeETC_4GRIP;1:With NodeETC_4GRIP
+,763,44,44,1,0,0,,220113,620113,ff,ECUPresent_Part1_CF.NodeSonar,0:Without NodeSonar;1:With NodeSonar
+,763,45,45,1,0,0,,220113,620113,ff,ECUPresent_Part1_CF.NodeHFM,0:Without NodeHFM;1:With NodeHFM
+,763,47,47,1,0,0,,220113,620113,ff,ECUPresent_Part1_CF.NodeEPS,0:Without NodeEPS;1:With NodeEPS
+,763,48,48,1,0,0,,220113,620113,ff,ECUPresent_Part1_CF.NodeHEVC,0:Without NodeHEVC;1:With NodeHEVC
+,763,49,49,1,0,0,,220113,620113,ff,ECUPresent_Part1_CF.NodeECM,0:Without NodeECM;1:With NodeECM
+,763,50,50,1,0,0,,220113,620113,ff,ECUPresent_Part1_CF.NodeAT,0:Without NodeAT;1:With NodeAT
+,763,51,51,1,0,0,,220113,620113,ff,ECUPresent_Part1_CF.NodeEPKB,0:Without NodeEPKB;1:With NodeEPKB
+,763,52,52,1,0,0,,220113,620113,ff,ECUPresent_Part1_CF.NodeBRAKE_ABS_VDC,0:Without NodeBRAKE_ABS_VDC;1:With NodeBRAKE_ABS_VDC
+,763,53,53,1,0,0,,220113,620113,ff,ECUPresent_Part1_CF.NodeACU,0:Without NodeACU;1:With NodeACU
+,763,55,55,1,0,0,,220113,620113,ff,ECUPresent_Part1_CF.NodeUSM,0:Without NodeUSM;1:With NodeUSM
+,763,33,33,1,0,0,,220114,620114,ff,ECUPresent_Part2_CF.VNode_ADR_DMC_ECU,0:Without VNode_ADR_DMC_ECU;1:With VNode_ADR_DMC_ECU
+,763,34,34,1,0,0,,220114,620114,ff,ECUPresent_Part2_CF.VNodeELKA_IN_SBS,0:Without VNodeELKA_IN_SBS;1:With VNodeELKA_IN_SBS
+,763,35,35,1,0,0,,220114,620114,ff,ECUPresent_Part2_CF.VNodeADAS_TSR_OSP_ISA,0:Without VNodeADAS_TSR_OSP_ISA;1:With VNodeADAS_TSR_OSP_ISA
+,763,36,36,1,0,0,,220114,620114,ff,ECUPresent_Part2_CF.VNodeADAS_LDW_LKA,0:Without VNodeADAS_LDW_LKA;1:With VNodeADAS_LDW_LKA
+,763,37,37,1,0,0,,220114,620114,ff,ECUPresent_Part2_CF.VNodeADAS_LDWonly,0:Without VNodeADAS_LDWonly;1:With VNodeADAS_LDWonly
+,763,38,38,1,0,0,,220114,620114,ff,ECUPresent_Part2_CF.VNodeADAS_WDA,0:Without VNodeADAS_WDA;1:With VNodeADAS_WDA
+,763,39,39,1,0,0,,220114,620114,ff,ECUPresent_Part2_CF.VNode_ADAS_UTA,0:Without VNode_ADAS_UTA;1:With VNode_ADAS_UTA
+,763,40,40,1,0,0,,220114,620114,ff,ECUPresent_Part2_CF.VNodeELKA,0:Without VNodeAVM_RearView;1:With VNodeELKA
+,763,43,43,1,0,0,,220114,620114,ff,ECUPresent_Part2_CF.VNodeLC,0:Without VNodeLC;1:With VNodeLC
+,763,44,44,1,0,0,,220114,620114,ff,ECUPresent_Part2_CF.VNodeAEBS,0:Without VNodeAEBS;1:With VNodeAEBS
+,763,46,46,1,0,0,,220114,620114,ff,ECUPresent_Part2_CF.VNodeECALL,0:Without VNodeECALL;1:With VNodeECALL
+,763,47,47,1,0,0,,220114,620114,ff,ECUPresent_Part2_CF.VNodeBSWSonar,0:Without VNodeBSWSonar;1:With VNodeBSWSonar
+,763,48,48,1,0,0,,220114,620114,ff,ECUPresent_Part2_CF.VNodeSBW,0:Without VNodeSBW;1:With VNodeSBW
+,763,49,49,1,0,0,,220114,620114,ff,ECUPresent_Part2_CF.VNodeHFP_FAST,0:Without VNodeHFP_FAST;1:With VNodeHFP_FAST
+,763,53,53,1,0,0,,220114,620114,ff,ECUPresent_Part2_CF.VNodeTPMS,0:Without VNodeTPMS;1:With VNodeTPMS
+,763,54,54,1,0,0,,220114,620114,ff,ECUPresent_Part2_CF.VNodeTPW,0:Without VNodeTPW;1:With VNodeTPW
+,763,24,31,1,0,0,,220116,620116,ff,DriverInteractionMode_CF,0:Up or UpDown;1:Up/Down/OK or Up/Down/OK/Disp
+,763,24,24,1,0,0,,220119,620119,ff,ClusterUserSetMenu_p2_CF.Reset_to_default_value,0:absent;1:present
+,763,25,25,1,0,0,,220119,620119,ff,ClusterUserSetMenu_p2_CF.CustomShield_WDA_activation,0:absent;1:present
+,763,26,26,1,0,0,,220119,620119,ff,ClusterUserSetMenu_p2_CF.CustomShield_ELKA_activation,0:absent;1:present
+,763,27,27,1,0,0,,220119,620119,ff,ClusterUserSetMenu_p2_CF.CustomShield_LDW_activation,0:absent;1:present
+,763,28,28,1,0,0,,220119,620119,ff,ClusterUserSetMenu_p2_CF.CustomShield_ELKS_activation,0:absent;1:present
+,763,29,29,1,0,0,,220119,620119,ff,ClusterUserSetMenu_p2_CF.CustomShield_OSP_ISA_activation,0:absent;1:present
+,763,30,30,1,0,0,,220119,620119,ff,ClusterUserSetMenu_p2_CF.UPA_SoundLevelByCluster_withoutMute,0:absent;1:present
+,763,31,31,1,0,0,,220119,620119,ff,ClusterUserSetMenu_p2_CF.UPA_SoundLevelByCluster_withMute,0:absent;1:present
+,763,32,32,1,0,0,,220119,620119,ff,ClusterUserSetMenu_p2_CF.OSP_ISA_Alert_activation,0:absent;1:present
+,763,33,33,1,0,0,,220119,620119,ff,ClusterUserSetMenu_p2_CF.OSP_ISA_Notif_activation,0:absent;1:present
+,763,34,34,1,0,0,,220119,620119,ff,ClusterUserSetMenu_p2_CF.LDW_activation,0:absent;1:present
+,763,35,35,1,0,0,,220119,620119,ff,ClusterUserSetMenu_p2_CF.LKA_DasheLane_activation,0:absent;1:present
+,763,36,36,1,0,0,,220119,620119,ff,ClusterUserSetMenu_p2_CF.ELKS_activation,0:absent;1:present
+,763,37,37,1,0,0,,220119,620119,ff,ClusterUserSetMenu_p2_CF.WDA_activation,0:absent;1:present
+,763,38,38,1,0,0,,220119,620119,ff,ClusterUserSetMenu_p2_CF.DataPrivacy_activation,0:absent;1:present
+,763,39,39,1,0,0,,220119,620119,ff,ClusterUserSetMenu_p2_CF.DataPrivacy_choice,0:absent;1:present
+,763,40,40,1,0,0,,220119,620119,ff,ClusterUserSetMenu_p2_CF.HandDrive_Choice,0:absent;1:present
+,763,41,41,1,0,0,,220119,620119,ff,ClusterUserSetMenu_p2_CF.AFS_activation,0:absent;1:present
+,763,42,42,1,0,0,,220119,620119,ff,ClusterUserSetMenu_p2_CF.MOIS_activation,0:absent;1:present
+,763,43,43,1,0,0,,220119,620119,ff,ClusterUserSetMenu_p2_CF.ELKA_activation,0:absent;1:present
+,763,44,44,1,0,0,,220119,620119,ff,ClusterUserSetMenu_p2_CF.VirtualKey_activation,0:absent;1:present
+,763,45,45,1,0,0,,220119,620119,ff,ClusterUserSetMenu_p2_CF.WAL_Activation,0:absent;1:present
+,763,46,46,1,0,0,,220119,620119,ff,ClusterUserSetMenu_p2_CF.BSWSonar_Activation,0:absent;1:present
+,763,47,47,1,0,0,,220119,620119,ff,ClusterUserSetMenu_p2_CF.BSWRadar_Activation,0:absent;1:present
+,763,48,48,1,0,0,,220119,620119,ff,ClusterUserSetMenu_p2_CF.FKP_activation,0:absent;1:present
+,763,49,49,1,0,0,,220119,620119,ff,ClusterUserSetMenu_p2_CF.FCW_sensibility_choice,0:absent;1:present
+,763,50,50,1,0,0,,220119,620119,ff,ClusterUserSetMenu_p2_CF.SBS_Activation,0:absent;1:present
+,763,51,51,1,0,0,,220119,620119,ff,ClusterUserSetMenu_p2_CF.AEB_activation,0:absent;1:present
+,763,52,52,1,0,0,,220119,620119,ff,ClusterUserSetMenu_p2_CF.Miror_folding_at_door_lock_activation,0:absent;1:present
+,763,53,53,1,0,0,,220119,620119,ff,ClusterUserSetMenu_p2_CF.WAC_APRUN_activation,0:absent;1:present
+,763,54,54,1,0,0,,220119,620119,ff,ClusterUserSetMenu_p2_CF.Silent_mode_activation,0:absent;1:present
+,763,55,55,1,0,0,,220119,620119,ff,ClusterUserSetMenu_p2_CF.Auto_relock_activation,0:absent;1:present
+,763,24,31,1,0,0,,22011D,62011D,ff,WelcomeSequenceType_CF,0:WS CCS1;1:WS CCS2
+,763,31,31,1,0,0,,22011E,62011E,ff,ClusterUserSetPresent_CF,0:Without Cluster MPU;1:With Cluster MPU
+,763,24,31,1,0,0,,22011F,62011F,ff,ClockDisplayMode_CF,0:24h;1:12h international;2:12h Japan
+,763,31,31,1,0,0,,220120,620120,ff,ESCMMI_CF,0:Without ESC;1:With ESC
+,763,24,31,1,0,0,,220121,620121,ff,Clock_CF,0:Clock not displayed / RTC OFF;1:Clock Displayed from CAN / RTC OFF;2:Clock displayed / Not set / RTC ON;3:Clock displayed and set / RTC ON;4:Clock display and set / RTC in Radio
+,763,24,31,1,0,0,,220122,620122,ff,ExternalTemperature_CF,0:No external Temp. management;1:External Temp. displayed;2:External Temp. measurement / No display;3:External Temp. Measurement and Display
+,763,24,31,1,0,0,,220123,620123,ff,TripComputerSwitchAcqui_CF,0:Wire input;1:CAN input
+,763,24,31,1,0,0,%,220124,620124,ff,DIM_OutputWhenDayNightOnly_CF,
+,763,31,31,1,0,0,,220125,620125,ff,ChargingPlugTelltaleVariant_CF,0:Green telltale (RoW);1:Red telltale (China)
+,763,24,31,1,0,0,,220126,620126,ff,MexType_CF,0:Without MEX (T4);1:Without MEX (C1A);2:with MEX RENAULT;3:with MEX ALPINE;4:DriveMode VU;5:ATS for VAZ;6:ECO mode obly;7:DriveMode DACIA
+,763,31,31,1,0,0,,220127,620127,ff,DPFManualRegenMMI_CF,
+,763,31,31,1,0,0,,220129,620129,ff,ATBeepInR_CF,0:Without;1:With
+,763,31,31,1,0,0,,22012A,62012A,ff,I_BoosterSafetybag_CF,0:Deactivated;1:Activated
+,763,31,31,1,0,0,,22012B,62012B,ff,OilLevelPresent_CF,0:Without;1:With
+,763,24,39,100,0,0,km,22012C,62012C,ff,MSCOilChgWarningThresholdKM_CF,
+,763,49,49,1,0,0,,22012D,62012D,ff,TelltaleAutotestP2_CF.SBR_In_Cluster,0:Not autotested;1:Autotested
+,763,50,50,1,0,0,,22012D,62012D,ff,TelltaleAutotestP2_CF.Wobble_Drowsiness_Alert,0:Not autotested;1:Autotested
+,763,51,51,1,0,0,,22012D,62012D,ff,TelltaleAutotestP2_CF.Intelligent_Speed_Assist_Off,0:Not autotested;1:Autotested
+,763,52,52,1,0,0,,22012D,62012D,ff,TelltaleAutotestP2_CF.Emergency_Lane_Keeping_System,0:Not autotested;1:Autotested
+,763,53,53,1,0,0,,22012D,62012D,ff,TelltaleAutotestP2_CF.MOIS_Moving_Off_Information_System,0:Not autotested;1:Autotested
+,763,54,54,1,0,0,,22012D,62012D,ff,TelltaleAutotestP2_CF.Blind_Spot_Information_System,0:Not autotested;1:Autotested
+,763,24,31,1,0,0,,22012E,62012E,ff,LDWMMI_CF,"0:Without LDW;1:With LDW, without sound;2:With LDW, with sound;3:Not used"
+,763,31,31,1,0,0,,22012F,62012F,ff,DIM_DayNightIfPositionLights_CF,0:Without;1:With
+,763,24,31,1,0,0,,220130,620130,ff,TemperatureUnit_CF,0:degree Celsius;1:degree Fahrenheit
+,763,24,24,1,0,0,,220131,620131,ff,ADACWorldPresence_CF.Data_Icon,0:Icon_2;1:Icon_1
+,763,28,28,1,0,0,,220131,620131,ff,ADACWorldPresence_CF.Nav,0:Absent;1:Present
+,763,29,29,1,0,0,,220131,620131,ff,ADACWorldPresence_CF.Audio,0:Absent;1:Present
+,763,30,30,1,0,0,,220131,620131,ff,ADACWorldPresence_CF.MEX,0:Absent;1:Present
+,763,31,31,1,0,0,,220131,620131,ff,ADACWorldPresence_CF.ADAS,0:Absent;1:Present
+,763,24,31,1,0,0,,220133,620133,ff,SCRMMI_CF,0:Without SCR MMI;1:With SCR MMI (Lightweight);2:With SCR MMI (Heavyweight);3:Light weight Euro6DFull;4:Not Used
+,763,24,31,1,0,0,,220134,620134,ff,EgocarType_CF,0:DO NOT USE Phantom PV without badging;1:DO NOT USE Phantom PV Renault;2:DO NOT USE Phantom PV Dacia;3:DO NOT USE Phantom PV Mitsubishi;4:DO NOT USE Phantom PV Nissan;5:DO NOT USE Phantom PV Alpine;6:DO NOT USE Phantom LCV without badging;7:DO NOT USE Phantom LCV Renault;8:DO NOT USE Phantom LCV Dacia;9:DO NOT USE Phantom LCV Mitsubishi;10:DO NOT USE Phantom LCV Nissan;11:BJAph2;12:HJBph2;13:DJB;14:XDD;15:ECHO (X1316);17:4EVER (X1317);18:P1310;19:BBG;21:XFK;22:BJF;23:LJF;24:LJF Cross;25:HJF;26:BJI;27:LJI;28:RJI;29:LFFph2;30:X82ph2;32:LJL;33:R1312;34:ECHO Nissan (X1322);36:BFBph2;37:KFBph2;38:P1312;40:H1312;41:B1320;42:BJAph2 Mitsubishi;43:HJBph2 Mitsubishi;44:XDD Renault Trucks;45:XDD Nissan;46:XFK Nissan;47:X82ph2 Nissan;48:DJB Mitsubishi;49:P1311 (P1310 Renault)
+,763,24,31,1,0,0,,220135,620135,ff,TripComputerHWSwitchType_CF,0:SWITCH_WITH_PAGE_PHONE;1:SWITCH_WITH_PAGE_PHONE_BACK;2:SWITCH_WITH_PAGE_PHONE_FAVORITE;3:SWITCH_WITH_HOME_BACK;4:SWITCH_WITH_PAGE_PHONE_MEX;5:SWITCH_WITH_HOME_PHONE_BACK
+,763,24,31,1,0,0,,220136,620136,ff,DimmingStrategy_CF,0:Day/night only;1:Mechanical Rheostat (wire input);2:Virtual rheostat (CAN);3:+ and - switches;4:Internal virtual rehostat
+,763,24,24,1,0,0,,220137,620137,ff,ClusterUserSetMenu_p1_CF.VolumetricAlarm_activation,0:absent;1:present
+,763,25,25,1,0,0,,220137,620137,ff,ClusterUserSetMenu_p1_CF.APRUN_activation,0:absent;1:present
+,763,26,26,1,0,0,,220137,620137,ff,ClusterUserSetMenu_p1_CF.Front_wiper_drop_activation,0:absent;1:present
+,763,27,27,1,0,0,,220137,620137,ff,ClusterUserSetMenu_p1_CF.Automatic_front_wiper_activation,0:absent;1:present
+,763,28,28,1,0,0,,220137,620137,ff,ClusterUserSetMenu_p1_CF.DW_activation,0:absent;1:present
+,763,29,29,1,0,0,,220137,620137,ff,ClusterUserSetMenu_p1_CF.Acces_Mode_Activation,0:absent;1:present
+,763,30,30,1,0,0,,220137,620137,ff,ClusterUserSetMenu_p1_CF.Auto_FMH_duration_choice,0:absent;1:present
+,763,31,31,1,0,0,,220137,620137,ff,ClusterUserSetMenu_p1_CF.Auto_FMH_activation,0:absent;1:present
+,763,32,32,1,0,0,,220137,620137,ff,ClusterUserSetMenu_p1_CF.Sailing_Idle_activation,0:absent;1:present
+,763,33,33,1,0,0,,220137,620137,ff,ClusterUserSetMenu_p1_CF.LDW_vibration_level_choice,0:absent;1:present
+,763,34,34,1,0,0,,220137,620137,ff,ClusterUserSetMenu_p1_CF.LKA_sensibility_level_choice,0:absent;1:present
+,763,35,35,1,0,0,,220137,620137,ff,ClusterUserSetMenu_p1_CF.Cluster_color_choice,0:absent;1:present
+,763,36,36,1,0,0,,220137,620137,ff,ClusterUserSetMenu_p1_CF.Cluster_skin_choice,0:absent;1:present
+,763,37,37,1,0,0,,220137,620137,ff,ClusterUserSetMenu_p1_CF.Meter_sound_level,0:absent;1:present
+,763,38,38,1,0,0,,220137,620137,ff,ClusterUserSetMenu_p1_CF.UTA_activation,0:absent;1:present
+,763,39,39,1,0,0,,220137,620137,ff,ClusterUserSetMenu_p1_CF.FCW_activation,0:absent;1:present
+,763,40,40,1,0,0,,220137,620137,ff,ClusterUserSetMenu_p1_CF.TSR_OSP_activation,0:absent;1:present
+,763,41,41,1,0,0,,220137,620137,ff,ClusterUserSetMenu_p1_CF.LDW_sound_volume_by_Cluster_choice,0:absent;1:present
+,763,42,42,1,0,0,,220137,620137,ff,ClusterUserSetMenu_p1_CF.LDW_sound_volume_by_ECU_choice,0:absent;1:present
+,763,43,43,1,0,0,,220137,620137,ff,ClusterUserSetMenu_p1_CF.LDW_sensibility_level_choice,0:absent;1:present
+,763,44,44,1,0,0,,220137,620137,ff,ClusterUserSetMenu_p1_CF.Single_door_opening_activation,0:absent;1:present
+,763,45,45,1,0,0,,220137,620137,ff,ClusterUserSetMenu_p1_CF.Automatic_internal_lighting_activation,0:absent;1:present
+,763,46,46,1,0,0,,220137,620137,ff,ClusterUserSetMenu_p1_CF.WGS_activation,0:absent;1:present
+,763,47,47,1,0,0,,220137,620137,ff,ClusterUserSetMenu_p1_CF.RearWiper_when_rear_gear_engaged_activation,0:absent;1:present
+,763,48,48,1,0,0,,220137,620137,ff,ClusterUserSetMenu_p1_CF.ADB_activation,0:absent;1:present
+,763,49,49,1,0,0,,220137,620137,ff,ClusterUserSetMenu_p1_CF.UPA_sound_volume_by_ECU_choice,0:absent;1:present
+,763,50,50,1,0,0,,220137,620137,ff,ClusterUserSetMenu_p1_CF.Rear_UPA_activation,0:absent;1:present
+,763,51,51,1,0,0,,220137,620137,ff,ClusterUserSetMenu_p1_CF.Front_UPA_activation,0:absent;1:present
+,763,52,52,1,0,0,,220137,620137,ff,ClusterUserSetMenu_p1_CF.Handfree_unlocking_activation,0:absent;1:present
+,763,53,53,1,0,0,,220137,620137,ff,ClusterUserSetMenu_p1_CF.AutoDoorLock_activation,0:absent;1:present
+,763,54,54,1,0,0,,220137,620137,ff,ClusterUserSetMenu_p1_CF.Distance_unit,0:absent;1:present
+,763,55,55,1,0,0,,220137,620137,ff,ClusterUserSetMenu_p1_CF.Language_choice,0:absent;1:present
+,763,24,31,1,0,0,,220138,620138,ff,MSCOilDistanceCounterPresent_CF,0:absent;1:with cluster internal counter;2:Present with OCS;3:Present with OCS AND cluster internal counter
+,763,31,31,1,0,0,,220139,620139,ff,MSCOilTimeCounterPresent_CF,0:Absent;1:Present
+,763,31,31,1,0,0,,22013A,62013A,ff,MSCServDistanceCounterPresent_CF,0:Absent;1:Present
+,763,31,31,1,0,0,,22013B,62013B,ff,MSCServTimeCounterPresent_CF,0:Absent;1:Present
+,763,24,31,100,0,0,km,22013C,62013C,ff,MSCServiceWarningThresholdKM_CF,
+,763,31,31,1,0,0,,22013D,62013D,ff,DIM_DayNightModifiedByPCFN_CF,0:Without;1:With
+,763,24,31,1,0,0,,22013F,62013F,ff,NivocodSensorType_CF,0:Without R// or DIAG by CAN;1:With R//
+,763,24,31,1,0,0,,220140,620140,ff,EthernetPresent_CF,0:without Ethernet;1:with Ethernet
+,763,31,31,1,0,0,,220141,620141,ff,SecondRowFourthSafetyBelt_CF,0:Without;1:With
+,763,24,55,1,0,0,km,220143,620143,1ff,MSCOil_DistanceForcedTarget,
+,763,31,31,1,0,0,,220144,620144,ff,DynamicTacho_CF,0:Without (Enine RPM);1:With (Dynamic Engine RPM)
+,763,24,31,1,0,0,,220147,620147,ff,WelcomeSequenceInhibition_CF,0:not inhibited;1:inhibited
+,763,24,31,1,0,0,,220148,620148,ff,DisplayCapSide_ICE_CF,0:No display;1:Left side;2:Right side
+,763,24,31,1,0,0,,220149,620149,ff,DisplayCapSide_EV_CF,0:No display;1:Left side;2:Right side
+,763,24,31,1,0,0,,22014B,62014B,ff,SpeedScaleType_CF,0:SPEED_SCALE_0;1:SPEED_SCALE_1;2:SPEED_SCALE_2;3:SPEED_SCALE_3
+,763,24,55,1,0,0,,22014D,62014D,1ff,MSCServ_DistanceForcedTarget,
+,763,24,31,1,0,0,,220152,620152,ff,EE_Architecture_Type_CF,0:SWEET100-SWEET100REG;1:SWEET100LS-SWEET100REGLS;2:SWEET200;3:SWEET400
+,763,24,31,1,0,0,,220154,620154,ff,ElecInstConsTypeReceived_CF,0:ELEC_INSTANT_CONSUMPTION;1:ELEC_INSTANT_POWER
+,763,24,31,1,0,0,,220155,620155,ff,HMI_InteractionMode_CF,0:HMI with Views (layout);1:HMI with Tabs (worlds)
+,763,31,31,1,0,0,,220156,620156,ff,SBR_RightHandDriveVehicle_CF,0:Left hand drive;1:Right hand drive
+,763,47,47,1,0,0,,220157,620157,ff,ClusterUserSetMenu_p3_CF.CustomShield_Distraction_ADR_activation,0:absent;1:present
+,763,48,48,1,0,0,,220157,620157,ff,ClusterUserSetMenu_p3_CF.Distraction_ADR_activation,0:absent;1:present
+,763,49,49,1,0,0,,220157,620157,ff,ClusterUserSetMenu_p3_CF.CustomShield_Fatigue_ADR_activation,0:absent;1:present
+,763,50,50,1,0,0,,220157,620157,ff,ClusterUserSetMenu_p3_CF.Fatigue_ADR_activation,0:absent;1:present
+,763,51,51,1,0,0,,220157,620157,ff,ClusterUserSetMenu_p3_CF.RollerBench_Mode,0:absent;1:present
+,763,52,52,1,0,0,,220157,620157,ff,ClusterUserSetMenu_p3_CF.MOIS_Sound_activation,0:absent;1:present
+,763,53,53,1,0,0,,220157,620157,ff,ClusterUserSetMenu_p3_CF.ASR_activation,0:absent;1:present
+,763,54,54,1,0,0,,220157,620157,ff,ClusterUserSetMenu_p3_CF.CustomShield_UTA_activation,0:absent;1:present
+,763,55,55,1,0,0,,220157,620157,ff,ClusterUserSetMenu_p3_CF.CustomShield_BSWSonar_activation,0:absent;1:present
+,763,24,31,1,0,0,s,220158,620158,ff,L4CalculationStart_AfterInitTempo_CF,
+,763,24,31,1,0,0,,220159,620159,ff,L4TauActivation_CF,
+,763,31,31,1,0,0,,22015A,62015A,ff,GAU_L4StrategyActivation_CF,0:L4 algorithm deactivated;1:L4 algorithm activated
+,763,31,31,1,0,0,,22015B,62015B,ff,FuelCapMissingAcknowledgeMMI_CF,0:Strategy deactivated;1:Strategy activated
+,763,24,31,1,0,0,,22015C,62015C,ff,ClusterBrandIdentity_CF,0:Renault Legacy;1:Renault 2024;2:ECHO;3:4EVER;4:Renault 2024 Esprit Alpine;5:ECHO Esprit Alpine;6:4EVER Esprit Alpine;7:Alpine;8:Dacia;9:Partner;10:Partner Nissan;11:Partner Mitsubishi;12:Partner Renault Trucks
+,763,31,31,1,0,0,,22015D,62015D,ff,RollerBenchMenuActivation_CF,0:Menu Roller bench absent;1:Menu Roller bench present
+,763,31,31,1,0,0,,22015E,62015E,ff,ADASPictogramStyle_CF,0:SWEET100 style;1:SWEET200 style
+,763,24,31,1,0,0,,220160,620160,ff,UPA_SoundLevel_Default_CF,0:UPA_sound_Gain1;1:UPA_sound_Gain2;2:UPA_sound_Gain3
+,763,31,31,1,0,0,,220161,620161,ff,SBRTelltaleInCluster_CF,0:SBR telltale in B3T only;1:SBR telltale in B3T and cluster
+,763,24,31,1,0,0,,220162,620162,ff,ATV_Type_CF,0:No ATV;1:Full ATV;2:Front/rear ATV;3:Left/right ATV
+,763,24,31,1,0,0,,220163,620163,ff,Charge_EV_HMI_CF,"0:HMI Charge Only;1:HMI Charge and SOC target;3:HMI Charge, SOC target and V2L"
+,763,24,31,1,0,0,,220164,620164,ff,Display_HMI_PminPmax_CF,0:without Pmin & Pmax HMI display;1:with Pmin & Pmax HMI display
+,763,24,31,1,0,0,,220165,620165,ff,WelcomeSequenceSynchronisation_CF,"0:without IVI;1:with IVI1 (T2=3,3s & T4=0s);2:with IVI2 (T2=0s & T4=2s);3:with IVI2 (T2=0s & T4=1s) & MSRS C1A"
+,763,24,39,1,0,0,N·m,2201C0,6201C0,ff,RST_Cmax_DefaultOrNeutral_CF,
+,763,24,39,1,0,0,hPa,2201C1,6201C1,ff,RST_Pmax_DefaultOrNeutral_CF,
+,763,24,31,0.1,0,1,,2201C4,6201C4,ff,RST_EngineOilPressureMax_CF,
+,763,24,31,1,0,0,,2201C5,6201C5,ff,RST_OilTemperatureMax_CF,
+,763,24,31,0.1,0,1,,2201C6,6201C6,ff,RST_BoostPressureMax_CF,
+,763,24,31,1,0,0,,2201C7,6201C7,ff,RST_IntakeTemperatureMax_CF,
+,763,24,39,1,0,0,km,220201,620201,ff,MSCOilChgInitialDistanceInKM_CF,
+,763,24,39,1,0,0,d,220202,620202,ff,MSCOilChgInitialPeriodInDay_CF,
+,763,24,39,1,0,0,km,220203,620203,ff,MSCOilChgUsualDistanceInKM,
+,763,24,39,1,0,0,d,220204,620204,ff,MSCOilChangeUsualPeriodInDay,
+,763,24,55,1,0,0,km,220207,620207,1ff,ClusterCurrentDistanceByDIAG,
+,763,24,31,0.1,0,1,V,22020B,62020B,ff,Supply voltage,
+,763,24,39,1,0,0,km,22020C,62020C,ff,MSCServiceInitialDistanceInKM_CF,
+,763,24,39,1,0,0,d,22020D,62020D,ff,MSCServiceInitialPeriodInDay_CF,
+,763,24,39,1,0,0,km,22020E,62020E,ff,MSCServiceUsualDistanceInKM,
+,763,24,39,1,0,0,d,22020F,62020F,ff,MSCServiceUsualPeriodInDay,
+,763,24,31,1,0,0,l,220301,620301,ff,GaugingThresholdHigh_CF,
+,763,24,31,0.01,0,2,,220302,620302,ff,S1Kmin_CF,
+,763,24,31,0.01,0,2,,220303,620303,ff,S2Kmin_CF,
+,763,24,31,0.01,0,2,,220304,620304,ff,S3Kmin_CF,
+,763,24,31,1,0,0,L,220306,620306,ff,FuelReadjustL0L3_CF,
+,763,24,31,1,0,0,L,220307,620307,ff,FuelReadjustNearFullL0_CF,
+,763,24,39,1,0,0,Ohm,220308,620308,ff,V0FuncR0Resistance_CF,
+,763,24,39,1,0,0,Ohm,220309,620309,ff,V1FuncR1Resistance_CF,
+,763,24,39,1,0,0,Ohm,22030A,62030A,ff,V2FuncR2Resistance_CF,
+,763,24,39,1,0,0,Ohm,22030B,62030B,ff,V3FuncR3Resistance_CF,
+,763,24,39,1,0,0,Ohm,22030C,62030C,ff,V4FuncR4Resistance_CF,
+,763,24,39,1,0,0,Ohm,22030D,62030D,ff,V5FuncR5Resistance_CF,
+,763,24,39,1,0,0,Ohm,22030E,62030E,ff,V6FuncR6Resistance_CF,
+,763,24,39,1,0,0,Ohm,22030F,62030F,ff,V7FuncR7Resistance_CF,
+,763,24,39,1,0,0,Ohm,220310,620310,ff,V8FuncR8Resistance_CF,
+,763,24,39,1,0,0,Ohm,220311,620311,ff,V9FuncR9Resistance_CF,
+,763,24,39,1,0,0,Ohm,220312,620312,ff,V10FuncR10Resistance_CF,
+,763,24,39,0.1,0,1,L,220314,620314,ff,L2Displayed1_CF,
+,763,24,39,0.1,0,1,L,220315,620315,ff,L2Displayed2_CF,
+,763,24,39,0.1,0,1,L,220316,620316,ff,L2Displayed3_CF,
+,763,24,39,0.1,0,1,L,220317,620317,ff,L2Displayed4_CF,
+,763,24,39,0.1,0,1,L,220318,620318,ff,L2Displayed5_CF,
+,763,24,39,0.1,0,1,L,220319,620319,ff,L2Displayed6_CF,
+,763,24,39,0.1,0,1,L,22031A,62031A,ff,L2Displayed7_CF,
+,763,24,39,0.1,0,1,L,22031B,62031B,ff,L2Displayed8_CF,
+,763,24,39,0.1,0,1,L,22031C,62031C,ff,L2Displayed9_CF,
+,763,24,31,1,0,0,km,22031D,62031D,ff,FuelRangeCorrectKmAutonom_CF,
+,763,24,31,0.1,0,1,L,22031E,62031E,ff,VolumeFuelWarning_CF,
+,763,24,31,0.1,0,1,L,22031F,62031F,ff,BackupVolumeFuelWarning_CF,
+,763,24,39,0.1,0,1,L,220326,620326,ff,L2Displayed10_CF,
+,763,24,39,0.1,0,1,L,220327,620327,ff,L2Displayed11_CF,
+,763,24,39,0.1,0,1,L,220328,620328,ff,L2Displayed12_CF,
+,763,24,31,1,0,0,km,220329,620329,ff,TCI_RemainingDistanceIncreaseInhibitionThreshold_CF,
+,763,24,31,0.1,0,1,L,22032A,62032A,ff,TCI_RemainingDistanceDisappearanceThreshold_CF,
+,763,24,31,1,0,0,km,22032B,62032B,ff,TCI_RemainingDistanceWarningThreshold_CF,
+,763,31,31,1,0,0,,220332,620332,ff,GAU_TempoForVU_CF,0:Fuel stabilization standard tempo;1:CDV/LCV fuel stabilization extended tempo
+,763,26,26,1,0,0,,220335,620335,ff,EthernetFunctionMMI_CF.RealisticScene_PDU,0:Absent;1:Present
+,763,27,27,1,0,0,,220335,620335,ff,EthernetFunctionMMI_CF.ContinuousBackground,0:Absent;1:Present
+,763,28,28,1,0,0,,220335,620335,ff,EthernetFunctionMMI_CF.RealisticScene_SOMEIP,0:Absent;1:Present
+,763,29,29,1,0,0,,220335,620335,ff,EthernetFunctionMMI_CF.MexModeList,0:Absent;1:Present
+,763,30,30,1,0,0,,220335,620335,ff,EthernetFunctionMMI_CF.Picture,0:Absent;1:Present
+,763,31,31,1,0,0,,220335,620335,ff,EthernetFunctionMMI_CF.Video,0:Absent;1:Present
+,763,24,31,1,0,0,,220336,620336,ff,EgocarColor_CF,
+,763,24,31,1,0,0,,220338,620338,ff,SCRPageMMI_CF,0:SCR_NO_ADAC_PAGE;1:SCR_DIST_ONLY;2:SCR_DIST_AND_VOLUME
+,763,24,31,1,0,0,,220339,620339,ff,RadioDisplayManagedInCluster_CF,0:WITHOUT_RADIO_IN_CLUSTER;1:WITH_RADIO_GEN1_IN_CLUSTER;2:WITH_RADIO_GEN2_IN_CLUSTER
+,763,24,31,1,0,0,l,220340,620340,ff,GaugingThresholdLow_CF,
+,763,24,31,0.01,0,2,,220341,620341,ff,S1Kmaj_CF,
+,763,24,31,0.01,0,2,,220342,620342,ff,S2Kmaj_CF,
+,763,24,31,0.01,0,2,,220343,620343,ff,S3Kmaj_CF,
+,763,24,31,1,0,0,L,220344,620344,ff,FuelReadjustL2offL0_CF,
+,763,24,31,1,0,0,,220345,620345,ff,FuelReadjustNearFullL2_CF,
+,763,24,31,1,0,0,L,220346,620346,ff,V0FuncR0Volume_CF,
+,763,24,31,1,0,0,L,220347,620347,ff,V1FuncR1Volume_CF,
+,763,24,31,1,0,0,L,220348,620348,ff,V8FuncR8Volume_CF,
+,763,24,31,1,0,0,L,220349,620349,ff,V9FuncR9Volume_CF,
+,763,24,31,1,0,0,L,22034A,62034A,ff,V10FuncR10Volume_CF,
+,763,24,31,1,0,0,L,22034C,62034C,ff,FuelReadjustL2ZeroSpeed_CF,
+,763,24,31,1,0,0,L,22034D,62034D,ff,FuelReadjustNearFullL0L3_CF,
+,763,24,31,1,0,0,L,22034E,62034E,ff,V2FuncR2Volume_CF,
+,763,24,31,1,0,0,L,22034F,62034F,ff,V3FuncR3Volume_CF,
+,763,24,31,1,0,0,L,220350,620350,ff,V4FuncR4Volume_CF,
+,763,24,31,1,0,0,L,220351,620351,ff,V5FuncR5Volume_CF,
+,763,24,31,1,0,0,L,220352,620352,ff,V6FuncR6Volume_CF,
+,763,24,31,1,0,0,L,220353,620353,ff,V7FuncR7Volume_CF,
+,763,24,39,10,0,0,,220354,620354,ff,BackupTau_CF,
+,763,31,31,1,0,0,,220355,620355,ff,DWMMIPage_CF,0:Without DW Page;1:With DW Page
+,763,31,31,1,0,0,,220356,620356,ff,PCFNEVChargingModeIHMStrategy_CF,0:Without HVChargeDisplay parameter use;1:With HVChargeDisplay parameter use
+,763,31,31,1,0,0,,220357,620357,ff,VacuumPumpSafety_CF,0:Deactivated;1:Activated
+,763,27,27,1,0,0,,220361,620361,ff,LayoutPresence_CF.Layout_ADASSchematic_2D,0:Layout_ADASSchematic_2D ABSENT;1:Layout_ADASSchematic_2D PRESENT
+,763,28,28,1,0,0,,220361,620361,ff,LayoutPresence_CF.Layout_NAV_CCS1,0:Layout_NAV_CCS1 ABSENT;1:Layout_NAV_CCS1 PRESENT
+,763,29,29,1,0,0,,220361,620361,ff,LayoutPresence_CF.Layout_GoogleLane,0:Layout_GoogleLane ABSENT;1:Layout_GoogleLane PRESENT
+,763,30,30,1,0,0,,220361,620361,ff,LayoutPresence_CF.Layout_ADASRealisticScene_3D,0:Layout_ADASRealisticScene_3D ABSENT;1:Layout_ADASRealisticScene_3D PRESENT
+,763,31,31,1,0,0,,220361,620361,ff,LayoutPresence_CF.Layout_NAV_FullScreen,0:Layout_NAV_FullScreen ABSENT;1:Layout_NAV_FullScreen PRESENT
+,763,31,31,1,0,0,,220362,620362,ff,GAU_SloshInhibitionStrategyActivation_CF,0:Slosh Inhibition Strategy deactivated;1:Slosh Inhibition Strategy activated
+,763,31,31,1,0,0,,220363,620363,ff,RegulEVInfosMMI_CF,0:Without EV MMI;1:With EV MMI
+,763,31,31,1,0,0,,220364,620364,ff,AutoDimmingPresent_CF,0:Without AutoDimming;1:With AutoDimming
+,763,26,26,1,0,0,,220365,620365,ff,Node_ECUPresent_Part1_CF.NodeFRONT_CAMERA,0:Without NodeFRONT_CAMERA;1:With NodeFRONT_CAMERA
+,763,27,27,1,0,0,,220365,620365,ff,Node_ECUPresent_Part1_CF.NodeEBA,0:Without NodeEBA;1:With NodeEBA
+,763,28,28,1,0,0,,220365,620365,ff,Node_ECUPresent_Part1_CF.NodeMBL,0:Without NodeMBL;1:With NodeMBL
+,763,33,33,1,0,0,,220365,620365,ff,Node_ECUPresent_Part1_CF.NodeMULTIMEDIA_CANM,0:Without NodeMULTIMEDIA_CANM;1:With NodeMULTIMEDIA_CANM
+,763,39,39,1,0,0,,220365,620365,ff,Node_ECUPresent_Part1_CF.NodeADAS_C1AHS,0:Without NodeADAS_C1AHS;1:With NodeADAS_C1AHS
+,763,42,42,1,0,0,,220365,620365,ff,Node_ECUPresent_Part1_CF.NodeCDM,0:Without NodeCDM;1:With NodeCDM
+,763,43,43,1,0,0,,220365,620365,ff,Node_ECUPresent_Part1_CF.NodeETC_4GRIP,0:Without NodeETC_4GRIP;1:With NodeETC_4GRIP
+,763,44,44,1,0,0,,220365,620365,ff,Node_ECUPresent_Part1_CF.NodeSRFR,0:Without NodeSRFR;1:With NodeSRFR
+,763,45,45,1,0,0,,220365,620365,ff,Node_ECUPresent_Part1_CF.NodeHFM,0:Without NodeHFM;1:With NodeHFM
+,763,46,46,1,0,0,,220365,620365,ff,Node_ECUPresent_Part1_CF.NodeSRRR,0:Without NodeSRRR;1:With NodeSRRR
+,763,47,47,1,0,0,,220365,620365,ff,Node_ECUPresent_Part1_CF.NodeEPS,0:Without NodeEPS;1:With NodeEPS
+,763,48,48,1,0,0,,220365,620365,ff,Node_ECUPresent_Part1_CF.NodeHEVC,0:Without NodeHEVC;1:With NodeHEVC
+,763,49,49,1,0,0,,220365,620365,ff,Node_ECUPresent_Part1_CF.NodeECM,0:Without NodeECM;1:With NodeECM
+,763,50,50,1,0,0,,220365,620365,ff,Node_ECUPresent_Part1_CF.NodeAT,0:Without NodeAT;1:With NodeAT
+,763,51,51,1,0,0,,220365,620365,ff,Node_ECUPresent_Part1_CF.NodeEPKB,0:Without NodeEPKB;1:With NodeEPKB
+,763,52,52,1,0,0,,220365,620365,ff,Node_ECUPresent_Part1_CF.NodeBRAKE_ABS_VDC,0:Without NodeBRAKE_ABS_VDC;1:With NodeBRAKE_ABS_VDC
+,763,53,53,1,0,0,,220365,620365,ff,Node_ECUPresent_Part1_CF.NodeACU,0:Without NodeACU;1:With NodeACU
+,763,54,54,1,0,0,,220365,620365,ff,Node_ECUPresent_Part1_CF.NodeDMC,0:Without NodeDMC;1:With NodeDMC
+,763,55,55,1,0,0,,220365,620365,ff,Node_ECUPresent_Part1_CF.NodeUSM,0:Without NodeUSM;1:With NodeUSM
+,763,35,35,1,0,0,,220366,620366,ff,VNode_ECUPresent_Part1_CF.VNode_DMS_STANDALONE,0:Without VNode_ADR_DMC_ECU;1:With VNode_ADR_DMC_ECU
+,763,36,36,1,0,0,,220366,620366,ff,VNode_ECUPresent_Part1_CF.VNodeIVI_DMS,0:Without VNodeIVI_ADR;1:With VNodeIVI_ADR
+,763,37,37,1,0,0,,220366,620366,ff,VNode_ECUPresent_Part1_CF.VNodeADAS_TSR_OSP_ISA,0:Without VNodeADAS_TSR_OSP_ISA;1:With VNodeADAS_TSR_OSP_ISA
+,763,38,38,1,0,0,,220366,620366,ff,VNode_ECUPresent_Part1_CF.VNodeADAS_LDW_LKA,0:Without VNodeADAS_LDW_LKA;1:With VNodeADAS_LDW_LKA
+,763,39,39,1,0,0,,220366,620366,ff,VNode_ECUPresent_Part1_CF.VNodeADAS_LDWonly,0:Without VNodeADAS_LDWonly;1:With VNodeADAS_LDWonly
+,763,40,40,1,0,0,,220366,620366,ff,VNode_ECUPresent_Part1_CF.VnodeSRRL_BSIS,0:Without Vnode_SRRL_BSIS;1:With Vnode_SRRL_BSIS
+,763,41,41,1,0,0,,220366,620366,ff,VNode_ECUPresent_Part1_CF.VnodeSRRR_BSIS,0:Without Vnode_SRRR_BSIS;1:With Vnode_SRRR_BSIS
+,763,42,42,1,0,0,,220366,620366,ff,VNode_ECUPresent_Part1_CF.VNodeAVM_FAPK,0:Without VNodeAVM_FAPK;1:With VNodeAVM_FAPK
+,763,43,43,1,0,0,,220366,620366,ff,VNode_ECUPresent_Part1_CF.VNodeAVM_RearView,0:Without VNodeAVM_RearView;1:With VNodeAVM_RearView
+,763,44,44,1,0,0,,220366,620366,ff,VNode_ECUPresent_Part1_CF.VNodeSONAR_APA,0:Without VNodeSONAR_APA;1:With VNodeSONAR_APA
+,763,45,45,1,0,0,,220366,620366,ff,VNode_ECUPresent_Part1_CF.VNodeSONAR_UPA,0:Without VNodeSONAR_UPA;1:With VNodeSONAR_UPA
+,763,46,46,1,0,0,,220366,620366,ff,VNode_ECUPresent_Part1_CF.VNodeECALL,0:Without VNodeECALL;1:With VNodeECALL
+,763,47,47,1,0,0,,220366,620366,ff,VNode_ECUPresent_Part1_CF.VNodeADAS_WDA,0:Without VNodeADAS_WDA;1:With VNodeADAS_WDA
+,763,48,48,1,0,0,,220366,620366,ff,VNode_ECUPresent_Part1_CF.VNodeSBW,0:Without VNodeSBW;1:With VNodeSBW
+,763,49,49,1,0,0,,220366,620366,ff,VNode_ECUPresent_Part1_CF.VNodeSONAR_APA_FAST,0:Without VNodeSONAR_APA_FAST;1:With VNodeSONAR_APA_FAST
+,763,50,50,1,0,0,,220366,620366,ff,VNode_ECUPresent_Part1_CF.VNodeAVM_FAPK_FAST,0:Without VNodeAVM_FAPK_FAST;1:With VNodeAVM_FAPK_FAST
+,763,51,51,1,0,0,,220366,620366,ff,VNode_ECUPresent_Part1_CF.VNodeSONAR_BSW,0:Without VNodeSONAR_BSW;1:With VNodeSONAR_BSW
+,763,52,52,1,0,0,,220366,620366,ff,VNode_ECUPresent_Part1_CF.VNodeIVI_RearView,0:Without VNodeIVI_RearView;1:With VNodeIVI_RearView
+,763,53,53,1,0,0,,220366,620366,ff,VNode_ECUPresent_Part1_CF.VNodeTPMS,0:Without VNodeTPMS;1:With VNodeTPMS
+,763,54,54,1,0,0,,220366,620366,ff,VNode_ECUPresent_Part1_CF.VNodeTPW,0:Without VNodeTPW;1:With VNodeTPW
+,763,24,31,0.1,0,1,L,220368,620368,ff,FuelEstimatedConsumption_CF,
+,763,24,31,0.1,0,1,L,220369,620369,ff,LPGEstimatedConsumption_CF,
+,763,24,31,0.1,0,1,kg,220370,620370,ff,CNGEstimatedConsumption_CF,
+,763,24,31,1,0,0,km,220371,620371,ff,GasRangeCorrectKmAutonom_CF,
+,763,38,38,1,0,0,,220372,620372,ff,WidgetPresenceMMI_CF.EV_WLTP_AUTONOMY,0:Absent;1:Present
+,763,39,39,1,0,0,,220372,620372,ff,WidgetPresenceMMI_CF.ADASRoad,0:Absent;1:Present
+,763,40,40,1,0,0,,220372,620372,ff,WidgetPresenceMMI_CF.TURNBYTURN,0:Absent;1:Present
+,763,41,41,1,0,0,,220372,620372,ff,WidgetPresenceMMI_CF.WATERTEMP,0:Absent;1:Present
+,763,42,42,1,0,0,,220372,620372,ff,WidgetPresenceMMI_CF.BICARB_SECOND_GAUGE,0:Absent;1:Present
+,763,43,43,1,0,0,,220372,620372,ff,WidgetPresenceMMI_CF.ENERGYFLOW,0:Absent;1:Present
+,763,44,44,1,0,0,,220372,620372,ff,WidgetPresenceMMI_CF.BRAKEVECTORING,0:Absent;1:Present
+,763,45,45,1,0,0,,220372,620372,ff,WidgetPresenceMMI_CF.4WD,0:Absent;1:Present
+,763,46,46,1,0,0,,220372,620372,ff,WidgetPresenceMMI_CF.4RD,0:Absent;1:Present
+,763,47,47,1,0,0,,220372,620372,ff,WidgetPresenceMMI_CF.COMPASS,0:Absent;1:Present
+,763,48,48,1,0,0,,220372,620372,ff,WidgetPresenceMMI_CF.CLINOMETER,0:Absent;1:Present
+,763,49,49,1,0,0,,220372,620372,ff,WidgetPresenceMMI_CF.POWER,0:Absent;1:Present
+,763,50,50,1,0,0,,220372,620372,ff,WidgetPresenceMMI_CF.TORQUE,0:Absent;1:Present
+,763,51,51,1,0,0,,220372,620372,ff,WidgetPresenceMMI_CF.GGDIAGRAM,0:Absent;1:Present
+,763,52,52,1,0,0,,220372,620372,ff,WidgetPresenceMMI_CF.ECO_ACCEL_PEDAL,0:Absent;1:Present
+,763,53,53,1,0,0,,220372,620372,ff,WidgetPresenceMMI_CF.GED,0:Absent;1:Present
+,763,54,54,1,0,0,,220372,620372,ff,WidgetPresenceMMI_CF.DSI,0:Absent;1:Present
+,763,55,55,1,0,0,,220372,620372,ff,WidgetPresenceMMI_CF.AUDIOPHONE,0:Absent;1:Present
+,763,24,31,1,0,0,,222001,622001,ff,HandBrakeState,0:Parking brake released;1:Parking brake tightened;2:Unavailable
+,763,24,31,1,0,0,,222002,622002,ff,BrakeFluidLevelState,0:No default;1:Mini level is reached;2:Circuit short to battery or open circuit
+,763,24,31,1,0,0,,222003,622003,ff,WindscreenFluidLevel,0:No default;1:Mini level is reached
+,763,24,39,1,0,0,,222004,622004,1ff,DeltaOilMeasures.Status,0:NOT_PRESENT;1:PENDING;2:VALID;3:INVALID;4:INVALID_POWER_SUPPLY;5:IINVALID_OC;6:INVALID_SC;7:INVALID_OUT_OF_RANGE
+,763,40,55,1,0,0,mV,222004,622004,1ff,DeltaOilMeasures.Measurement,
+,763,24,39,1,0,0,Ohm,222005,622005,ff,FuelGaugeValue,
+,763,24,39,0.1,0,1,V,222006,622006,ff,BatteryVoltageMeasurement,
+,763,24,39,1,0,0,Ohm,222007,622007,ff,DimmerResistance,
+,763,31,31,1,0,0,,222008,622008,ff,OilPressureState,0:Switch OFF;1:Switch ON
+,763,24,31,1,0,0,,222009,622009,ff,TripComputerScrollState,0:No driver request;1:Upward scrolling;2:Downward scrolling;3:Page;4:OK;5:Out of range (measured resistance doesn't match with defined resistance ranges);6:Open Circuit;7:Push to talk;8:Phone;10:Home button;11:Back button;12:Left Button;13:Right button;14:Favorite button
+,763,31,31,1,0,0,,22200A,62200A,ff,IGNWire,0:IGN wire OFF;1:IGN wire ON
+,763,24,31,1,0,0,,22200B,62200B,ff,BuicVariant,
+,763,24,55,1,0,0,Ohm,22200C,62200C,1ff,ExternalTemperatureR,
+,763,31,31,1,0,0,,22200D,62200D,ff,BatteryWarningInput,0:Switch OFF;1:Switch ON
+,763,24,31,1,0,0,,22200E,62200E,ff,DimmingSwitch,0:No driver request;1:Upward scrolling;2:Downward scrolling;5:Out of range (measured resistance doesn't match with defined resistance range);6:Open circuit;9:Short circuit
+,763,24,39,0.01,0,2,l,22200F,62200F,ff,L4Value,
+,763,24,31,1,0,0,,2220C0,6220C0,ff,PWMDimmingOutputState,0:PWM_OUTPUT_OFF;1:PWM_OUTPUT_ON;2:PWM_OUTPUT_IN_PROTECTION (over current);3:PWM_OUTPUT UNAVAILABLE
+,763,24,31,1,0,0,%,2220C1,6220C1,ff,PWMDimmingOutputDutyCycle,
+,763,24,31,1,0,0,,2220C2,6220C2,ff,DayNightOutputState,0:DAYNIGHT_OUTPUT_OFF;1:DAYNIGHT_OUTPUT_ON;2:DAYNIGHT_OUTPUT_SC;3:DAYNIGHT_OUTPUT_UNAVAILABLE
+,763,24,31,1,0,0,,2220F0,6220F0,ff,AirbagTLTDiagResult,0:TLT probably OFF;1:TLT probably ON
+,763,24,31,1,0,0,,2220F1,6220F1,ff,STOPTLTFailure,0:TLT not in failure;1:TLT in failure
+,763,24,31,1,0,0,,2220F2,6220F2,ff,SERVICETLTFailure,0:TLT not in failure;1:TLT in failure
+,763,30,30,1,0,0,,2220F5,6220F5,ff,MCANActivationState.MCAN_in_Tx_mode,0:0;1:1
+,763,31,31,1,0,0,,2220F5,6220F5,ff,MCANActivationState.MCCAN_in_Rx_mode,0:0;1:1
+,763,31,31,1,0,0,,2220F6,6220F6,ff,ChronoTachyInput,0:TLT off;1:TLT on
+,763,24,55,0.01,0,2,km,222101,622101,1ff,TripDistanceKm,
+,763,24,39,0.05,0,2,L,222102,622102,ff,TripFuelUsed,
+,763,24,55,1,0,0,s,222104,622104,1ff,TripTimer,
+,763,24,31,1,0,0,,222105,622105,ff,CauseOfLastTripComputerReset,0:never resetted;1:ADAC button customer reset;2:Multimedia Customer reset;3:Dist/time/carb overflow;4:odometer update;5:CAN frame loss;6:diag routine;7:Overflow of Electrical consumption value (EV specific);8:SW reset (TCI _I loss)
+,763,24,39,0.05,0,2,L,222106,622106,ff,TripFuelLPG,
+,763,24,39,0.05,0,2,kg,222107,622107,ff,TripFuelCNG,
+,763,24,55,0.01,0,2,km,222108,622108,1ff,TripDistLPGCNG,
+,763,24,31,1,0,0,,222109,622109,ff,CauseOfLastTripComputerGasReset,0:Never resetted;1:ADAC buttons customer reset;2:Multimedia customer reset;3:Dist/time/carb overflow;4:Odometer update;5:CAN frame loss;6:Diag routine;7:Overflow of electrical consumption value (EV specific);8:SW reset (TCI_I loss)
+,763,24,31,1,0,0,,22210A,62210A,ff,CauseOfLastTripComputerGlobalReset,0:Never resetted;1:ADAC buttons customer reset;2:Multimedia customer reset;3:Dist/time/carb overflow;4:Odometer update;5:CAN frame loss;6:Diag routine;7:Overflow of electrical consumption value (EV specific);8:SW reset (TCI_I loss)
+,763,24,39,1,0,0,mV,22210B,62210B,ff,MemorizedOILMeasures,
+,763,24,31,1,0,0,,22210C,62210C,ff,MemorizedOILMeasuresOrigin,0:OIL_NEVER_MEASURED;1:LAST_MEASURE;2:PREVIOUS_MEASURE
+,763,29,29,1,0,0,,22210D,62210D,ff,OILFlags.Flag Lowered Oil,0:FALSE;1:TRUE
+,763,30,30,1,0,0,,22210D,62210D,ff,OILFlags.Flag Engine Hot,0:FALSE;1:TRUE
+,763,31,31,1,0,0,,22210D,62210D,ff,OILFlags.Flag Sensor Hot,0:FALSE;1:TRUE
+,763,24,55,0.001,0,2,L,22210E,62210E,1ff,LastKilometersFuel,
+,763,24,39,0.01,0,2,L,222201,622201,ff,L0Value,
+,763,24,39,0.01,0,2,L,222202,622202,ff,L1Value,
+,763,24,39,0.01,0,2,L,222203,622203,ff,L2Value,
+,763,24,55,1,0,0,km,222204,622204,1ff,DistanceAtBackUpReadjust,
+,763,24,39,0.01,0,2,L,222205,622205,ff,LbackupValue,
+,763,24,39,0.01,0,2,L,222206,622206,ff,GAU_L1Value,
+,763,24,39,0.1,32767,1,L,222207,622207,1ff,GAU_StaticAngleLong,
+,763,24,39,0.1,32767,1,L,222208,622208,1ff,GAU_StaticAngleTrans,
+,763,24,39,0.1,32767,1,L,222209,622209,1ff,GAU_DynamicSlopeAngle,
+,763,24,31,1,0,0,,222401,622401,ff,FuelReadjustmentCause,0:NO_FUEL_UPDATE;2:WITH_L2_AT_ZERO_SPEED;3:WITH_L2OFF_L0;4:WITH_L0_L3_NOMINAL;5:WITH_DIAG_SERVICE;8:L2 is initialized with Diag request;10:WITH_FUEL_FLOW_FAILURE;11:WITH_L0_L3_NEAR_FULL;12:WITH_BACKUP_ALERT
+,763,24,31,1,0,0,L,222402,622402,ff,L0onDuringFuelReadjust,
+,763,24,31,1,0,0,L,222403,622403,ff,L3DuringFuelReadjust,
+,763,24,31,1,0,0,L,222404,622404,ff,L2offDuringFuelReadjust,
+,763,30,30,1,0,0,,222406,622406,ff,NVMStatus.NVM Backup solution,0:By default;1:Use of ROM values
+,763,31,31,1,0,0,,222406,622406,ff,NVMStatus.Status NVM,0:OK;1:Unavailable
+,763,28,28,1,0,0,,222407,622407,ff,FuelLevelStatus.GasGauge,0:OK;1:Gas gauge in default
+,763,29,29,1,0,0,,222407,622407,ff,FuelLevelStatus.GasFlow,0:OK;1:Gas flow in default
+,763,30,30,1,0,0,,222407,622407,ff,FuelLevelStatus.FuelGauge,0:OK;1:Fuel gauge in default
+,763,31,31,1,0,0,,222407,622407,ff,FuelLevelStatus.FuelFlow,0:OK;1:Fuel flow in default
+,763,24,31,1,0,0,,222408,622408,ff,NumberResetsWithBURAMLoss,
+,763,24,31,1,0,0,,222409,622409,ff,NumberIntendedResets,
+,763,25,25,1,0,0,,22240A,62240A,ff,UCEConfigurationErrorPart1.NodeSRVM,0:OK;1:SRVM configuration error detection
+,763,26,26,1,0,0,,22240A,62240A,ff,UCEConfigurationErrorPart1.NodeBSWRadar,0:OK;1:BSWRadar configuration error detection
+,763,27,27,1,0,0,,22240A,62240A,ff,UCEConfigurationErrorPart1.NodeEBA,0:OK;1:EBA configuration error detection
+,763,28,28,1,0,0,,22240A,62240A,ff,UCEConfigurationErrorPart1.NodeMBL,0:OK;1:MBL configuration error detection
+,763,33,33,1,0,0,,22240A,62240A,ff,UCEConfigurationErrorPart1.NodeMULTIMEDIA_CANM,0:OK;1:MULTIMEDIA_CANM configuration error detection
+,763,36,36,1,0,0,,22240A,62240A,ff,UCEConfigurationErrorPart1.NodeMAGIC_FOLDING,0:OK;1:RearSeat configuration error detection
+,763,37,37,1,0,0,,22240A,62240A,ff,UCEConfigurationErrorPart1.NodeFront Camera,0:OK;1:FrontCamera configuration error detection
+,763,38,38,1,0,0,,22240A,62240A,ff,UCEConfigurationErrorPart1.NodeRADAR,0:OK;1:RADAR configuration error detection
+,763,39,39,1,0,0,,22240A,62240A,ff,UCEConfigurationErrorPart1.NodeADAS_C1AREG,0:OK;1:ADAS configuration error detection
+,763,42,42,1,0,0,,22240A,62240A,ff,UCEConfigurationErrorPart1.NodeFWS,0:OK;1:FWS configuration error detection
+,763,43,43,1,0,0,,22240A,62240A,ff,UCEConfigurationErrorPart1.NodeETC_4GRIP,0:OK;1:ETC configuration error detection
+,763,44,44,1,0,0,,22240A,62240A,ff,UCEConfigurationErrorPart1.NodeSONAR,0:OK;1:SONAR configuration error detection
+,763,45,45,1,0,0,,22240A,62240A,ff,UCEConfigurationErrorPart1.NodeHFM,0:OK;1:HFM configuration error detection
+,763,47,47,1,0,0,,22240A,62240A,ff,UCEConfigurationErrorPart1.NodeEPS,0:OK;1:EPS configuration error detection
+,763,48,48,1,0,0,,22240A,62240A,ff,UCEConfigurationErrorPart1.NodeHEVC,0:OK;1:HEVC configuration error detection
+,763,49,49,1,0,0,,22240A,62240A,ff,UCEConfigurationErrorPart1.NodeECM,0:OK;1:ECM configuration error detection
+,763,50,50,1,0,0,,22240A,62240A,ff,UCEConfigurationErrorPart1.NodeAT,0:OK;1:AT configuration error detection
+,763,51,51,1,0,0,,22240A,62240A,ff,UCEConfigurationErrorPart1.NodeEPKB,0:OK;1:EPKB configuration error detection
+,763,52,52,1,0,0,,22240A,62240A,ff,UCEConfigurationErrorPart1.NodeBrake_ABS_VDC,0:OK;1:Brake_ABS_VDC configuration error detection
+,763,53,53,1,0,0,,22240A,62240A,ff,UCEConfigurationErrorPart1.NodeACU,0:OK;1:ACU configuration error detection
+,763,55,55,1,0,0,,22240A,62240A,ff,UCEConfigurationErrorPart1.NodeUSM,0:OK;1:USM configuration error detection
+,763,24,55,1,0,0,,22240B,62240B,1ff,UCEConfigurationErrorPart2,
+,763,24,39,0.01,0,2,L,22240C,62240C,ff,OldGAUoutput_LbackUpoff,
+,763,24,39,0.01,0,2,L,22240D,62240D,ff,OldGAUoutput_L3,
+,763,24,39,1,0,0,,22240F,62240F,ff,CauseOfLastStopService.BUIC line number related to last service alert,
+,763,40,55,1,0,0,,22240F,62240F,ff,CauseOfLastStopService.BUIC line number related to last stop alert,
+,763,24,55,1e-06,0,2,L,222410,622410,1ff,OldGAUoutput_L2off,
+,763,24,39,1,0,0,Ohm,222411,622411,ff,GAU_RjaugeValue,
+,763,24,39,0.01,0,2,L,222412,622412,ff,GAU_GaugedLevel,
+,763,24,39,0.01,0,2,L,222413,622413,ff,GAU_FilteredGaugedLevel,
+,763,24,39,0.01,0,2,L,222414,622414,ff,GAU_Lbackup,
+,763,24,31,1,0,0,,222415,622415,ff,GAU_IsFillingConfirmed,0:Not Confirmed;1:Confirmed
+,763,24,39,0.01,0,2,L,222416,622416,ff,GAU_LevelDisplayedRefLastFilling,
+,763,24,39,0.01,0,2,L,222417,622417,ff,GAU_LevelGaugedRefLastFilling,
+,763,24,39,0.01,0,2,L,222418,622418,ff,GAU_LevelDisplayed,
+,763,24,39,0.01,0,2,L,222419,622419,ff,GAU_FilteredGaugedLevelBeforeSleep,
+,763,24,31,1,0,0,,22241A,62241A,ff,GAU_IsFillingConfirmedBeforeSleep,0:Not confirmed;1:Confirmed
+,763,24,39,0.01,0,2,L,22241B,62241B,ff,GAU_LBackUpBeforeSleep,
+,763,24,39,0.01,0,2,L,22241C,62241C,ff,GAU_LevelDisplayedRefBeforeSleep,
+,763,24,39,0.01,0,2,L,22241D,62241D,ff,GAU_LevelGaugedRefBeforeSleep,
+,763,24,39,0.01,0,2,L,22241E,62241E,ff,GAU_DisplayedLevelBeforeSleep,
+,763,24,31,1,0,0,,22241F,62241F,ff,GAU_FuelReadjustmentCause,
+,763,31,31,1,0,0,,222501,622501,ff,ClusterConfigurationError_PetrolGau,0:OK;1:NOK  Petrol gauging calibration error detection
+,763,31,31,1,0,0,,222502,622502,ff,ClusterConfigurationError_CNC,0:Cluster has been configured;1:Cluster has never been configured
+,763,31,31,1,0,0,,222503,622503,ff,ClusterConfigurationError_TripUnitCons,0:Trip Unit has been correctly configured;1:Trip Unit has not been correctly configured
+,763,24,31,1,0,0,,222504,622504,ff,ClusterConfigurationError_ConfLang,0:Configured language is KNOWN;1:Configured language is UNKNOWN
+,763,24,39,1,0,0,km,22250A,62250A,ff,MSCOilChgRemainingDistance,
+,763,24,39,1,0,0,d,22250B,62250B,ff,TimeBeforeDraining,
+,763,24,39,1,0,0,km,22250C,62250C,ff,MSCServiceInternalDistance,
+,763,24,55,1,0,0,,22250D,62250D,1ff,MSCServiceRemainingTime,
+,763,24,55,1,0,0,,22250E,62250E,1ff,ClusterCurrentDistance,
+,763,24,55,0.01,0,2,km,222604,622604,1ff,ExtECUDistBeforeReadjust,
+,763,24,55,0.01,0,2,km,222605,622605,1ff,ClusterDistBeforeReadjust,
+,763,24,31,1,0,0,,222606,622606,ff,DistUpdateByDiagCounter,
+,763,24,31,1,0,0,,222607,622607,ff,DistUpdateByExtECUCounter,
+,763,24,39,1,0,0,,222701,622701,ff,ClusterSWInformation.ClusterBasicSWNumber,
+,763,40,55,1,0,0,,222701,622701,ff,ClusterSWInformation.ClusterApplicativeSWNumber,
+,763,56,71,1,0,0,,222701,622701,ff,ClusterSWInformation.ClusterGraphicalRessourceNumber,
+,763,72,87,1,0,0,,222701,622701,ff,ClusterSWInformation.ClusterNavGraphicsRessourceNumber,
+,763,88,103,1,0,0,,222701,622701,ff,ClusterSWInformation.ClusterSoundRessourceNumber,
+,763,24,87,1,0,0,,222703,622703,2ff,CANMessageSetsExtended,
+,763,24,39,1,0,0,°C,222802,622802,ff,Internal Temperature,
+,763,24,39,0.1,400,1,°C,222803,622803,1ff,ExternalTempWire,
+,763,24,31,1,0,0,,222807,622807,ff,NumberResetsCausedByFailuresGIP,
+,763,24,31,1,0,0,,222808,622808,ff,NumberIntendedResetsGIP,
+,763,24,55,1,0,0,km,222809,622809,1ff,MSCGeneralOdoServiceTarget,
+,763,24,55,1,0,0,km,22280A,62280A,1ff,MSCGeneralOdoOilChgTarget,
+,763,26,26,1,0,0,,22280B,62280B,ff,NodeConfigurationError_Part1.NodeFRONT CAMERA,0:OK;1:FrontCamera configuration error detection
+,763,27,27,1,0,0,,22280B,62280B,ff,NodeConfigurationError_Part1.NodeEBA,0:OK;1:EBA configuration error detection
+,763,28,28,1,0,0,,22280B,62280B,ff,NodeConfigurationError_Part1.NodeMBL,0:OK;1:MBL configuration error detection
+,763,33,33,1,0,0,,22280B,62280B,ff,NodeConfigurationError_Part1.NodeMULTIMEDIA_CANM,0:OK;1:MULTIMEDIA_CANM configuration error detection
+,763,39,39,1,0,0,,22280B,62280B,ff,NodeConfigurationError_Part1.NodeADAS_C1AHS,0:OK;1:ADAS_C1AHS configuration error detection
+,763,42,42,1,0,0,,22280B,62280B,ff,NodeConfigurationError_Part1.NodeCDM,0:OK;1:FWS configuration error detection
+,763,43,43,1,0,0,,22280B,62280B,ff,NodeConfigurationError_Part1.NodeETC_4GRIP,0:OK;1:ETC configuration error detection
+,763,44,44,1,0,0,,22280B,62280B,ff,NodeConfigurationError_Part1.NodeSRFR,0:OK;1:SRFR configuration error detection
+,763,45,45,1,0,0,,22280B,62280B,ff,NodeConfigurationError_Part1.NodeHFM,0:OK;1:HFM configuration error detection
+,763,46,46,1,0,0,,22280B,62280B,ff,NodeConfigurationError_Part1.NodeSRRR,0:OK;1:SRRR configuration error detection
+,763,47,47,1,0,0,,22280B,62280B,ff,NodeConfigurationError_Part1.NodeEPS,0:OK;1:EPS configuration error detection
+,763,48,48,1,0,0,,22280B,62280B,ff,NodeConfigurationError_Part1.NodeHEVC,0:OK;1:HEVC configuration error detection
+,763,49,49,1,0,0,,22280B,62280B,ff,NodeConfigurationError_Part1.NodeECM,0:OK;1:ECM configuration error detection
+,763,50,50,1,0,0,,22280B,62280B,ff,NodeConfigurationError_Part1.NodeAT,0:OK;1:AT configuration error detection
+,763,51,51,1,0,0,,22280B,62280B,ff,NodeConfigurationError_Part1.NodeEPKB,0:OK;1:EPKB configuration error detection
+,763,52,52,1,0,0,,22280B,62280B,ff,NodeConfigurationError_Part1.NodeBRAKE_ABS_VDC,0:OK;1:Brake_ABS_VDC configuration error detection
+,763,53,53,1,0,0,,22280B,62280B,ff,NodeConfigurationError_Part1.NodeACU,0:OK;1:ACU configuration error detection
+,763,54,54,1,0,0,,22280B,62280B,ff,NodeConfigurationError_Part1.NodeDMC,0:OK;1:DMC configuration error detection
+,763,55,55,1,0,0,,22280B,62280B,ff,NodeConfigurationError_Part1.NodeUSM,0:OK;1:USM configuration error detection
+,763,24,55,1,0,0,,22280C,62280C,ff,VNodeConfigurationError_Part1,
+,763,24,39,1,0,0,lx,222810,622810,ff,LuxSensor_1,
+,763,24,39,1,0,0,lx,222811,622811,ff,LuxSensor_2,
+,763,24,39,1,0,0,mV,222812,622812,ff,Uoil1,
+,763,24,39,1,0,0,mV,222813,622813,ff,Uoil2,
+,763,24,31,1,0,0,ms,222814,622814,ff,Uoil1_timing,
+,763,24,39,1,0,0,ms,222815,622815,ff,DeltaT_OilMeasure,
+,763,24,31,1,0,0,,222816,622816,ff,NumberDiagnosticResets,
+,763,24,31,1,0,0,,222817,622817,ff,NumberSafetyResets,
+,763,24,31,1,0,0,,222818,622818,ff,NumberResetsWithoutBURAMLoss,
+,763,24,31,1,0,0,,222819,622819,ff,StartCause,0:WAKE_UP_CAN;1:RESET_WITH_RAM_LOSS;2:RESET_WITHOUT_RAM_LOSS
+,763,24,31,1,0,0,,22EF01,62EF01,ff,Supplier Fault Code,0:unavailable;1:Safety_TLTService1;2:Safety_TLTService2;3:Safety_TLTService3;4:Safety_TLTService4;5:Safety_TLTService5;6:Safety_TLTService6;7:Safety_TLTService7 (specific S100);8:Safety_TLTService8;9:Safety_TLTService9;10:Safety_TLTService10;11:Safety_TLTService11;12:Safety_TLTService12;13:Safety_TLTService13 (NA S100);14:Safety_TLTService14 (NA S100);15:Safety_TLTService15 (NA S100);16:Safety_TLTService16 (NA S100);17:Safety_TLTService17 (NA S100);18:Safety_TLTService18 (NA S100);19:Safety_TLTService19 (NA S100);20:Safety_TLTStop1 (NA S100);21:Safety_TLTStop2;22:Safety_TLTStop3;23:Safety_TLTStop4;24:Safety_TLTStop5;25:Safety_TLTStop6;26:Safety_TLTStop7;27:Safety_TLTStop8;28:Safety_TLTStop9;29:Safety_TLTParkBrake1;30:Safety_TLTAirbag1;31:Safety_TLTAirbag2 (specific S100);32:Safety_TLTHandsOffDetection1;33:Safety_Buzzer1;34:Safety_Buzzer2;35:Safety_Buzzer3;36:Safety_TLTStop10 (NA S100);37:Safety_TLTStop20 (NA S100);38:Safety_TLTStop21 (NA S100);81:CPU or FPU Self-test failed;82:RAM memory init failed;83:ROM memory init failed;84:D-flash init failed;85:Abort/internal exception;86:ADC test failed;87:PWM output failiure;88:Power supply supervision by MCU;89:Cache memory;113:HW reset: Power loss : DID NumberIntendedResetsGIP;114:HW or SW reset 11XX : DID NumberDiagnosticResets;115:for Watchdog: DID numberResetsCausedByFailuresGIP;116:for safety reset: DID NumberSafetyResets;117:other;138:Led driver failure;241:CPU or FPU self-test failed;242:RAM Memory init failed;243:ROM Memory init failed;244:D-Flash init failed;245:Abort/Internal exception;246:ADC test Failed;247:PWM Output failiure;248:Power supply monitoring by MCU;249:Cache Memory;250:LED driver failiure
+,763,24,151,1,0,0,,22F010,62F010,2ff,ProgrammingOperationFingerprint,
+,763,24,103,1,0,0,,22F011,62F011,2ff,IndexSrvData,
+,763,24,103,1,0,0,,22F012,62F012,2ff,OperationalReference,
+,763,24,103,1,0,0,,22F013,62F013,2ff,SecondaryOperationalReference,
+,763,24,103,1,0,0,,22F081,62F081,2ff,MegaFrame1.ConfigurationDataReferenceAfterConfigurationProcess,
+,763,104,111,1,0,0,,22F081,62F081,ff,MegaFrame1.Language_CF,0:Albanese;1:Arabic;2:Bulgarian;3:Chinese Mandarin(Simplified Chinese character);4:Croatian;5:Czech;6:Danish;7:Dutch;8:English (UK);9:Estonian;10:Finnish;11:French;12:German;13:Greek;14:Hebrew;15:Hindi;16:Hungarian;17:Indonesian (Bahasa);18:Italian;19:Japanese;20:Korean;21:Latvian;22:Lithuanian;23:Norwegian;24:Persian (Farsi / Iranian);25:Polish;26:Portuguese (Portugal);27:Portuguese Brazilian;28:Romanian;29:Russian;30:Serbian;31:Slovakian;32:Slovenian;33:Spanish (Castillan);34:Spanish Latin American (also Mexican);35:Swedish;36:Turkish;37:Ukrainian;38:Vietnamese;39:Predisposal;255:Not used
+,763,112,119,1,0,0,,22F081,62F081,ff,MegaFrame1.GearboxType_CF,0:Manual gearbox;1:Automatic gearbox (pluristable PRND);2:Automatic gearbox (ShiftByWire H-grid);3:Automatic gearbox (I-Shifter ICE PRND);4:Automatic gearbox (I-Shifter EV/PHEV PRNDB);5:Automatic gearbox (pluristable PRNDL -> CVT);6:Automatic gearbox (pluristable PRNDB -> EV/PHEV);7:Reserved;8:Automatic gearbox (I-Shifter ICE RND);9:Automatic gearbox (I-Shifter EV/PHEV RNDB)
+,763,120,127,1,0,0,,22F081,62F081,ff,MegaFrame1.CarburationType_CF,0:Petrol;1:Diesel;2:GNC;3:GPL;4:Petrol/GNC;5:Petrol/GPL;6:PHEV;7:EV;8:HEV
+,763,128,135,1,0,0,,22F081,62F081,ff,MegaFrame1.DistanceUnit_CF,0:km;1:miles
+,763,136,143,1,0,0,,22F081,62F081,ff,MegaFrame1.VolumeUnit_CF,0:Litre;1:gallon UK;2:gallon US
+,763,144,151,1,0,0,,22F081,62F081,ff,MegaFrame1.TripComputerType_CF,0:without Trip Computer;1:volume/mileage full;2:mileage/volume full;3:volume/mileage partial;4:mileage/volume partial
+,763,152,159,1,0,0,,22F081,62F081,ff,MegaFrame1.TyrePressureUnit_CF,0:bar;1:psi
+,763,160,167,1,0,0,,22F081,62F081,ff,MegaFrame1.VehicleGUIStyle_CF,0:Hatchback;1:Sedan;2:SUV;3:LCV/CDV
+,763,168,175,1,0,0,,22F081,62F081,ff,MegaFrame1.FrontSBRInhibition_CF,0:Front SBR not inhibited;1:Front SBR inhibited
+,763,176,183,1,0,0,,22F081,62F081,ff,MegaFrame1.ParkingBrakeType_CF,0:Manual Parking Brake;1:Assisted Parking Brake
+,763,184,184,1,0,0,,22F081,62F081,ff,MegaFrame1.TelltaleAutotestP1_CF.ABS,0:Not autotested;1:Autotested
+,763,185,185,1,0,0,,22F081,62F081,ff,MegaFrame1.TelltaleAutotestP1_CF.ESC,0:Not autotested;1:Autotested
+,763,186,186,1,0,0,,22F081,62F081,ff,MegaFrame1.TelltaleAutotestP1_CF.ESC_OFF,0:Not autotested;1:Autotested
+,763,187,187,1,0,0,,22F081,62F081,ff,MegaFrame1.TelltaleAutotestP1_CF.TPMS,0:Not autotested;1:Autotested
+,763,188,188,1,0,0,,22F081,62F081,ff,MegaFrame1.TelltaleAutotestP1_CF.StopStart_Unavailable,0:Not autotested;1:Autotested
+,763,189,189,1,0,0,,22F081,62F081,ff,MegaFrame1.TelltaleAutotestP1_CF.EPS,0:Not autotested;1:Autotested
+,763,190,190,1,0,0,,22F081,62F081,ff,MegaFrame1.TelltaleAutotestP1_CF.Airbag,0:Not autotested;1:Autotested
+,763,191,191,1,0,0,,22F081,62F081,ff,MegaFrame1.TelltaleAutotestP1_CF.HFP,0:Not autotested;1:Autotested
+,763,192,192,1,0,0,,22F081,62F081,ff,MegaFrame1.TelltaleAutotestP1_CF.GAS_LPG,0:Not autotested;1:Autotested
+,763,193,193,1,0,0,,22F081,62F081,ff,MegaFrame1.TelltaleAutotestP1_CF.FCW,0:Not autotested;1:Autotested
+,763,194,194,1,0,0,,22F081,62F081,ff,MegaFrame1.TelltaleAutotestP1_CF.UREA,0:Not autotested;1:Autotested
+,763,195,195,1,0,0,,22F081,62F081,ff,MegaFrame1.TelltaleAutotestP1_CF.Electrical_Failure,0:Not autotested;1:Autotested
+,763,196,196,1,0,0,,22F081,62F081,ff,MegaFrame1.TelltaleAutotestP1_CF.HV_Battery_too_hot,0:Not autotested;1:Autotested
+,763,198,198,1,0,0,,22F081,62F081,ff,MegaFrame1.TelltaleAutotestP1_CF.AEBS_failure_OFF,0:Not autotested;1:Autotested
+,763,199,199,1,0,0,,22F081,62F081,ff,MegaFrame1.TelltaleAutotestP1_CF.MiniFlex,0:Not autotested;1:Autotested
+,763,200,200,1,0,0,,22F081,62F081,ff,MegaFrame1.TelltaleAutotestP1_CF.MinorBrakingFailure,0:Not autotested;1:Autotested
+,763,201,201,1,0,0,,22F081,62F081,ff,MegaFrame1.TelltaleAutotestP1_CF.DPF,0:Not autotested;1:Autotested
+,763,202,202,1,0,0,,22F081,62F081,ff,MegaFrame1.TelltaleAutotestP1_CF.Fuel_cap_open,0:Not autotested;1:Autotested
+,763,203,203,1,0,0,,22F081,62F081,ff,MegaFrame1.TelltaleAutotestP1_CF.lightingFailure,0:Not autotested;1:Autotested
+,763,204,204,1,0,0,,22F081,62F081,ff,MegaFrame1.TelltaleAutotestP1_CF.LDW,0:Not autotested;1:Autotested
+,763,205,205,1,0,0,,22F081,62F081,ff,MegaFrame1.TelltaleAutotestP1_CF.AFS_Failure,0:Not autotested;1:Autotested
+,763,206,206,1,0,0,,22F081,62F081,ff,MegaFrame1.TelltaleAutotestP1_CF.ADAS_Hands_OFF_detection,0:Not autotested;1:Autotested
+,763,207,207,1,0,0,,22F081,62F081,ff,MegaFrame1.TelltaleAutotestP1_CF.Electrical_failure_Major,0:Not autotested;1:Autotested
+,763,208,208,1,0,0,,22F081,62F081,ff,MegaFrame1.TelltaleAutotestP1_CF.Charge_failure,0:Not autotested;1:Autotested
+,763,209,209,1,0,0,,22F081,62F081,ff,MegaFrame1.TelltaleAutotestP1_CF.xEV_System_Failure,0:Not autotested;1:Autotested
+,763,210,210,1,0,0,,22F081,62F081,ff,MegaFrame1.TelltaleAutotestP1_CF.SBS_failure_OFF,0:Not autotested;1:Autotested
+,763,211,211,1,0,0,,22F081,62F081,ff,MegaFrame1.TelltaleAutotestP1_CF.Oil_Pressure,0:Not autotested;1:Autotested
+,763,212,212,1,0,0,,22F081,62F081,ff,MegaFrame1.TelltaleAutotestP1_CF.WaterTemp,0:Not autotested;1:Autotested
+,763,213,213,1,0,0,,22F081,62F081,ff,MegaFrame1.TelltaleAutotestP1_CF.FuelLow,0:Not autotested;1:Autotested
+,763,214,214,1,0,0,,22F081,62F081,ff,MegaFrame1.TelltaleAutotestP1_CF.EVTractionBatteryLow,0:Not autotested;1:Autotested
+,763,216,223,1,0,0,,22F081,62F081,ff,MegaFrame1.TACStrategy_CF,0:No Filter;1:Fast Filter only (Korean market);2:Full filter
+,763,224,231,1,0,0,,22F081,62F081,ff,MegaFrame1.UPAMMI_CF,0:without UPA MMI;1:with UPA without sound;2:with UPA with sound with temporary mute;3:with UPA with sound without temporary mute
+,763,232,239,1,0,0,,22F081,62F081,ff,MegaFrame1.TPMSMMI_CF,0:Without TPMS without TPW;1:With TPMS and reset;2:With TPW;3:With TPMS without reset
+,763,240,247,1,0,0,,22F081,62F081,ff,MegaFrame1.OverspeedWarningPresent_CF,0:Without overspeed warning;1:With overspeed warning (GCC countries);2:With overspeed warning (India)
+,763,248,248,1,0,0,,22F081,62F081,ff,MegaFrame1.DisplayableLanguage_P1_CF.Hindi,0:not displayable;1:displayable
+,763,249,249,1,0,0,,22F081,62F081,ff,MegaFrame1.DisplayableLanguage_P1_CF.Hebrew,0:not displayable;1:displayable
+,763,250,250,1,0,0,,22F081,62F081,ff,MegaFrame1.DisplayableLanguage_P1_CF.Greek,0:not displayable;1:displayable
+,763,251,251,1,0,0,,22F081,62F081,ff,MegaFrame1.DisplayableLanguage_P1_CF.German,0:not displayable;1:displayable
+,763,252,252,1,0,0,,22F081,62F081,ff,MegaFrame1.DisplayableLanguage_P1_CF.French,0:not displayable;1:displayable
+,763,253,253,1,0,0,,22F081,62F081,ff,MegaFrame1.DisplayableLanguage_P1_CF.Finnish,0:not displayable;1:displayable
+,763,254,254,1,0,0,,22F081,62F081,ff,MegaFrame1.DisplayableLanguage_P1_CF.Estonian,0:not displayable;1:displayable
+,763,255,255,1,0,0,,22F081,62F081,ff,MegaFrame1.DisplayableLanguage_P1_CF.English,0:not displayable;1:displayable
+,763,256,256,1,0,0,,22F081,62F081,ff,MegaFrame1.DisplayableLanguage_P1_CF.Dutch,0:not displayable;1:displayable
+,763,257,257,1,0,0,,22F081,62F081,ff,MegaFrame1.DisplayableLanguage_P1_CF.Danish,0:not displayable;1:displayable
+,763,258,258,1,0,0,,22F081,62F081,ff,MegaFrame1.DisplayableLanguage_P1_CF.Czech,0:not displayable;1:displayable
+,763,259,259,1,0,0,,22F081,62F081,ff,MegaFrame1.DisplayableLanguage_P1_CF.Croatian,0:not displayable;1:displayable
+,763,260,260,1,0,0,,22F081,62F081,ff,MegaFrame1.DisplayableLanguage_P1_CF.Chinese_Mandarin,0:not displayable;1:displayable
+,763,261,261,1,0,0,,22F081,62F081,ff,MegaFrame1.DisplayableLanguage_P1_CF.Bulgarian,0:not displayable;1:displayable
+,763,262,262,1,0,0,,22F081,62F081,ff,MegaFrame1.DisplayableLanguage_P1_CF.Arabic,0:not displayable;1:displayable
+,763,263,263,1,0,0,,22F081,62F081,ff,MegaFrame1.DisplayableLanguage_P1_CF.Albanese,0:not displayable;1:displayable
+,763,264,264,1,0,0,,22F081,62F081,ff,MegaFrame1.DisplayableLanguage_P2_CF.Slovakian,0:not displayable;1:displayable
+,763,265,265,1,0,0,,22F081,62F081,ff,MegaFrame1.DisplayableLanguage_P2_CF.Serbian,0:not displayable;1:displayable
+,763,266,266,1,0,0,,22F081,62F081,ff,MegaFrame1.DisplayableLanguage_P2_CF.Russian,0:not displayable;1:displayable
+,763,267,267,1,0,0,,22F081,62F081,ff,MegaFrame1.DisplayableLanguage_P2_CF.Romanian,0:not displayable;1:displayable
+,763,268,268,1,0,0,,22F081,62F081,ff,MegaFrame1.DisplayableLanguage_P2_CF.Portuguese_Brazilian,0:not displayable;1:displayable
+,763,269,269,1,0,0,,22F081,62F081,ff,MegaFrame1.DisplayableLanguage_P2_CF.Portuguese_Portugual,0:not displayable;1:displayable
+,763,270,270,1,0,0,,22F081,62F081,ff,MegaFrame1.DisplayableLanguage_P2_CF.Polish,0:not displayable;1:displayable
+,763,271,271,1,0,0,,22F081,62F081,ff,MegaFrame1.DisplayableLanguage_P2_CF.Persian_Farsi_Iranian,0:not displayable;1:displayable
+,763,272,272,1,0,0,,22F081,62F081,ff,MegaFrame1.DisplayableLanguage_P2_CF.Norwegian,0:not displayable;1:displayable
+,763,273,273,1,0,0,,22F081,62F081,ff,MegaFrame1.DisplayableLanguage_P2_CF.Lithuanian,0:not displayable;1:displayable
+,763,274,274,1,0,0,,22F081,62F081,ff,MegaFrame1.DisplayableLanguage_P2_CF.Latvian,0:not displayable;1:displayable
+,763,275,275,1,0,0,,22F081,62F081,ff,MegaFrame1.DisplayableLanguage_P2_CF.Korean,0:not displayable;1:displayable
+,763,276,276,1,0,0,,22F081,62F081,ff,MegaFrame1.DisplayableLanguage_P2_CF.Japanese,0:not displayable;1:displayable
+,763,277,277,1,0,0,,22F081,62F081,ff,MegaFrame1.DisplayableLanguage_P2_CF.Italian,0:not displayable;1:displayable
+,763,278,278,1,0,0,,22F081,62F081,ff,MegaFrame1.DisplayableLanguage_P2_CF.Indonesian_Bahasa,0:not displayable;1:displayable
+,763,279,279,1,0,0,,22F081,62F081,ff,MegaFrame1.DisplayableLanguage_P2_CF.Hungarian,0:not displayable;1:displayable
+,763,280,280,1,0,0,,22F081,62F081,ff,MegaFrame1.DisplayableLanguage_P3_CF.PredisposalB15,0:not displayable;1:displayable
+,763,281,281,1,0,0,,22F081,62F081,ff,MegaFrame1.DisplayableLanguage_P3_CF.PredisposalB14,0:not displayable;1:displayable
+,763,282,282,1,0,0,,22F081,62F081,ff,MegaFrame1.DisplayableLanguage_P3_CF.PredisposalB13,0:not displayable;1:displayable
+,763,283,283,1,0,0,,22F081,62F081,ff,MegaFrame1.DisplayableLanguage_P3_CF.PredisposalB12,0:not displayable;1:displayable
+,763,284,284,1,0,0,,22F081,62F081,ff,MegaFrame1.DisplayableLanguage_P3_CF.PredisposalB11,0:not displayable;1:displayable
+,763,285,285,1,0,0,,22F081,62F081,ff,MegaFrame1.DisplayableLanguage_P3_CF.PredisposalB10,0:not displayable;1:displayable
+,763,286,286,1,0,0,,22F081,62F081,ff,MegaFrame1.DisplayableLanguage_P3_CF.PredisposalB9,0:not displayable;1:displayable
+,763,287,287,1,0,0,,22F081,62F081,ff,MegaFrame1.DisplayableLanguage_P3_CF.PredisposalB8,0:not displayable;1:displayable
+,763,288,288,1,0,0,,22F081,62F081,ff,MegaFrame1.DisplayableLanguage_P3_CF.PredisposalB7,0:not displayable;1:displayable
+,763,289,289,1,0,0,,22F081,62F081,ff,MegaFrame1.DisplayableLanguage_P3_CF.Vietnamese,0:not displayable;1:displayable
+,763,290,290,1,0,0,,22F081,62F081,ff,MegaFrame1.DisplayableLanguage_P3_CF.Ukrainian,0:not displayable;1:displayable
+,763,291,291,1,0,0,,22F081,62F081,ff,MegaFrame1.DisplayableLanguage_P3_CF.Turkish,0:not displayable;1:displayable
+,763,292,292,1,0,0,,22F081,62F081,ff,MegaFrame1.DisplayableLanguage_P3_CF.Swedish,0:not displayable;1:displayable
+,763,293,293,1,0,0,,22F081,62F081,ff,MegaFrame1.DisplayableLanguage_P3_CF.Spanish_Latin_American,0:not displayable;1:displayable
+,763,294,294,1,0,0,,22F081,62F081,ff,MegaFrame1.DisplayableLanguage_P3_CF.Spanish_Castillan,0:not displayable;1:displayable
+,763,295,295,1,0,0,,22F081,62F081,ff,MegaFrame1.DisplayableLanguage_P3_CF.Slovenian,0:not displayable;1:displayable
+,763,360,367,1,0,0,,22F081,62F081,ff,MegaFrame1.DriverInteractionMode_CF,0:Up or UpDown;1:Up/Down/OK or Up/Down/OK/Disp
+,763,368,368,1,0,0,,22F081,62F081,ff,MegaFrame1.ClusterUserSetMenu_p2_CF.Reset_to_default_value,0:absent;1:present
+,763,369,369,1,0,0,,22F081,62F081,ff,MegaFrame1.ClusterUserSetMenu_p2_CF.CustomShield_WDA_activation,0:absent;1:present
+,763,370,370,1,0,0,,22F081,62F081,ff,MegaFrame1.ClusterUserSetMenu_p2_CF.CustomShield_ELKA_activation,0:absent;1:present
+,763,371,371,1,0,0,,22F081,62F081,ff,MegaFrame1.ClusterUserSetMenu_p2_CF.CustomShield_LDW_activation,0:absent;1:present
+,763,372,372,1,0,0,,22F081,62F081,ff,MegaFrame1.ClusterUserSetMenu_p2_CF.CustomShield_ELKS_activation,0:absent;1:present
+,763,373,373,1,0,0,,22F081,62F081,ff,MegaFrame1.ClusterUserSetMenu_p2_CF.CustomShield_OSP_ISA_activation,0:absent;1:present
+,763,374,374,1,0,0,,22F081,62F081,ff,MegaFrame1.ClusterUserSetMenu_p2_CF.UPA_SoundLevelByCluster_withoutMute,0:absent;1:present
+,763,375,375,1,0,0,,22F081,62F081,ff,MegaFrame1.ClusterUserSetMenu_p2_CF.UPA_SoundLevelByCluster_withMute,0:absent;1:present
+,763,376,376,1,0,0,,22F081,62F081,ff,MegaFrame1.ClusterUserSetMenu_p2_CF.OSP_ISA_Alert_activation,0:absent;1:present
+,763,377,377,1,0,0,,22F081,62F081,ff,MegaFrame1.ClusterUserSetMenu_p2_CF.OSP_ISA_Notif_activation,0:absent;1:present
+,763,378,378,1,0,0,,22F081,62F081,ff,MegaFrame1.ClusterUserSetMenu_p2_CF.LDW_activation,0:absent;1:present
+,763,379,379,1,0,0,,22F081,62F081,ff,MegaFrame1.ClusterUserSetMenu_p2_CF.LKA_DasheLane_activation,0:absent;1:present
+,763,380,380,1,0,0,,22F081,62F081,ff,MegaFrame1.ClusterUserSetMenu_p2_CF.ELKS_activation,0:absent;1:present
+,763,381,381,1,0,0,,22F081,62F081,ff,MegaFrame1.ClusterUserSetMenu_p2_CF.WDA_activation,0:absent;1:present
+,763,382,382,1,0,0,,22F081,62F081,ff,MegaFrame1.ClusterUserSetMenu_p2_CF.DataPrivacy_activation,0:absent;1:present
+,763,383,383,1,0,0,,22F081,62F081,ff,MegaFrame1.ClusterUserSetMenu_p2_CF.DataPrivacy_choice,0:absent;1:present
+,763,384,384,1,0,0,,22F081,62F081,ff,MegaFrame1.ClusterUserSetMenu_p2_CF.HandDrive_Choice,0:absent;1:present
+,763,385,385,1,0,0,,22F081,62F081,ff,MegaFrame1.ClusterUserSetMenu_p2_CF.AFS_activation,0:absent;1:present
+,763,386,386,1,0,0,,22F081,62F081,ff,MegaFrame1.ClusterUserSetMenu_p2_CF.MOIS_activation,0:absent;1:present
+,763,387,387,1,0,0,,22F081,62F081,ff,MegaFrame1.ClusterUserSetMenu_p2_CF.ELKA_activation,0:absent;1:present
+,763,388,388,1,0,0,,22F081,62F081,ff,MegaFrame1.ClusterUserSetMenu_p2_CF.VirtualKey_activation,0:absent;1:present
+,763,389,389,1,0,0,,22F081,62F081,ff,MegaFrame1.ClusterUserSetMenu_p2_CF.WAL_Activation,0:absent;1:present
+,763,390,390,1,0,0,,22F081,62F081,ff,MegaFrame1.ClusterUserSetMenu_p2_CF.BSWSonar_Activation,0:absent;1:present
+,763,391,391,1,0,0,,22F081,62F081,ff,MegaFrame1.ClusterUserSetMenu_p2_CF.BSWRadar_Activation,0:absent;1:present
+,763,392,392,1,0,0,,22F081,62F081,ff,MegaFrame1.ClusterUserSetMenu_p2_CF.FKP_activation,0:absent;1:present
+,763,393,393,1,0,0,,22F081,62F081,ff,MegaFrame1.ClusterUserSetMenu_p2_CF.FCW_sensibility_choice,0:absent;1:present
+,763,394,394,1,0,0,,22F081,62F081,ff,MegaFrame1.ClusterUserSetMenu_p2_CF.SBS_Activation,0:absent;1:present
+,763,395,395,1,0,0,,22F081,62F081,ff,MegaFrame1.ClusterUserSetMenu_p2_CF.AEB_activation,0:absent;1:present
+,763,396,396,1,0,0,,22F081,62F081,ff,MegaFrame1.ClusterUserSetMenu_p2_CF.Miror_folding_at_door_lock_activation,0:absent;1:present
+,763,397,397,1,0,0,,22F081,62F081,ff,MegaFrame1.ClusterUserSetMenu_p2_CF.WAC_APRUN_activation,0:absent;1:present
+,763,398,398,1,0,0,,22F081,62F081,ff,MegaFrame1.ClusterUserSetMenu_p2_CF.Silent_mode_activation,0:absent;1:present
+,763,399,399,1,0,0,,22F081,62F081,ff,MegaFrame1.ClusterUserSetMenu_p2_CF.Auto_relock_activation,0:absent;1:present
+,763,400,407,1,0,0,,22F081,62F081,ff,MegaFrame1.WelcomeSequenceType_CF,0:Phantom sequence LHD;1:WS Variant1 LHD;2:WS Variant 2 LHD;3:WS Variant 3 LHD;128:Phantom sequence  RHD;129:WS Variant1 RHD;130:WS Variant 2 RHD;131:WS Variant 3 RHD
+,763,415,415,1,0,0,,22F081,62F081,ff,MegaFrame1.ClusterUserSetPresent_CF,0:Without Cluster MPU;1:With Cluster MPU
+,763,416,423,1,0,0,,22F081,62F081,ff,MegaFrame1.ClockDisplayMode_CF,0:24h;1:12h international;2:12h Japan
+,763,431,431,1,0,0,,22F081,62F081,ff,MegaFrame1.ESCMMI_CF,0:Without ESC;1:With ESC
+,763,432,439,1,0,0,,22F081,62F081,ff,MegaFrame1.Clock_CF,0:Clock not displayed / RTC OFF;1:Clock Displayed from CAN / RTC OFF;2:Clock displayed / Not set / RTC ON;3:Clock displayed and set / RTC ON;4:Clock display and set / RTC in Radio
+,763,440,447,1,0,0,,22F081,62F081,ff,MegaFrame1.ExternalTemperature_CF,0:No external Temp. management;1:External Temp. displayed;2:External Temp. measurement / No display;3:External Temp. Measurement and Display
+,763,448,455,1,0,0,,22F081,62F081,ff,MegaFrame1.TripComputerSwitchAcqui_CF,0:Wire input;1:CAN input
+,763,456,463,1,0,0,%,22F081,62F081,ff,MegaFrame1.DIM_OutputWhenDayNightOnly_CF,
+,763,471,471,1,0,0,,22F081,62F081,ff,MegaFrame1.ChargingPlugTelltaleVariant_CF,0:Green telltale (RoW);1:Red telltale (China)
+,763,472,479,1,0,0,,22F081,62F081,ff,MegaFrame1.MexType_CF,0:Without MEX (T4);1:Without MEX (C1A);2:with MEX RENAULT;3:with MEX ALPINE;4:DriveMode VU;5:ATS for VAZ;6:ECO mode obly;7:DriveMode DACIA
+,763,487,487,1,0,0,,22F081,62F081,ff,MegaFrame1.DPFManualRegenMMI_CF,
+,763,495,495,1,0,0,,22F081,62F081,ff,MegaFrame1.ATBeepInR_CF,0:Without;1:With
+,763,503,503,1,0,0,,22F081,62F081,ff,MegaFrame1.I_BoosterSafetybag_CF,0:Deactivated;1:Activated
+,763,511,511,1,0,0,,22F081,62F081,ff,MegaFrame1.OilLevelPresent_CF,0:Without;1:With
+,763,512,527,100,0,0,km,22F081,62F081,ff,MegaFrame1.MSCOilChgWarningThresholdKM_CF,
+,763,553,553,1,0,0,,22F081,62F081,ff,MegaFrame1.TelltaleAutotestP2_CF.SBR_In_Cluster,0:Not autotested;1:Autotested
+,763,554,554,1,0,0,,22F081,62F081,ff,MegaFrame1.TelltaleAutotestP2_CF.Wobble_Drowsiness_Alert,0:Not autotested;1:Autotested
+,763,555,555,1,0,0,,22F081,62F081,ff,MegaFrame1.TelltaleAutotestP2_CF.Intelligent_Speed_Assist_Off,0:Not autotested;1:Autotested
+,763,556,556,1,0,0,,22F081,62F081,ff,MegaFrame1.TelltaleAutotestP2_CF.Emergency_Lane_Keeping_System,0:Not autotested;1:Autotested
+,763,557,557,1,0,0,,22F081,62F081,ff,MegaFrame1.TelltaleAutotestP2_CF.MOIS_Moving_Off_Information_System,0:Not autotested;1:Autotested
+,763,558,558,1,0,0,,22F081,62F081,ff,MegaFrame1.TelltaleAutotestP2_CF.Blind_Spot_Information_System,0:Not autotested;1:Autotested
+,763,560,567,1,0,0,,22F081,62F081,ff,MegaFrame1.LDWMMI_CF,0:Without LDW;1:With LDW without sound;2:With LDW with sound;3:Not used
+,763,575,575,1,0,0,,22F081,62F081,ff,MegaFrame1.DIM_DayNightIfPositionLights_CF,0:Without;1:With
+,763,576,583,1,0,0,,22F081,62F081,ff,MegaFrame1.TemperatureUnit_CF,0:degree Celsius;1:degree Fahrenheit
+,763,584,584,1,0,0,,22F081,62F081,ff,MegaFrame1.ADACWorldPresence_CF.Data_Icon,0:Icon_2;1:Icon_1
+,763,588,588,1,0,0,,22F081,62F081,ff,MegaFrame1.ADACWorldPresence_CF.Nav,0:Absent;1:Present
+,763,589,589,1,0,0,,22F081,62F081,ff,MegaFrame1.ADACWorldPresence_CF.Audio,0:Absent;1:Present
+,763,590,590,1,0,0,,22F081,62F081,ff,MegaFrame1.ADACWorldPresence_CF.MEX,0:Absent;1:Present
+,763,591,591,1,0,0,,22F081,62F081,ff,MegaFrame1.ADACWorldPresence_CF.ADAS,0:Absent;1:Present
+,763,592,599,1,0,0,,22F081,62F081,ff,MegaFrame1.SCRMMI_CF,0:Without SCR MMI;1:With SCR MMI (lightweight);2:With SCR MMI (heavyweight);3:Light weight Euro6DFull;4:Not Used
+,763,600,607,1,0,0,,22F081,62F081,ff,MegaFrame1.EgocarType_CF,
+,763,608,615,1,0,0,,22F081,62F081,ff,MegaFrame1.TripComputerHWSwitchType_CF,0:SWITCH_WITH_PAGE_PHONE;1:SWITCH_WITH_PAGE_PHONE_BACK;2:SWITCH_WITH_PAGE_PHONE_FAVORITE;3:SWITCH_WITH_HOME_BACK;4:SWITCH_WITH_PAGE_PHONE_MEX;5:SWITCH_WITH_HOME_PHONE_BACK
+,763,616,623,1,0,0,,22F081,62F081,ff,MegaFrame1.DimmingStrategy_CF,0:Day/night only;1:Mechanical Rheostat (wire input);2:Virtual rheostat (CAN);3:+ and - switches;4:Internal virtual rehostat
+,763,624,624,1,0,0,,22F081,62F081,ff,MegaFrame1.ClusterUserSetMenu_p1_CF.VolumetricAlarm_activation,0:absent;1:present
+,763,625,625,1,0,0,,22F081,62F081,ff,MegaFrame1.ClusterUserSetMenu_p1_CF.APRUN_activation,0:absent;1:present
+,763,626,626,1,0,0,,22F081,62F081,ff,MegaFrame1.ClusterUserSetMenu_p1_CF.Front_wiper_drop_activation,0:absent;1:present
+,763,627,627,1,0,0,,22F081,62F081,ff,MegaFrame1.ClusterUserSetMenu_p1_CF.Automatic_front_wiper_activation,0:absent;1:present
+,763,628,628,1,0,0,,22F081,62F081,ff,MegaFrame1.ClusterUserSetMenu_p1_CF.DW_activation,0:absent;1:present
+,763,629,629,1,0,0,,22F081,62F081,ff,MegaFrame1.ClusterUserSetMenu_p1_CF.Acces_Mode_Activation,0:absent;1:present
+,763,630,630,1,0,0,,22F081,62F081,ff,MegaFrame1.ClusterUserSetMenu_p1_CF.Auto_FMH_duration_choice,0:absent;1:present
+,763,631,631,1,0,0,,22F081,62F081,ff,MegaFrame1.ClusterUserSetMenu_p1_CF.Auto_FMH_activation,0:absent;1:present
+,763,632,632,1,0,0,,22F081,62F081,ff,MegaFrame1.ClusterUserSetMenu_p1_CF.Sailing_Idle_activation,0:absent;1:present
+,763,633,633,1,0,0,,22F081,62F081,ff,MegaFrame1.ClusterUserSetMenu_p1_CF.LDW_vibration_level_choice,0:absent;1:present
+,763,634,634,1,0,0,,22F081,62F081,ff,MegaFrame1.ClusterUserSetMenu_p1_CF.LKA_sensibility_level_choice,0:absent;1:present
+,763,635,635,1,0,0,,22F081,62F081,ff,MegaFrame1.ClusterUserSetMenu_p1_CF.Cluster_color_choice,0:absent;1:present
+,763,636,636,1,0,0,,22F081,62F081,ff,MegaFrame1.ClusterUserSetMenu_p1_CF.Cluster_skin_choice,0:absent;1:present
+,763,637,637,1,0,0,,22F081,62F081,ff,MegaFrame1.ClusterUserSetMenu_p1_CF.Meter_sound_level,0:absent;1:present
+,763,638,638,1,0,0,,22F081,62F081,ff,MegaFrame1.ClusterUserSetMenu_p1_CF.UTA_activation,0:absent;1:present
+,763,639,639,1,0,0,,22F081,62F081,ff,MegaFrame1.ClusterUserSetMenu_p1_CF.FCW_activation,0:absent;1:present
+,763,640,640,1,0,0,,22F081,62F081,ff,MegaFrame1.ClusterUserSetMenu_p1_CF.TSR_OSP_activation,0:absent;1:present
+,763,641,641,1,0,0,,22F081,62F081,ff,MegaFrame1.ClusterUserSetMenu_p1_CF.LDW_sound_volume_by_Cluster_choice,0:absent;1:present
+,763,642,642,1,0,0,,22F081,62F081,ff,MegaFrame1.ClusterUserSetMenu_p1_CF.LDW_sound_volume_by_ECU_choice,0:absent;1:present
+,763,643,643,1,0,0,,22F081,62F081,ff,MegaFrame1.ClusterUserSetMenu_p1_CF.LDW_sensibility_level_choice,0:absent;1:present
+,763,644,644,1,0,0,,22F081,62F081,ff,MegaFrame1.ClusterUserSetMenu_p1_CF.Single_door_opening_activation,0:absent;1:present
+,763,645,645,1,0,0,,22F081,62F081,ff,MegaFrame1.ClusterUserSetMenu_p1_CF.Automatic_internal_lighting_activation,0:absent;1:present
+,763,646,646,1,0,0,,22F081,62F081,ff,MegaFrame1.ClusterUserSetMenu_p1_CF.WGS_activation,0:absent;1:present
+,763,647,647,1,0,0,,22F081,62F081,ff,MegaFrame1.ClusterUserSetMenu_p1_CF.RearWiper_when_rear_gear_engaged_activation,0:absent;1:present
+,763,648,648,1,0,0,,22F081,62F081,ff,MegaFrame1.ClusterUserSetMenu_p1_CF.ADB_activation,0:absent;1:present
+,763,649,649,1,0,0,,22F081,62F081,ff,MegaFrame1.ClusterUserSetMenu_p1_CF.UPA_sound_volume_by_ECU_choice,0:absent;1:present
+,763,650,650,1,0,0,,22F081,62F081,ff,MegaFrame1.ClusterUserSetMenu_p1_CF.Rear_UPA_activation,0:absent;1:present
+,763,651,651,1,0,0,,22F081,62F081,ff,MegaFrame1.ClusterUserSetMenu_p1_CF.Front_UPA_activation,0:absent;1:present
+,763,652,652,1,0,0,,22F081,62F081,ff,MegaFrame1.ClusterUserSetMenu_p1_CF.Handfree_unlocking_activation,0:absent;1:present
+,763,653,653,1,0,0,,22F081,62F081,ff,MegaFrame1.ClusterUserSetMenu_p1_CF.AutoDoorLock_activation,0:absent;1:present
+,763,654,654,1,0,0,,22F081,62F081,ff,MegaFrame1.ClusterUserSetMenu_p1_CF.Distance_unit,0:absent;1:present
+,763,655,655,1,0,0,,22F081,62F081,ff,MegaFrame1.ClusterUserSetMenu_p1_CF.Language_choice,0:absent;1:present
+,763,656,663,1,0,0,,22F081,62F081,ff,MegaFrame1.MSCOilDistanceCounterPresent_CF,0:absent;1:with cluster internal counter;2:Present with OCS;3:Present with OCS AND cluster internal counter
+,763,671,671,1,0,0,,22F081,62F081,ff,MegaFrame1.MSCOilTimeCounterPresent_CF,0:Absent;1:Present
+,763,679,679,1,0,0,,22F081,62F081,ff,MegaFrame1.MSCServDistanceCounterPresent_CF,0:Absent;1:Present
+,763,687,687,1,0,0,,22F081,62F081,ff,MegaFrame1.MSCServTimeCounterPresent_CF,0:Absent;1:Present
+,763,688,695,100,0,0,km,22F081,62F081,ff,MegaFrame1.MSCServiceWarningThresholdKM_CF,
+,763,703,703,1,0,0,,22F081,62F081,ff,MegaFrame1.DIM_DayNightModifiedByPCFN_CF,0:Without;1:With
+,763,704,711,1,0,0,,22F081,62F081,ff,MegaFrame1.NivocodSensorType_CF,0:Without R// or DIAG by CAN;1:With R//
+,763,712,719,1,0,0,,22F081,62F081,ff,MegaFrame1.EthernetPresent_CF,0:Without ethernet;1:With ethernet
+,763,727,727,1,0,0,,22F081,62F081,ff,MegaFrame1.SecondRowFourthSafetyBelt_CF,0:Without;1:With
+,763,735,735,1,0,0,,22F081,62F081,ff,MegaFrame1.DynamicTacho_CF,0:Without (Enine RPM);1:With (Dynamic Engine RPM)
+,763,736,743,1,0,0,,22F081,62F081,ff,MegaFrame1.WelcomeSequenceInhibition_CF,0:not inhibited;1:inhibited
+,763,744,751,1,0,0,,22F081,62F081,ff,MegaFrame1.DisplayCapSide_ICE_CF,0:No display;1:Left side;2:Right side
+,763,752,759,1,0,0,,22F081,62F081,ff,MegaFrame1.DisplayCapSide_EV_CF,0:No display;1:Left side;2:Right side
+,763,760,767,1,0,0,,22F081,62F081,ff,MegaFrame1.SpeedScaleType_CF,0:SPEED_SCALE_0;1:SPEED_SCALE_1;2:SPEED_SCALE_2;3:SPEED_SCALE_3
+,763,768,775,1,0,0,,22F081,62F081,ff,MegaFrame1.EE_Architecture_Type_CF,0:SWEET100-SWEET100REG;1:SWEET100LS-SWEET100REGLS;2:SWEET200;3:SWEET400
+,763,776,783,1,0,0,,22F081,62F081,ff,MegaFrame1.ElecInstConsTypeReceived_CF,0:ELEC_INSTANT_CONSUMPTION;1:ELEC_INSTANT_POWER
+,763,784,791,1,0,0,,22F081,62F081,ff,MegaFrame1.HMI_InteractionMode_CF,0:HMI with Views (layout);1:HMI with Tabs (worlds)
+,763,799,799,1,0,0,,22F081,62F081,ff,MegaFrame1.SBR_RightHandDriveVehicle_CF,0:Left hand drive;1:Right hand drive
+,763,823,823,1,0,0,,22F081,62F081,ff,MegaFrame1.ClusterUserSetMenu_p3_CF.CustomShield_Distraction_ADR_activation,0:absent;1:present
+,763,824,824,1,0,0,,22F081,62F081,ff,MegaFrame1.ClusterUserSetMenu_p3_CF.Distraction_ADR_activation,0:absent;1:present
+,763,825,825,1,0,0,,22F081,62F081,ff,MegaFrame1.ClusterUserSetMenu_p3_CF.CustomShield_Fatigue_ADR_activation,0:absent;1:present
+,763,826,826,1,0,0,,22F081,62F081,ff,MegaFrame1.ClusterUserSetMenu_p3_CF.Fatigue_ADR_activation,0:absent;1:present
+,763,827,827,1,0,0,,22F081,62F081,ff,MegaFrame1.ClusterUserSetMenu_p3_CF.RollerBench_Mode,0:absent;1:present
+,763,828,828,1,0,0,,22F081,62F081,ff,MegaFrame1.ClusterUserSetMenu_p3_CF.MOIS_Sound_activation,0:absent;1:present
+,763,829,829,1,0,0,,22F081,62F081,ff,MegaFrame1.ClusterUserSetMenu_p3_CF.ASR_activation,0:absent;1:present
+,763,830,830,1,0,0,,22F081,62F081,ff,MegaFrame1.ClusterUserSetMenu_p3_CF.CustomShield_UTA_activation,0:absent;1:present
+,763,831,831,1,0,0,,22F081,62F081,ff,MegaFrame1.ClusterUserSetMenu_p3_CF.CustomShield_BSWSonar_activation,0:absent;1:present
+,763,832,839,1,0,0,s,22F081,62F081,ff,MegaFrame1.L4CalculationStart_AfterInitTempo_CF,
+,763,840,847,1,0,0,,22F081,62F081,ff,MegaFrame1.L4TauActivation_CF,
+,763,855,855,1,0,0,,22F081,62F081,ff,MegaFrame1.GAU_L4StrategyActivation_CF,0:L4 algorithm deactivated;1:L4 algorithm activated
+,763,863,863,1,0,0,,22F081,62F081,ff,MegaFrame1.FuelCapMissingAcknowledgeMMI_CF,0:Strategy deactivated;1:Strategy activated
+,763,864,879,1,0,0,N·m,22F081,62F081,ff,MegaFrame1.RST_Cmax_DefaultOrNeutral_CF,
+,763,880,895,1,0,0,hPa,22F081,62F081,ff,MegaFrame1.RST_Pmax_DefaultOrNeutral_CF,
+,763,896,903,0.1,0,1,,22F081,62F081,ff,MegaFrame1.RST_EngineOilPressureMax_CF,
+,763,904,911,1,0,0,,22F081,62F081,ff,MegaFrame1.RST_OilTemperatureMax_CF,
+,763,912,919,0.1,0,1,,22F081,62F081,ff,MegaFrame1.RST_BoostPressureMax_CF,
+,763,920,927,1,0,0,,22F081,62F081,ff,MegaFrame1.RST_IntakeTemperatureMax_CF,
+,763,928,943,1,0,0,km,22F081,62F081,ff,MegaFrame1.MSCOilChgInitialDistanceInKM_CF,
+,763,944,959,1,0,0,d,22F081,62F081,ff,MegaFrame1.MSCOilChgInitialPeriodInDay_CF,
+,763,960,975,1,0,0,km,22F081,62F081,ff,MegaFrame1.MSCServiceInitialDistanceInKM_CF,
+,763,976,991,1,0,0,d,22F081,62F081,ff,MegaFrame1.MSCServiceInitialPeriodInDay_CF,
+,763,992,999,1,0,0,l,22F081,62F081,ff,MegaFrame1.GaugingThresholdHigh_CF,
+,763,1000,1007,0.01,0,2,,22F081,62F081,ff,MegaFrame1.S1Kmin_CF,
+,763,1008,1015,0.01,0,2,,22F081,62F081,ff,MegaFrame1.S2Kmin_CF,
+,763,1016,1023,0.01,0,2,,22F081,62F081,ff,MegaFrame1.S3Kmin_CF,
+,763,1024,1031,1,0,0,L,22F081,62F081,ff,MegaFrame1.FuelReadjustL0L3_CF,
+,763,1032,1039,1,0,0,L,22F081,62F081,ff,MegaFrame1.FuelReadjustNearFullL0_CF,
+,763,1040,1055,1,0,0,Ohm,22F081,62F081,ff,MegaFrame1.V0FuncR0Resistance_CF,
+,763,1056,1071,1,0,0,Ohm,22F081,62F081,ff,MegaFrame1.V1FuncR1Resistance_CF,
+,763,1072,1087,1,0,0,Ohm,22F081,62F081,ff,MegaFrame1.V2FuncR2Resistance_CF,
+,763,1088,1103,1,0,0,Ohm,22F081,62F081,ff,MegaFrame1.V3FuncR3Resistance_CF,
+,763,1104,1119,1,0,0,Ohm,22F081,62F081,ff,MegaFrame1.V4FuncR4Resistance_CF,
+,763,1120,1135,1,0,0,Ohm,22F081,62F081,ff,MegaFrame1.V5FuncR5Resistance_CF,
+,763,1136,1151,1,0,0,Ohm,22F081,62F081,ff,MegaFrame1.V6FuncR6Resistance_CF,
+,763,1152,1167,1,0,0,Ohm,22F081,62F081,ff,MegaFrame1.V7FuncR7Resistance_CF,
+,763,1168,1183,1,0,0,Ohm,22F081,62F081,ff,MegaFrame1.V8FuncR8Resistance_CF,
+,763,1184,1199,1,0,0,Ohm,22F081,62F081,ff,MegaFrame1.V9FuncR9Resistance_CF,
+,763,1200,1215,1,0,0,Ohm,22F081,62F081,ff,MegaFrame1.V10FuncR10Resistance_CF,
+,763,1216,1231,0.1,0,1,L,22F081,62F081,ff,MegaFrame1.L2Displayed1_CF,
+,763,1232,1247,0.1,0,1,L,22F081,62F081,ff,MegaFrame1.L2Displayed2_CF,
+,763,1248,1263,0.1,0,1,L,22F081,62F081,ff,MegaFrame1.L2Displayed3_CF,
+,763,1264,1279,0.1,0,1,L,22F081,62F081,ff,MegaFrame1.L2Displayed4_CF,
+,763,1280,1295,0.1,0,1,L,22F081,62F081,ff,MegaFrame1.L2Displayed5_CF,
+,763,1296,1311,0.1,0,1,L,22F081,62F081,ff,MegaFrame1.L2Displayed6_CF,
+,763,1312,1327,0.1,0,1,L,22F081,62F081,ff,MegaFrame1.L2Displayed7_CF,
+,763,1328,1343,0.1,0,1,L,22F081,62F081,ff,MegaFrame1.L2Displayed8_CF,
+,763,1344,1359,0.1,0,1,L,22F081,62F081,ff,MegaFrame1.L2Displayed9_CF,
+,763,1360,1367,1,0,0,km,22F081,62F081,ff,MegaFrame1.FuelRangeCorrectKmAutonom_CF,
+,763,1368,1375,0.1,0,1,L,22F081,62F081,ff,MegaFrame1.VolumeFuelWarning_CF,
+,763,1376,1383,0.1,0,1,L,22F081,62F081,ff,MegaFrame1.BackupVolumeFuelWarning_CF,
+,763,1384,1399,0.1,0,1,L,22F081,62F081,ff,MegaFrame1.L2Displayed10_CF,
+,763,1400,1415,0.1,0,1,L,22F081,62F081,ff,MegaFrame1.L2Displayed11_CF,
+,763,1416,1431,0.1,0,1,L,22F081,62F081,ff,MegaFrame1.L2Displayed12_CF,
+,763,1432,1439,1,0,0,km,22F081,62F081,ff,MegaFrame1.TCI_RemainingDistanceIncreaseInhibitionThreshold_CF,
+,763,1440,1447,0.1,0,1,L,22F081,62F081,ff,MegaFrame1.TCI_RemainingDistanceDisappearanceThreshold_CF,
+,763,1448,1455,1,0,0,km,22F081,62F081,ff,MegaFrame1.TCI_RemainingDistanceWarningThreshold_CF,
+,763,1463,1463,1,0,0,,22F081,62F081,ff,MegaFrame1.GAU_TempoForVU_CF,0:Fuel stabilization standard tempo;1:CDV/LCV fuel stabilization extended tempo
+,763,1466,1466,1,0,0,,22F081,62F081,ff,MegaFrame1.EthernetFunctionMMI_CF.RealisticScene_PDU,0:Absent;1:Present
+,763,1467,1467,1,0,0,,22F081,62F081,ff,MegaFrame1.EthernetFunctionMMI_CF.ContinuousBackground,0:Absent;1:Present
+,763,1468,1468,1,0,0,,22F081,62F081,ff,MegaFrame1.EthernetFunctionMMI_CF.RealisticScene_SOMEIP,0:Absent;1:Present
+,763,1469,1469,1,0,0,,22F081,62F081,ff,MegaFrame1.EthernetFunctionMMI_CF.MexModeList,0:Absent;1:Present
+,763,1470,1470,1,0,0,,22F081,62F081,ff,MegaFrame1.EthernetFunctionMMI_CF.Picture,0:Absent;1:Present
+,763,1471,1471,1,0,0,,22F081,62F081,ff,MegaFrame1.EthernetFunctionMMI_CF.Video,0:Absent;1:Present
+,763,1472,1479,1,0,0,,22F081,62F081,ff,MegaFrame1.EgocarColor_CF,
+,763,1480,1487,1,0,0,,22F081,62F081,ff,MegaFrame1.SCRPageMMI_CF,0:SCR_NO_ADAC_PAGE;1:SCR_DIST_ONLY;2:SCR_DIST_AND_VOLUME
+,763,1488,1495,1,0,0,,22F081,62F081,ff,MegaFrame1.RadioDisplayManagedInCluster_CF,0:WITHOUT_RADIO_IN_CLUSTER;1:WITH_RADIO_GEN1_IN_CLUSTER;2:WITH_RADIO_GEN2_IN_CLUSTER
+,763,1496,1503,1,0,0,l,22F081,62F081,ff,MegaFrame1.GaugingThresholdLow_CF,
+,763,1504,1511,0.01,0,2,,22F081,62F081,ff,MegaFrame1.S1Kmaj_CF,
+,763,1512,1519,0.01,0,2,,22F081,62F081,ff,MegaFrame1.S2Kmaj_CF,
+,763,1520,1527,0.01,0,2,,22F081,62F081,ff,MegaFrame1.S3Kmaj_CF,
+,763,1528,1535,1,0,0,L,22F081,62F081,ff,MegaFrame1.FuelReadjustL2offL0_CF,
+,763,1536,1543,1,0,0,,22F081,62F081,ff,MegaFrame1.FuelReadjustNearFullL2_CF,
+,763,1544,1551,1,0,0,L,22F081,62F081,ff,MegaFrame1.V0FuncR0Volume_CF,
+,763,1552,1559,1,0,0,L,22F081,62F081,ff,MegaFrame1.V1FuncR1Volume_CF,
+,763,1560,1567,1,0,0,L,22F081,62F081,ff,MegaFrame1.V8FuncR8Volume_CF,
+,763,1568,1575,1,0,0,L,22F081,62F081,ff,MegaFrame1.V9FuncR9Volume_CF,
+,763,1576,1583,1,0,0,L,22F081,62F081,ff,MegaFrame1.V10FuncR10Volume_CF,
+,763,1584,1591,1,0,0,L,22F081,62F081,ff,MegaFrame1.FuelReadjustL2ZeroSpeed_CF,
+,763,1592,1599,1,0,0,L,22F081,62F081,ff,MegaFrame1.FuelReadjustNearFullL0L3_CF,
+,763,1600,1607,1,0,0,L,22F081,62F081,ff,MegaFrame1.V2FuncR2Volume_CF,
+,763,1608,1615,1,0,0,L,22F081,62F081,ff,MegaFrame1.V3FuncR3Volume_CF,
+,763,1616,1623,1,0,0,L,22F081,62F081,ff,MegaFrame1.V4FuncR4Volume_CF,
+,763,1624,1631,1,0,0,L,22F081,62F081,ff,MegaFrame1.V5FuncR5Volume_CF,
+,763,1632,1639,1,0,0,L,22F081,62F081,ff,MegaFrame1.V6FuncR6Volume_CF,
+,763,1640,1647,1,0,0,L,22F081,62F081,ff,MegaFrame1.V7FuncR7Volume_CF,
+,763,1648,1663,10,0,0,,22F081,62F081,ff,MegaFrame1.BackupTau_CF,
+,763,1671,1671,1,0,0,,22F081,62F081,ff,MegaFrame1.DWMMIPage_CF,0:Without DW Page;1:With DW Page
+,763,1679,1679,1,0,0,,22F081,62F081,ff,MegaFrame1.PCFNEVChargingModeIHMStrategy_CF,0:Without HVChargeDisplay parameter use;1:With HVChargeDisplay parameter use
+,763,1687,1687,1,0,0,,22F081,62F081,ff,MegaFrame1.VacuumPumpSafety_CF,0:Deactivated;1:Activated
+,763,1691,1691,1,0,0,,22F081,62F081,ff,MegaFrame1.LayoutPresence_CF.Layout_ADASSchematic_2D,0:Layout_ADASSchematic_2D ABSENT;1:Layout_ADASSchematic_2D PRESENT
+,763,1692,1692,1,0,0,,22F081,62F081,ff,MegaFrame1.LayoutPresence_CF.Layout_NAV_CCS1,0:Layout_NAV_CCS1 ABSENT;1:Layout_NAV_CCS1 PRESENT
+,763,1693,1693,1,0,0,,22F081,62F081,ff,MegaFrame1.LayoutPresence_CF.Layout_GoogleLane,0:Layout_AR_NAV ABSENT;1:Layout_AR_NAV PRESENT
+,763,1694,1694,1,0,0,,22F081,62F081,ff,MegaFrame1.LayoutPresence_CF.Layout_ADASRealisticScene_3D,0:Layout_ADASRealisticScene_3D ABSENT;1:Layout_ADASRealisticScene_3D PRESENT
+,763,1695,1695,1,0,0,,22F081,62F081,ff,MegaFrame1.LayoutPresence_CF.Layout_NAV_FullScreen,0:Layout_NAV_FullScreen ABSENT;1:Layout_NAV_FullScreen PRESENT
+,763,1703,1703,1,0,0,,22F081,62F081,ff,MegaFrame1.GAU_SloshInhibitionStrategyActivation_CF,0:Slosh Inhibition Strategy deactivated;1:Slosh Inhibition Strategy activated
+,763,1711,1711,1,0,0,,22F081,62F081,ff,MegaFrame1.RegulEVInfosMMI_CF,0:Without EV MMI;1:With EV MMI
+,763,1719,1719,1,0,0,,22F081,62F081,ff,MegaFrame1.AutoDimmingPresent_CF,0:Without AutoDimming;1:With AutoDimming
+,763,1722,1722,1,0,0,,22F081,62F081,ff,MegaFrame1.Node_ECUPresent_Part1_CF.NodeFRONT_CAMERA,0:Without NodeFRONT_CAMERA;1:With NodeFRONT_CAMERA
+,763,1723,1723,1,0,0,,22F081,62F081,ff,MegaFrame1.Node_ECUPresent_Part1_CF.NodeEBA,0:Without NodeEBA;1:With NodeEBA
+,763,1724,1724,1,0,0,,22F081,62F081,ff,MegaFrame1.Node_ECUPresent_Part1_CF.NodeMBL,0:Without NodeMBL;1:With NodeMBL
+,763,1729,1729,1,0,0,,22F081,62F081,ff,MegaFrame1.Node_ECUPresent_Part1_CF.NodeMULTIMEDIA_CANM,0:Without NodeMULTIMEDIA_CANM;1:With NodeMULTIMEDIA_CANM
+,763,1735,1735,1,0,0,,22F081,62F081,ff,MegaFrame1.Node_ECUPresent_Part1_CF.NodeADAS_C1AHS,0:Without NodeADAS_C1AHS;1:With NodeADAS_C1AHS
+,763,1738,1738,1,0,0,,22F081,62F081,ff,MegaFrame1.Node_ECUPresent_Part1_CF.NodeCDM,0:Without NodeCDM;1:With NodeCDM
+,763,1739,1739,1,0,0,,22F081,62F081,ff,MegaFrame1.Node_ECUPresent_Part1_CF.NodeETC_4GRIP,0:Without NodeETC_4GRIP;1:With NodeETC_4GRIP
+,763,1740,1740,1,0,0,,22F081,62F081,ff,MegaFrame1.Node_ECUPresent_Part1_CF.NodeSRFR,0:Without NodeSRFR;1:With NodeSRFR
+,763,1741,1741,1,0,0,,22F081,62F081,ff,MegaFrame1.Node_ECUPresent_Part1_CF.NodeHFM,0:Without NodeHFM;1:With NodeHFM
+,763,1742,1742,1,0,0,,22F081,62F081,ff,MegaFrame1.Node_ECUPresent_Part1_CF.NodeSRRR,0:Without NodeSRRR;1:With NodeSRRR
+,763,1743,1743,1,0,0,,22F081,62F081,ff,MegaFrame1.Node_ECUPresent_Part1_CF.NodeEPS,0:Without NodeEPS;1:With NodeEPS
+,763,1744,1744,1,0,0,,22F081,62F081,ff,MegaFrame1.Node_ECUPresent_Part1_CF.NodeHEVC,0:Without NodeHEVC;1:With NodeHEVC
+,763,1745,1745,1,0,0,,22F081,62F081,ff,MegaFrame1.Node_ECUPresent_Part1_CF.NodeECM,0:Without NodeECM;1:With NodeECM
+,763,1746,1746,1,0,0,,22F081,62F081,ff,MegaFrame1.Node_ECUPresent_Part1_CF.NodeAT,0:Without NodeAT;1:With NodeAT
+,763,1747,1747,1,0,0,,22F081,62F081,ff,MegaFrame1.Node_ECUPresent_Part1_CF.NodeEPKB,0:Without NodeEPKB;1:With NodeEPKB
+,763,1748,1748,1,0,0,,22F081,62F081,ff,MegaFrame1.Node_ECUPresent_Part1_CF.NodeBRAKE_ABS_VDC,0:Without NodeBRAKE_ABS_VDC;1:With NodeBRAKE_ABS_VDC
+,763,1749,1749,1,0,0,,22F081,62F081,ff,MegaFrame1.Node_ECUPresent_Part1_CF.NodeACU,0:Without NodeACU;1:With NodeACU
+,763,1750,1750,1,0,0,,22F081,62F081,ff,MegaFrame1.Node_ECUPresent_Part1_CF.NodeDMC,0:Without NodeDMC;1:With NodeDMC
+,763,1751,1751,1,0,0,,22F081,62F081,ff,MegaFrame1.Node_ECUPresent_Part1_CF.NodeUSM,0:Without NodeUSM;1:With NodeUSM
+,763,1763,1763,1,0,0,,22F081,62F081,ff,MegaFrame1.VNode_ECUPresent_Part1_CF.VNode_ADR_DMC_ECU,0:Without VNode_ADR_DMC_ECU;1:With VNode_ADR_DMC_ECU
+,763,1764,1764,1,0,0,,22F081,62F081,ff,MegaFrame1.VNode_ECUPresent_Part1_CF.VNodeIVI_ADR,0:Without VNodeIVI_ADR;1:With VNodeIVI_ADR
+,763,1765,1765,1,0,0,,22F081,62F081,ff,MegaFrame1.VNode_ECUPresent_Part1_CF.VNodeADAS_TSR_OSP_ISA,0:Without VNodeADAS_TSR_OSP_ISA;1:With VNodeADAS_TSR_OSP_ISA
+,763,1766,1766,1,0,0,,22F081,62F081,ff,MegaFrame1.VNode_ECUPresent_Part1_CF.VNodeADAS_LDW_LKA,0:Without VNodeADAS_LDW_LKA;1:With VNodeADAS_LDW_LKA
+,763,1767,1767,1,0,0,,22F081,62F081,ff,MegaFrame1.VNode_ECUPresent_Part1_CF.VNodeADAS_LDWonly,0:Without VNodeADAS_LDWonly;1:With VNodeADAS_LDWonly
+,763,1768,1768,1,0,0,,22F081,62F081,ff,MegaFrame1.VNode_ECUPresent_Part1_CF.Vnode_SRRL_BSIS,0:Without Vnode_SRRL_BSIS;1:With Vnode_SRRL_BSIS
+,763,1769,1769,1,0,0,,22F081,62F081,ff,MegaFrame1.VNode_ECUPresent_Part1_CF.Vnode_SRRR_BSIS,0:Without Vnode_SRRR_BSIS;1:With Vnode_SRRR_BSIS
+,763,1770,1770,1,0,0,,22F081,62F081,ff,MegaFrame1.VNode_ECUPresent_Part1_CF.VNodeAVM_FAPK,0:Without VNodeAVM_FAPK;1:With VNodeAVM_FAPK
+,763,1771,1771,1,0,0,,22F081,62F081,ff,MegaFrame1.VNode_ECUPresent_Part1_CF.VNodeAVM_RearView,0:Without VNodeAVM_RearView;1:With VNodeAVM_RearView
+,763,1772,1772,1,0,0,,22F081,62F081,ff,MegaFrame1.VNode_ECUPresent_Part1_CF.VNodeSONAR_APA,0:Without VNodeSONAR_APA;1:With VNodeSONAR_APA
+,763,1773,1773,1,0,0,,22F081,62F081,ff,MegaFrame1.VNode_ECUPresent_Part1_CF.VNodeSONAR_UPA,0:Without VNodeSONAR_UPA;1:With VNodeSONAR_UPA
+,763,1774,1774,1,0,0,,22F081,62F081,ff,MegaFrame1.VNode_ECUPresent_Part1_CF.VNodeECALL,0:Without VNodeECALL;1:With VNodeECALL
+,763,1775,1775,1,0,0,,22F081,62F081,ff,MegaFrame1.VNode_ECUPresent_Part1_CF.VNodeADAS_WDA,0:Without VNodeADAS_WDA;1:With VNodeADAS_WDA
+,763,1776,1776,1,0,0,,22F081,62F081,ff,MegaFrame1.VNode_ECUPresent_Part1_CF.VNodeSBW,0:Without VNodeSBW;1:With VNodeSBW
+,763,1777,1777,1,0,0,,22F081,62F081,ff,MegaFrame1.VNode_ECUPresent_Part1_CF.VNodeSONAR_APA_FAST,0:Without VNodeSONAR_APA_FAST;1:With VNodeSONAR_APA_FAST
+,763,1778,1778,1,0,0,,22F081,62F081,ff,MegaFrame1.VNode_ECUPresent_Part1_CF.VNodeAVM_FAPK_FAST,0:Without VNodeAVM_FAPK_FAST;1:With VNodeAVM_FAPK_FAST
+,763,1779,1779,1,0,0,,22F081,62F081,ff,MegaFrame1.VNode_ECUPresent_Part1_CF.VNodeSONAR_BSW,0:Without VNodeSONAR_BSW;1:With VNodeSONAR_BSW
+,763,1780,1780,1,0,0,,22F081,62F081,ff,MegaFrame1.VNode_ECUPresent_Part1_CF.VNodeIVI_RearView,0:Without VNodeIVI_RearView;1:With VNodeIVI_RearView
+,763,1781,1781,1,0,0,,22F081,62F081,ff,MegaFrame1.VNode_ECUPresent_Part1_CF.VNodeTPMS,0:Without VNodeTPMS;1:With VNodeTPMS
+,763,1782,1782,1,0,0,,22F081,62F081,ff,MegaFrame1.VNode_ECUPresent_Part1_CF.VNodeTPW,0:Without VNodeTPW;1:With VNodeTPW
+,763,1784,1791,0.1,0,1,L,22F081,62F081,ff,MegaFrame1.FuelEstimatedConsumption_CF,
+,763,1792,1799,0.1,0,1,L,22F081,62F081,ff,MegaFrame1.LPGEstimatedConsumption_CF,
+,763,1800,1807,0.1,0,1,kg,22F081,62F081,ff,MegaFrame1.CNGEstimatedConsumption_CF,
+,763,1808,1815,1,0,0,km,22F081,62F081,ff,MegaFrame1.GasRangeCorrectKmAutonom_CF,
+,763,1830,1830,1,0,0,,22F081,62F081,ff,MegaFrame1.WidgetPresenceMMI_CF.EV_WLTP_AUTONOMY,0:Absent;1:Present
+,763,1831,1831,1,0,0,,22F081,62F081,ff,MegaFrame1.WidgetPresenceMMI_CF.ADASRoad,0:Absent;1:Present
+,763,1832,1832,1,0,0,,22F081,62F081,ff,MegaFrame1.WidgetPresenceMMI_CF.TURNBYTURN,0:Absent;1:Present
+,763,1833,1833,1,0,0,,22F081,62F081,ff,MegaFrame1.WidgetPresenceMMI_CF.WATERTEMP,0:Absent;1:Present
+,763,1834,1834,1,0,0,,22F081,62F081,ff,MegaFrame1.WidgetPresenceMMI_CF.BICARB_SECOND_GAUGE,0:Absent;1:Present
+,763,1835,1835,1,0,0,,22F081,62F081,ff,MegaFrame1.WidgetPresenceMMI_CF.ENERGYFLOW,0:Absent;1:Present
+,763,1836,1836,1,0,0,,22F081,62F081,ff,MegaFrame1.WidgetPresenceMMI_CF.BRAKEVECTORING,0:Absent;1:Present
+,763,1837,1837,1,0,0,,22F081,62F081,ff,MegaFrame1.WidgetPresenceMMI_CF.4WD,0:Absent;1:Present
+,763,1838,1838,1,0,0,,22F081,62F081,ff,MegaFrame1.WidgetPresenceMMI_CF.4RD,0:Absent;1:Present
+,763,1839,1839,1,0,0,,22F081,62F081,ff,MegaFrame1.WidgetPresenceMMI_CF.COMPASS,0:Absent;1:Present
+,763,1840,1840,1,0,0,,22F081,62F081,ff,MegaFrame1.WidgetPresenceMMI_CF.CLINOMETER,0:Absent;1:Present
+,763,1841,1841,1,0,0,,22F081,62F081,ff,MegaFrame1.WidgetPresenceMMI_CF.POWER,0:Absent;1:Present
+,763,1842,1842,1,0,0,,22F081,62F081,ff,MegaFrame1.WidgetPresenceMMI_CF.TORQUE,0:Absent;1:Present
+,763,1843,1843,1,0,0,,22F081,62F081,ff,MegaFrame1.WidgetPresenceMMI_CF.GGDIAGRAM,0:Absent;1:Present
+,763,1844,1844,1,0,0,,22F081,62F081,ff,MegaFrame1.WidgetPresenceMMI_CF.ECO_ACCEL_PEDAL,0:Absent;1:Present
+,763,1845,1845,1,0,0,,22F081,62F081,ff,MegaFrame1.WidgetPresenceMMI_CF.GED,0:Absent;1:Present
+,763,1846,1846,1,0,0,,22F081,62F081,ff,MegaFrame1.WidgetPresenceMMI_CF.DSI,0:Absent;1:Present
+,763,1847,1847,1,0,0,,22F081,62F081,ff,MegaFrame1.WidgetPresenceMMI_CF.AUDIOPHONE,0:Absent;1:Present
+,763,1848,1855,1,0,0,,22F081,62F081,ff,MegaFrame1.ClusterBrandIdentity_CF,0:Renault Legacy;1:Renault 2024;2:ECHO;3:4EVER;4:Renault 2024 Esprit Alpine;5:ECHO Esprit Alpine;6:4EVER Esprit Alpine;7:Alpine;8:Dacia;9:Partner;10:Partner Nissan;11:Partner Mitsubishi;12:Partner Renault Trucks
+,763,1863,1863,1,0,0,,22F081,62F081,ff,MegaFrame1.RollerBenchMenuActivation_CF,0:Menu Roller bench absent;1:Menu Roller bench present
+,763,1871,1871,1,0,0,,22F081,62F081,ff,MegaFrame1.ADASPictogramStyle_CF,0:SWEET100 style;1:SWEET200 style
+,763,1872,1879,1,0,0,,22F081,62F081,ff,MegaFrame1.UPA_SoundLevel_Default_CF,0:UPA_sound_Gain1;1:UPA_sound_Gain2;2:UPA_sound_Gain3
+,763,1887,1887,1,0,0,,22F081,62F081,ff,MegaFrame1.SBRTelltaleInCluster_CF,0:SBR telltale in B3T only;1:SBR telltale in B3T and cluster
+,763,24,695,1,0,0,,22F0AA,62F0AA,4ff,Shelter_List,
+,763,24,47,1,0,0,km,22F0D0,62F0D0,1ff,Odometer of the last occurence,
+,763,24,31,1,0,0,,22F0D1,62F0D1,ff,Occurence fault counter,
+,763,24,47,1,0,0,km,22F0D3,62F0D3,1ff,Odometer of the first occurence,
+,763,24,103,1,0,0,,22F101,62F101,2ff,TypeApprovalNumber2,
+,763,24,63,1,0,0,,22F180,62F180,2ff,BootVersion,
+,763,24,103,1,0,0,,22F182,62F182,2ff,CalibrationNumber,
+,763,24,103,1,0,0,,22F187,62F187,2ff,vehicleManufacturerSparePartNumber,
+,763,24,103,1,0,0,,22F188,62F188,2ff,vehicleManufacturerECUSoftwareNumber,
+,763,24,103,1,0,0,,22F18A,62F18A,2ff,systemSupplierIdentifier,
+,763,24,183,1,0,0,,22F18C,62F18C,2ff,ECUSerialNumber,
+,763,24,103,1,0,0,,22F18E,62F18E,2ff,VehicleManufacturerKitAssemblyPart,
+,763,24,159,1,0,0,,22F190,62F190,2ff,VIN,
+,763,24,103,1,0,0,,22F191,62F191,2ff,vehicleManufacturerECUHardwareNumber,
+,763,24,103,1,0,0,,22F194,62F194,2ff,systemSupplierECUSoftwareNumber,
+,763,24,279,1,0,0,,22F195,62F195,2ff,systemSupplierECUSoftwareVersionNumber,
+,763,24,31,1,0,0,,22F1A0,62F1A0,ff,diagnosticVersion,
+,763,24,103,1,0,0,,22F1A2,62F1A2,2ff,ConfigurationDataReferenceAfterConfigurationProcess,
+,763,24,663,1,0,0,,22FD1B,62FD1B,4ff,Record_reset,

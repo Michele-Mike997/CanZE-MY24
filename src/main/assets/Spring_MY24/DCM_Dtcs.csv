@@ -1,0 +1,57 @@
+ae00,Battery Level
+ae01,Internal Battery Status
+ae04,Internal Battery Capacity
+ae05,Airbag Failure(eCall)
+ae06,Aux_In_Info/Tel_Mute_Out Failure
+ae08,Ecall Microphone
+ae09,Ecall Red LED
+ae0a,Ecall Green LED
+ae0b,Ecall Auto LED
+ae0c,Ecall Backlight LED
+ae0d,Ecall Button
+ae0e,System Internal Failure
+ae0f,MODEM FAILURE
+ae11,A-IVC Overheat
+ae12,VIRGIN Configuration
+ae15,VOICE FAILURE
+ae1b,Automatic eCall Locked
+ae22,SIM
+ae23,Cellular Registration Denied
+ae31,A-IVC Clock
+ae32,Audio Head-Unit Failure
+ae33,Speaker Failure
+ae34,Cellular Ext Antenna
+ae35,GNSS Ext Antenna
+ae36,Accelerometer Failure
+ae37,Airbag Hardwire Malfunction
+ae38,Part Authentication Error
+ae49,Remote Actuator not Activated
+ae4b,Remote Actuator without Cipher key
+ae4e,Remote Actuator- PIN code missing
+aec1,eH license not enrolled
+c079,CAN V
+e118,Lost communication with Hand Free Module
+e140,Lost communication with Electronic Control Moteur
+e141,Lost communication with ATCU Unit
+e143,Lost communication with Hybrid Electric Vehicle Control
+e144,Lost communication with BMS_HV Unit
+e148,Lost communication with Electronic Stability Control (VDC)
+e14e,Lost communication with Cluster(METER Unit)
+e14f,Lost communication with Body Control Module
+e150,Lost communication with Airbag Control Unit
+e152,Lost communication with ADAS Unit
+e154,Lost communication with IVI Unit
+e156,Lost communication with SWA Unit
+e159,Lost communication with Electric Powered Steering
+e15b,Lost communication with Underhood Switching Module
+e165,Lost communication with SONAR Unit
+e16b,Lost communication with FRCAMERA Unit
+e181,Lost communication with CPLC Unit
+e18b,Lost communication with BMS12V Unit
+e18c,Lost communication with CGW_Security Unit
+e18e,Lost communication with AAM Unit
+e193,Lost communication with DSMU Unit
+e194,Lost communication with PSCU Unit
+e1a0,Lost communication with HVAC Unit
+e1a3,Lost communication with BLM Unit
+e1a8,Lost communication with CSCM Unit

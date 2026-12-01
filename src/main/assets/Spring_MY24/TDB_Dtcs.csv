@@ -1,0 +1,90 @@
+9401,Oil level sensor monitoring
+9402,Fuel gauge monitoring
+9403,Brake fluid level
+9404,Warning Airbag Telltale monitoring
+9405,HANDS OFF Telltale diagnosis
+9406,Monitoring Reset (historical DTC only)
+9407,Parking Brake Teltale failure
+9408,Seat belt telltale command monitoring (external telltale)
+940c,NVM monitoring
+9410,Trip computer input(s) monitoring
+9412,ExternalTemperature Inputs monitoring
+9413,Error Configuration
+9414,Backlight Dimming level inputs monitoring
+9415,High Side PWM outputs for backlight monitoring
+9416,+ Batt PWM monitoring
+941f,Airbag Frame Safety mechanisms
+9422,EPS Frame Safety mechanisms
+9423,FWS Frame Safety mechanisms
+9424,SafetyBag triggering
+9425,STOP Telltale diagnosis (SS1)
+9426,SERVICE Telltale diagnosis (SS2)
+9428,EBA Frame Safety mechanisms
+9429,VDC Frame Safety mechanisms
+942a,Safety Manager Monitoring
+9430,LCTakeOverFrame Safety mechanisms
+9431,HFM Frame Safety mechanisms
+9432,EPKB Frame Safety mechanisms
+9433,BCM Frame Safety mechanisms
+9434,USM Frame Safety mechanisms
+9435,ECM Frame Safety mechanisms
+9436,ATCU Frame Safety mechanisms
+9437,GADE Frame Safety mechanisms
+c028,BUS OFF CAN V
+c037,BUS OFF CAN M
+c103,Lost Communication with VNodeSBW
+c104,Lost Communication with VNodeLC
+c105,Lost Communication with VNodeELKA
+c106,Lost Communication with VNodeAVM_FAKP
+c107,Lost Communication with VNodeAVM_FAPK_FAST
+c108,Lost Communication with VNodeAVM_RearView
+c109,Lost Communication with VNodeSONAR_APA
+c10a,Lost Communication with VNodeSONAR_APA_FAST
+c10b,Lost Communication with VNodeBSWSonar
+c10c,Lost Communication with NodeBSWRadar
+c10d,Lost Communication with VNodeIVI_RearView
+c127,Lost Communication with VNodeTPMS
+c129,Lost Communication with VNodeTPW
+c198,Lost Communication with VNodeEcall
+c19f,Lost Communication with VNodeMULTIDRIVE
+c235,Lost Communication with VNodeAEBS
+c244,Lost Communication with VNodeHFP_FAST
+c300,Lost Communication with VNodeADAS_WDA
+c301,Lost Communication with VNodeSONAR_UPA
+c302,Lost Communication with Vnode_SRRR_BSIS
+c303,Lost Communication with Vnode_SRRL_BSIS
+c304,Lost Communication with VNodeADAS_LDWonly
+c305,Lost Communication with VNodeADAS_LDW_LKA
+c306,Lost Communication with VNodeADAS_TSR_OSP_ISA
+c307,Lost Communication with VNodeDMS_IVI
+c308,Lost Communication with VNode_ADAS_UTA
+c309,Lost Communication with VNodeELKA_IN_SBS
+c30a,Lost Communication with VNode_DMS_STANDALONE
+e104,Lost Communication with NodeFWS
+e118,Lost Communication with NodeHFM
+e140,Lost Communication with NodeECM or NodeECM2
+e141,Lost Communication with NodeAT
+e143,Lost Communication with NodeHEVC
+e148,Lost Communication with NodeBRAKE_ABS_VDC
+e14a,Lost Communication with NodeETC_4GRIP
+e14f,Lost Communication with NodeBCM or NodeBCM2
+e150,Lost Communication withNodeACU
+e152,Lost Communication with NodeADAS_C1AHS or NodeADAS_C1AREG
+e154,Lost Communication with NodeMULTIMEDIA_CANV
+e155,Lost Communication with NodeEPKB
+e159,Lost Communication with NodeEPS
+e15b,Lost Communication with NodeUSM
+e15f,Lost Communication with NodeRADAR
+e165,Lost Communication with NodeUPA_SONAR
+e166,Lost Communication with NodeMBL
+e167,Lost Communication with NodeEBA
+e16b,Lost Communication with NodeFront_Camera
+e16e,Lost Communication with NodeSRRR
+e173,Lost Communication with NodeHUD
+e176,Lost Communication with NodeCDM
+e178,Lost Communication with NodeMAGIC_FOLDING
+e18a,Lost Communication with NodeSRFR
+e19b,Lost Communication with NodeSRVM
+e19d,Lost Communication with NodeDMC
+e254,Lost Communication with NodeMULTIMEDIA_CANM
+f003,Power Supply monitoring

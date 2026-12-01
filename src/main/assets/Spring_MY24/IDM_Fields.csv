@@ -1,0 +1,428 @@
+,700,0,0,1,0,0,,1001,5001,ff,StartDiagnosticSession.Default,
+,700,0,0,1,0,0,,1003,5003,ff,StartDiagnosticSession.Extended,
+,700,24,55,1,0,0,,220100,620100,ff,DTC LocalCode,
+,700,24,39,1,0,0,,220101,620101,ff,Variant code,
+,700,24,39,0.025,0,2,V,220102,620102,ff,Batt1 voltage,
+,700,24,39,0.025,0,2,V,220103,620103,ff,Batt2 voltage,
+,700,24,39,0.025,0,2,V,220104,620104,ff,AutoACC voltage,
+,700,24,24,1,0,0,,220105,620105,ff,Control module malfunction status.CDM fail flag,0:Normal;1:Fail
+,700,25,27,1,0,0,,220105,620105,ff,Control module malfunction status.Gade,"0:Sleep or Crank fault, Disable DiagMuxDTC;1:AutoACC fault, Disable DiagMuxDTC;2:ALL fault, Disable DiagMuxDTC;3:ALL fault, Enable DiagMuxDTC;4:FOTA switch fault, Disable DiagMuxDTC;5:Not used;6:Not Used;7:Unavailable"
+,700,28,28,1,0,0,,220105,620105,ff,Control module malfunction status.Master warning lamp command state,0:No failure display;1:CDM failure
+,700,32,32,1,0,0,,220105,620105,ff,Control module malfunction status.CDM_fail_flag_SupportBit,0:Not Support;1:Support
+,700,32,39,1,0,0,,220105,620105,ff,Control module malfunction status.DID_0105_BYTE5,
+,700,33,33,1,0,0,,220105,620105,ff,Control module malfunction status.GADE_SupportBit_Bit6,0:Not Support;1:Support
+,700,34,34,1,0,0,,220105,620105,ff,Control module malfunction status.GADE_SupportBit_Bit5,0:Not Support;1:Support
+,700,35,35,1,0,0,,220105,620105,ff,Control module malfunction status.GADE_SupportBit_Bit4,0:Not Support;1:Support
+,700,36,36,1,0,0,,220105,620105,ff,Control module malfunction status.Master_Warning_Lamp_Command_SupportBit,0:Not Support;1:Support
+,700,24,31,1,0,0,,220106,620106,ff,Master warning lamp command state,1:On
+,700,24,27,1,0,0,,220107,620107,ff,DID_0107.VehicleStates,0:(TBD)Sleeping;1:(TBD)Not used##Value1;2:(TBD)CutoffPending;3:(TBD)AutoACC  - BatTempoLevel;4:(TBD)Not used##Value4;5:(TBD)IgnitionLevel;6:(TBD)StartingInProgress;7:(TBD)PowertrainRunning;8:(TBD)AutoStart;9:(TBD)EngineSystemStop;10:(TBD)Not used##Value10;11:(TBD)Not used##Value11;12:(TBD)Not used##Value12;13:(TBD)Not used##Value13;14:(TBD)Not used##Value14;15:(TBD)Unavailable
+,700,28,28,1,0,0,,220107,620107,ff,DID_0107.ECM_A111_non_receipt_confirmation_diagnosis_result,0:(TBD)No Fail Confirmed;1:(TBD)Fail Confirmed
+,700,32,32,1,0,0,,220107,620107,ff,DID_0107.VehicleStates_SupportBit_Bit7,0:Not Support;1:Support
+,700,32,39,1,0,0,,220107,620107,ff,DID_0107.DID_0107_BYTE5,
+,700,33,33,1,0,0,,220107,620107,ff,DID_0107.VehicleStates_SupportBit_Bit6,0:Not Support;1:Support
+,700,34,34,1,0,0,,220107,620107,ff,DID_0107.VehicleStates_SupportBit_Bit5,0:Not Support;1:Support
+,700,35,35,1,0,0,,220107,620107,ff,DID_0107.VehicleStates_SupportBit_Bit4,0:Not Support;1:Support
+,700,24,39,0.01,0,2,km/h,220110,620110,ff,Vehicle speed,
+,700,24,39,0.01,0,2,km/h,220111,620111,ff,Vehicle Speed Body,
+,700,24,39,0.0417,0,2,rpm,220112,620112,ff,Wheel rotation speed(F/R),
+,700,24,39,0.0417,0,2,rpm,220113,620113,ff,Wheel rotation speed(F/L),
+,700,24,39,0.0417,0,2,rpm,220114,620114,ff,Wheel rotation speed(R/R),
+,700,24,39,0.0417,0,2,rpm,220115,620115,ff,Wheel rotation speed(R/L),
+,700,24,39,0.1,0,1,°,220116,620116,1ff,SteeringWheelAngleRaw,
+,700,24,39,0.1,0,1,°,220117,620117,1ff,Steering angle(After correction),
+,700,24,39,0.001,0,2,m/s²,220118,620118,1ff,DECEL G SENSOR,
+,700,24,39,0.001,0,2,m/s²,220119,620119,1ff,Decel G corrected,
+,700,24,39,0.001,0,2,m/s²,22011A,62011A,1ff,SIDE G,
+,700,24,39,0.001,0,2,m/s²,22011B,62011B,1ff,Side G(After correction),
+,700,24,39,0.1,0,1,°/s,22011D,62011D,1ff,Yaw rate corrected,
+,700,24,39,0.125,0,2,%,22011E,62011E,ff,ACCELERATOR POSITION,
+,700,24,39,2,0,0,N·m,22011F,62011F,1ff,Driver required Wheel torque,
+,700,24,39,2,0,0,N·m,220120,620120,1ff,Currently estimated Wheel torque,
+,700,24,39,2,0,0,N·m,220121,620121,1ff,EstimatedNondrivingWheelTorque,
+,700,24,39,0.5,0,1,bar,220122,620122,1ff,Brake fluid pressure,
+,700,24,25,1,0,0,,220130,620130,ff,Electric throttle control status.ETC fail flag,0:Normal;1:exact torque request can not be achieved (measure imprecision);2:transcient state preventing torque request realization;3:torque request can not be achieved
+,700,32,32,1,0,0,,220130,620130,ff,Electric throttle control status.ETC_fail_flag_SupportBit_Bit7,0:Not Support;1:Support
+,700,32,39,1,0,0,,220130,620130,ff,Electric throttle control status.DID_0130_BYTE5,
+,700,33,33,1,0,0,,220130,620130,ff,Electric throttle control status.ETC_fail_flag_SupportBit_Bit6,0:Not Support;1:Support
+,700,24,29,1,0,0,,220131,620131,ff,SHIFT POSITION.signal,0:Off;1:P range;2:R range;3:N range;4:D range;5:S range;6:L range;7:B range;8:1st range;9:2nd range;10:3rd range;11:4th range;12:5th range;13:6th range;14:7th range;15:8th range;16:9th range;17:Auto 1st;18:Auto 2nd;19:10th range;20:Auto 3rd;21:Auto 4th;22:Not used;23:Auto 5th;24:Auto 6th;25:NOT used;26:Auto 7th;27:Auto 8th;28:M 1st;29:Auto 9th;30:Auto 10th;31:M 2nd;32:NOT Used;33:NOT USED;34:M 3rd;35:NOT(23h);36:NOT(24h);37:M 4th;38:NOT(26h);39:NOT(27h);40:M 5th;41:NOT(29h);42:NOT(2Ah);43:M 6th;44:NOT(2Ch);45:NOT(2Dh);46:M 7th;47:NOT(2Fh);48:NOT(30h);49:M 8th;50:NOT(32h);51:NOT(33h);52:M 9th;53:NOT(35h);54:NOT(36h);55:M 10th;56:NOT(38h);57:NOT(39h);58:NOT(3Ah);59:NOT(3Bh);60:NOT(3Ch);61:NOT(3Dh);62:NOT(3Eh);63:NOT(3Fh)
+,700,24,29,1,0,0,,220131,620131,ff,SHIFT POSITION.Shift_position_signal,0:Off;1:P;2:R;3:N;4:D (A);5:S;6:L;7:B;8:1;9:2;10:3;11:4;12:5;13:6;14:7;15:8;16:9;17:A 1;18:A 2;19:10;20:A 3;21:A 4;22:NOT##Value22;23:A 5;24:A 6;25:NOT##Value25;26:A 7;27:A 8;28:M 1;29:A 9;30:A 10;31:M 2;32:NOT##Value32;33:NOT##Value33;34:M 3;35:NOT##Value35;36:NOT##Value36;37:M 4;38:NOT##Value38;39:NOT##Value39;40:M 5;41:NOT##Value41;42:NOT##Value42;43:M 6;44:NOT##Value44;45:NOT##Value45;46:M 7;47:NOT##Value47;48:NOT##Value48;49:M 8;50:NOT##Value50;51:NOT##Value51;52:M 9;53:NOT##Value53;54:NOT##Value54;55:M 10;56:NOT##Value56;57:NOT##Value57;58:NOT##Value58;59:NOT##Value59;60:NOT##Value60;61:NOT##Value61;62:NOT##Value62;63:NOT##Value63
+,700,32,32,1,0,0,,220131,620131,ff,SHIFT POSITION.Shift_position_signal_SupportBit_Bit7,0:Not Support;1:Support
+,700,32,39,1,0,0,,220131,620131,ff,SHIFT POSITION.DID_0131_BYTE5,
+,700,33,33,1,0,0,,220131,620131,ff,SHIFT POSITION.Shift_position_signal_SupportBit_Bit6,0:Not Support;1:Support
+,700,34,34,1,0,0,,220131,620131,ff,SHIFT POSITION.Shift_position_signal_SupportBit_Bit5,0:Not Support;1:Support
+,700,35,35,1,0,0,,220131,620131,ff,SHIFT POSITION.Shift_position_signal_SupportBit_Bit4,0:Not Support;1:Support
+,700,36,36,1,0,0,,220131,620131,ff,SHIFT POSITION.Shift_position_signal_SupportBit_Bit3,0:Not Support;1:Support
+,700,37,37,1,0,0,,220131,620131,ff,SHIFT POSITION.Shift_position_signal_SupportBit_Bit2,0:Not Support;1:Support
+,700,24,27,1,0,0,,220132,620132,ff,GearBox.Current gear position,0:declutched at rest;1:1st range;2:2nd range;3:3rd range;4:4th range;5:5th range;6:6th range;7:7th range;8:8th range;9:Reverse;10:neutral or parking;11:CVT in continuous mode;12:9th range;13:10th range;14:Not Used;15:AT in limphome
+,700,28,29,1,0,0,,220132,620132,ff,GearBox.RearGearEngaged,0:Not used;1:Reverse Gear not Engaged;2:Reverse Gear Engaged;3:unavailable
+,700,32,32,1,0,0,,220132,620132,ff,GearBox.Current_gear_position_SupportBit_Bit7,0:Not Support;1:Support
+,700,32,39,1,0,0,,220132,620132,ff,GearBox.DID_0132_BYTE5,
+,700,33,33,1,0,0,,220132,620132,ff,GearBox.Current_gear_position_SupportBit_Bit6,0:Not Support;1:Support
+,700,34,34,1,0,0,,220132,620132,ff,GearBox.Current_gear_position_SupportBit_Bit5,0:Not Support;1:Support
+,700,35,35,1,0,0,,220132,620132,ff,GearBox.Current_gear_position_SupportBit_Bit4,0:Not Support;1:Support
+,700,36,36,1,0,0,,220132,620132,ff,GearBox.RearGearEngaged_SupportBit_Bit3,0:Not Support;1:Support
+,700,37,37,1,0,0,,220132,620132,ff,GearBox.RearGearEngaged_SupportBit_Bit2,0:Not Support;1:Support
+,700,27,28,1,0,0,,220133,620133,ff,StopLamp_BrakePedal_SWASensor_Status.BrakePedalPressedByDriver,0:Not Used;1:Brake pedal not pressed;2:Brake pedal pressed;3:Unvalaible
+,700,29,31,1,0,0,,220133,620133,ff,StopLamp_BrakePedal_SWASensor_Status.SwaSensorInternalStatus,"0:not calibrated, not indexed;1:not calibrated, indexed;2:fault;3:reserved;4:calibrated, not initialized;5:calibrated, initialized;6:Reserved;7:RESERVED"
+,700,32,34,1,0,0,,220133,620133,ff,StopLamp_BrakePedal_SWASensor_Status.Stop lamp SW,0:Not Used;1:Brake pedal not pressed;2:Brake pedal pressed;3:Not used;4:Brake pedal confirmed pressed;5:Not Used(05h);6:Not Used(06h);7:Unavailable
+,700,32,32,1,0,0,,220133,620133,ff,StopLamp_BrakePedal_SWASensor_Status.Stop_lamp_SW_SupportBit_Bit7,0:Not Support;1:Support
+,700,32,39,1,0,0,,220133,620133,ff,StopLamp_BrakePedal_SWASensor_Status.DID_0133_BYTE5,
+,700,33,33,1,0,0,,220133,620133,ff,StopLamp_BrakePedal_SWASensor_Status.Stop_lamp_SW_SupportBit_Bit6,0:Not Support;1:Support
+,700,34,34,1,0,0,,220133,620133,ff,StopLamp_BrakePedal_SWASensor_Status.Stop_lamp_SW_SupportBit_Bit5,0:Not Support;1:Support
+,700,35,35,1,0,0,,220133,620133,ff,StopLamp_BrakePedal_SWASensor_Status.BrakePedalPressedByDriver_SupportBit_Bit4,0:Not Support;1:Support
+,700,36,36,1,0,0,,220133,620133,ff,StopLamp_BrakePedal_SWASensor_Status.BrakePedalPressedByDriver_SupportBit_Bit3,0:Not Support;1:Support
+,700,37,37,1,0,0,,220133,620133,ff,StopLamp_BrakePedal_SWASensor_Status.SwaSensorInternalStatus_SupportBit_Bit2,0:Not Support;1:Support
+,700,38,38,1,0,0,,220133,620133,ff,StopLamp_BrakePedal_SWASensor_Status.SwaSensorInternalStatus_SupportBit_Bit1,0:Not Support;1:Support
+,700,39,39,1,0,0,,220133,620133,ff,StopLamp_BrakePedal_SWASensor_Status.SwaSensorInternalStatus_SupportBit_Bit0,0:Not Support;1:Support
+,700,24,24,1,0,0,,220134,620134,ff,VDC_Status.ABS_operating_condition,0:INACT;1:ACTIVE
+,700,25,25,1,0,0,,220134,620134,ff,VDC_Status.ABS fail,0:no ABS malfunction;1:ABS malfunction
+,700,26,26,1,0,0,,220134,620134,ff,VDC_Status.EBD operation,0:EBD not in regulation;1:EBD in regulation
+,700,27,27,1,0,0,,220134,620134,ff,VDC_Status.TCS operating condition,0:no VDC(ASR) regulation;1:VDC(ASR) in regulation
+,700,28,28,1,0,0,,220134,620134,ff,VDC_Status.TCS fail,0:no TCS(ASR) malfunction;1:TCS(ASR) malfunction
+,700,29,29,1,0,0,,220134,620134,ff,VDC_Status.VDC operating condition,0:no VDC(AYC) regulation;1:VDC(AYC) in regulation
+,700,30,30,1,0,0,,220134,620134,ff,VDC_Status.VDC fail,0:no VDC(ESC) malfunction;1:VDC(ESC) malfunction
+,700,31,31,1,0,0,,220134,620134,ff,VDC_Status.VDC OFF SW,0:VDC(ESP) available;1:VDC(ESP) disabled by the driver
+,700,32,32,1,0,0,,220134,620134,ff,VDC_Status.ABS_operating_condition_SupportBit,0:Not Support;1:Support
+,700,32,39,1,0,0,,220134,620134,ff,VDC_Status.DID_0134_BYTE5,
+,700,33,33,1,0,0,,220134,620134,ff,VDC_Status.ABS_fail_SupportBit,0:Not Support;1:Support
+,700,35,35,1,0,0,,220134,620134,ff,VDC_Status.TCS_operating_condition_SupportBit,0:Not Support;1:Support
+,700,36,36,1,0,0,,220134,620134,ff,VDC_Status.TCS_fail_SupportBit,0:Not Support;1:Support
+,700,37,37,1,0,0,,220134,620134,ff,VDC_Status.VDC_operating_condition_SupportBit,0:Not Support;1:Support
+,700,38,38,1,0,0,,220134,620134,ff,VDC_Status.VDC_fail_SupportBit,0:Not Support;1:Support
+,700,39,39,1,0,0,,220134,620134,ff,VDC_Status.ABS operation,0:ABS operation;1:ABS in regulation
+,700,39,39,1,0,0,,220134,620134,ff,VDC_Status.VDC_OFF_SW_SupportBit,0:Not Support;1:Support
+,700,24,31,1,0,0,,220140,620140,4ff,FOTA status for DiagMode,0:Idle;1:Installation in progress;2:Copying in progress;3:Vehicle Condtion check in progress;4:Ready for Activation;5:Switch in progress;6:Reboot in progress;7:Component version check in progress;10:Configuration install in progress;11:Activation complete;128:Error detected;129:Cancel in progress;130:Update Error detected;131:RollBack in progress;132:Rollback complete
+,700,24,39,1,0,0,,220142,620142,2ff,Repro counter LogicalBlock0,
+,700,24,39,1,0,0,,220143,620143,2ff,Repro counter LogicalBlock1,
+,700,24,39,1,0,0,,220144,620144,2ff,Repro counter LogicalBlock2,
+,700,24,39,1,0,0,,220145,620145,2ff,Repro counter LogicalBlock3,
+,700,24,55,1,0,0,,220146,620146,2ff,Old SW ver,
+,700,24,55,1,0,0,,220147,620147,2ff,New SW ver,
+,700,24,26,1,0,0,,220180,620180,ff,ACC_ADAS_APA_Status.ACCBrakingPerformanceStatus,0:Unavailable;1:Not Used(01h);2:Impossible to execute request;3:Not Used(03h);4:Not Used(04h);5:ACC Braking Fully Operational;6:Not Used(06h);7:Not Used(07h)
+,700,27,28,1,0,0,,220180,620180,ff,ACC_ADAS_APA_Status.ADAS_YawPerformanceStatus,0:Braking fully operational;1:Impossible to execute request;2:Not used;3:Unavailable
+,700,29,30,1,0,0,,220180,620180,ff,ACC_ADAS_APA_Status.APA_BrakingPerformanceStatus,0:Unavailable;1:Impossible to execute request;2:Braking fully operational;3:Not Used
+,700,32,32,1,0,0,,220180,620180,ff,ACC_ADAS_APA_Status.ACCBrakingPerformanceStatus_SupportBit_Bit7,0:Not Support;1:Support
+,700,32,39,1,0,0,,220180,620180,ff,ACC_ADAS_APA_Status.DID_0180_BYTE5,
+,700,33,33,1,0,0,,220180,620180,ff,ACC_ADAS_APA_Status.ACCBrakingPerformanceStatus_SupportBit_Bit6,0:Not Support;1:Support
+,700,34,34,1,0,0,,220180,620180,ff,ACC_ADAS_APA_Status.ACCBrakingPerformanceStatus_SupportBit_Bit5,0:Not Support;1:Support
+,700,35,35,1,0,0,,220180,620180,ff,ACC_ADAS_APA_Status.ADAS_YawPerformanceStatus_SupportBit_Bit4,0:Not Support;1:Support
+,700,36,36,1,0,0,,220180,620180,ff,ACC_ADAS_APA_Status.ADAS_YawPerformanceStatus_SupportBit_Bit3,0:Not Support;1:Support
+,700,37,37,1,0,0,,220180,620180,ff,ACC_ADAS_APA_Status.APA_BrakingPerformanceStatus_SupportBit_Bit2,0:Not Support;1:Support
+,700,38,38,1,0,0,,220180,620180,ff,ACC_ADAS_APA_Status.APA_BrakingPerformanceStatus_SupportBit_Bit1,0:Not Support;1:Support
+,700,24,31,1,0,0,bar,220207,620207,ff,Master pressure,
+,700,24,39,1,0,0,N·m,220208,620208,ff,ATC-B command value (Brake Torque),
+,700,24,39,1,0,0,N·m,22020A,62020A,1ff,AUC command value,
+,700,24,39,1,0,0,N·m,22020B,62020B,1ff,YLE command value,
+,700,24,39,1,0,0,N·m,22020C,62020C,1ff,Target yaw moment (longitudinal),
+,700,24,55,1,0,0,N·m,22020D,62020D,1ff,Target yaw moment (lateral),
+,700,24,39,2,0,0,N·m,22020E,62020E,1ff,ATC-A command value (Engine Torque),
+,700,24,39,0.0001,0,2,m/s²,22020F,62020F,1ff,AEB1 command value (Decel),
+,700,24,39,0.0001,0,2,m/s²,220210,620210,ff,AEB2 command value (Decel),
+,700,24,39,1,0,0,N·m,220211,620211,ff,BSB final fluid pressure,
+,700,24,39,0.00390625,0,2,m/s²,220212,620212,1ff,BSB estimated vertical acceleration,
+,700,24,39,2,0,0,N·m,220213,620213,ff,BSB command value (Brake Torque),
+,700,24,39,1,0,0,N·m,220214,620214,ff,CCSL command value (Brake Torque),
+,700,24,39,1,0,0,N·m,220215,620215,1ff,AYC_YawMomentRequest,
+,700,24,39,1,0,0,N·m,220216,620216,ff,ADAS command value (Torque),
+,700,24,39,0.5,0,1,N·m,220217,620217,1ff,ADAS command value (Yaw),
+,700,24,39,1,0,0,N·m,220218,620218,ff,ElecBrakeWheelTorqueRequest,
+,700,24,39,2,0,0,N·m,220219,620219,1ff,PWT_DriverArbitratedTorque ,
+,700,24,24,1,0,0,,220220,620220,ff,VMC_status.CBA brake operation flag,0:No request;1:Request
+,700,26,26,1,0,0,,220220,620220,ff,VMC_status.AUC Operation flag,0:No request;1:Request
+,700,27,27,1,0,0,,220220,620220,ff,VMC_status.YLE Operation flag,0:No request;1:Request
+,700,28,28,1,0,0,,220220,620220,ff,VMC_status.Torque down operation flag,0:No request;1:Request
+,700,29,29,1,0,0,,220220,620220,ff,VMC_status.Revolution assistance operation flag,0:No request;1:Request
+,700,30,30,1,0,0,,220220,620220,ff,VMC_status.Flag for assistance operation of effective break feeling,0:No request;1:Request
+,700,31,31,1,0,0,,220220,620220,ff,VMC_status.BSB break operation flag,0:No request;1:Request
+,700,24,24,1,0,0,,220221,620221,ff,CCSL_AYC_status.CCSL operation flag,0:No Brake Request;1:CCSL Brake Torque request
+,700,25,25,1,0,0,,220221,620221,ff,CCSL_AYC_status.AYC operation flag,0:No yaw moment requested;1:Yaw moment requested
+,700,26,26,1,0,0,,220221,620221,ff,CCSL_AYC_status.LongitudinalControlStatus,0:Impossible to execute Longitudinal request;1:Longtudinal Braking Fully Operational
+,700,27,27,1,0,0,,220221,620221,ff,CCSL_AYC_status.LateralControlStatus,0:Impossible to execute Lateral request;1:Lateral Braking fully operational
+,700,24,25,1,0,0,,220222,620222,ff,VMC_Maintenance_Status.Maintenance_Mode_Status,0:Not Used;1:no request;2:request;3:Unavailable
+,700,26,26,1,0,0,,220222,620222,ff,VMC_Maintenance_Status.RegenBrakeMalfunction_VDC,0:No failure;1:Failure detected
+,700,28,29,1,0,0,,220222,620222,ff,VMC_Maintenance_Status.ElecBrakeTorqueActuatorStatus,0:unavailable;1:EVC Available as an actuator;2:EVC Not available as an actuator;3:Not Used
+,700,30,30,1,0,0,,220222,620222,ff,VMC_Maintenance_Status.PWT_Status_forVMC,0:VMC Torque Limitation invalid;1:VMC Torque Limitation valid
+,700,31,31,1,0,0,,220222,620222,ff,VMC_Maintenance_Status.ADA_AuthorizationStatus,0:ADA impossible;1:ADA possible
+,700,24,26,1,0,0,,220223,620223,ff,CC_GBP_status.CruiseControlStatus,0:Cruise Control (CC) and Speed Limit (SL);1:SL active;2:SL on and (awaiting or suspended);3:SL requested and in failure;4:CC active;5:CC ON and ( awaiting  or suspended);6:CC requested and in failure;7:Vehicle not equipped with CC/SL
+,700,27,27,1,0,0,,220223,620223,ff,CC_GBP_status.GlobalBrakingPerformanceStatus,0:Impossible to execute request;1:Braking Fully Operational
+,700,28,30,1,0,0,,220223,620223,ff,CC_GBP_status.ADAS operation flag 1,0:No brake request;1:ACC/AD brake request;2:HFPB/FullAPK brake request;3:Not used;4:Not Used;5:Not USED;6:NOT USED;7:not used
+,700,31,31,1,0,0,,220223,620223,ff,CC_GBP_status.ADAS operation flag 2,0:No request;1:Request
+,700,24,24,1,0,0,,220280,620280,ff,CDM_Fail_Flag1.fCDM_FAIL_A_RAS,0:normal;1:fail
+,700,25,25,1,0,0,,220280,620280,ff,CDM_Fail_Flag1.fCDM_FAIL_B_RAS,0:normal;1:fail
+,700,26,26,1,0,0,,220280,620280,ff,CDM_Fail_Flag1.fCDM_FAIL_A_YLE,0:normal;1:fail
+,700,27,27,1,0,0,,220280,620280,ff,CDM_Fail_Flag1.fCDM_FAIL_B_YLE,0:normal;1:fail
+,700,28,28,1,0,0,,220280,620280,ff,CDM_Fail_Flag1.fCDM_FAIL_A_AUC,0:normal;1:fail
+,700,29,29,1,0,0,,220280,620280,ff,CDM_Fail_Flag1.fCDM_FAIL_B_AUC,0:normal;1:fail
+,700,30,30,1,0,0,,220280,620280,ff,CDM_Fail_Flag1.fCDM_FAIL_A_ATC_A,0:normal;1:fail
+,700,31,31,1,0,0,,220280,620280,ff,CDM_Fail_Flag1.fCDM_FAIL_B_ATC_A,0:normal;1:fail
+,700,24,24,1,0,0,,220281,620281,ff,CDM_Fail_Flag2.fCDM_FAIL_A_ATC_B,0:normal;1:fail
+,700,25,25,1,0,0,,220281,620281,ff,CDM_Fail_Flag2.fCDM_FAIL_B_ATC_B,0:normal;1:fail
+,700,26,26,1,0,0,,220281,620281,ff,CDM_Fail_Flag2.fCDM_FAIL_A_AEB,0:normal;1:fail
+,700,27,27,1,0,0,,220281,620281,ff,CDM_Fail_Flag2.fCDM_FAIL_B_AEB,0:normal;1:fail
+,700,28,28,1,0,0,,220281,620281,ff,CDM_Fail_Flag2.fCDM_FAIL_A_BSB,0:normal;1:fail
+,700,29,29,1,0,0,,220281,620281,ff,CDM_Fail_Flag2.fCDM_FAIL_B_BSB,0:normal;1:fail
+,700,30,30,1,0,0,,220281,620281,ff,CDM_Fail_Flag2.fCDM_FAIL_ADAS_BRK,0:normal;1:fail
+,700,31,31,1,0,0,,220281,620281,ff,CDM_Fail_Flag2.fCDM_FAIL_ADAS_YAW,0:normal;1:fail
+,700,25,25,1,0,0,,220283,620283,ff,ASA_Fail_Flag.fASA_FAIL_A_BSB,0:normal;1:fail
+,700,26,26,1,0,0,,220283,620283,ff,ASA_Fail_Flag.fASA_FAIL_B_BSB,0:normal;1:fail
+,700,24,24,1,0,0,,2202A0,6202A0,ff,CDM_Fail_Flag3.fCDM_FAIL_C_HARDWARE_REV,0:normal;1:fail
+,700,25,25,1,0,0,,2202A0,6202A0,ff,CDM_Fail_Flag3.fCDM_FAIL_C_RAS,0:normal;1:fail
+,700,26,26,1,0,0,,2202A0,6202A0,ff,CDM_Fail_Flag3.fCDM_FAIL_B_RAS,0:normal;1:fail
+,700,27,27,1,0,0,,2202A0,6202A0,ff,CDM_Fail_Flag3.fCDM_FAIL_C_YLE,0:normal;1:fail
+,700,28,28,1,0,0,,2202A0,6202A0,ff,CDM_Fail_Flag3.fCDM_FAIL_C_APA,0:normal;1:fail
+,700,24,31,1,0,0,,2202A1,6202A1,1ff,VMC Agility factor (from model),
+,700,24,31,1,0,0,,2202A2,6202A2,1ff,VMC Agility factor (from SB MEX),
+,700,24,39,0.01,0,2,,2202A3,6202A3,ff,vVMC_VSO_CAN,
+,700,24,25,1,0,0,,2202A4,6202A4,ff,Driving Status.vVMC_DRVNG_DRCTN_SB,
+,700,26,27,1,0,0,,2202A4,6202A4,ff,Driving Status.WheelDirectionRL,0:No movement detected yet;1:Wheel front Direction;2:Wheel rear Direction;3:Unvailable
+,700,28,29,1,0,0,,2202A4,6202A4,ff,Driving Status.WheelDirectionRR,0:No movement detected yet;1:Wheel front Direction;2:Wheel rear Direction;3:Unvailable
+,700,24,39,0.01,0,2,°,2202A5,6202A5,ff,4WS_AnglePosition,
+,700,24,26,1,0,0,,2202A6,6202A6,ff,4WS_Status.4WS_Status,0:Temporarily failure;1:Standby mode;2:Controlled mode;3:Permanent failure;4:Not Used;5:Not used;6:not used;7:Unvailable
+,700,27,28,1,0,0,,2202A6,6202A6,ff,4WS_Status.RWS_FailureDisplayMMI,0:No RWS failure display request;1:RWS failure level 1 display request;2:RWS failure level 2 display request;3:Not used
+,700,29,31,1,0,0,,2202A6,6202A6,ff,4WS_Status.vVMC_4WS_PERFORMANCESTATUS,
+,700,24,26,1,0,0,,2202A7,6202A7,ff,ADAS_Status.Global_SteeringAngleOrder,0:No Control request;1:LCA control request;2:HFPB/FullAPK control request;3:Not  used;4:Not Used;5:Not used;6:not used;7:Not  Used
+,700,27,28,1,0,0,°,2202A7,6202A7,ff,ADAS_Status.4WS_AngleOrdre,
+,700,24,39,1,0,0,°,2202A8,6202A8,ff,4WS_Angle_request,
+,700,24,47,0.01,0,2,°,2202A9,6202A9,ff,EPS_AngleSensor,
+,700,24,39,0.1,0,1,°/s,2202AA,6202AA,ff,EPS_SteeringWheelRotationSpeed,
+,700,24,39,0.1,0,1,°/s,2202AB,6202AB,ff,SteeringWheelRotationSpeed,
+,700,24,24,1,0,0,,2202AC,6202AC,ff,SafetyBag.fSB_SWA.FailureConfirmed,0:NOTconfirmed;1:Confirmed
+,700,25,25,1,0,0,,2202AC,6202AC,ff,SafetyBag.fSB_SWA.FailureDetected,0:NOTdetected;1:detected
+,700,26,26,1,0,0,,2202AC,6202AC,ff,SafetyBag.RateLimiterRAS_REQ,0:NOTrequest;1:request
+,700,27,27,1,0,0,,2202AC,6202AC,ff,SafetyBag.fSB_SafeStates_Failure,0:Not detected;1:detected
+,700,28,28,1,0,0,,2202AC,6202AC,ff,SafetyBag.fVMC_APA_AUTORIZATION_SB,0:Not detected;1:detected
+,700,24,39,2,0,0,N·m,2202AD,6202AD,ff,vVMC_PWT_DRIVER_ARB_TRQ_CAN,
+,700,24,31,1,0,0,,2202AE,6202AE,ff,vVMC_MULTIDRIVEMODE_Renault,
+,700,24,39,1,0,0,°,2202AF,6202AF,1ff,vREAR_WHEEL_ANGL_REQ_AFTER_APA,
+,700,24,39,1,0,0,°,2202B0,6202B0,1ff,vVMC_REAR_WHEEL_ANGL_REQ,
+,700,24,25,1,0,0,,2202B1,6202B1,ff,vVMC_RWS_WARNING_SAFE_STATE,0:not active;1:active
+,700,24,39,0.00390625,0,2,m/s²,2202B2,6202B2,1ff,vVMC_CCSL_ACCEL,
+,700,24,39,0.01,0,2,km/h,2202B3,6202B3,1ff,vVMC_Vref_SB,
+,700,24,55,1,0,0,,2202C0,6202C0,ff,vSB_VREF_UNDERESTIM_COUNTER,
+,700,24,39,1,0,0,,2202C1,6202C1,ff,vSB_WHLTRQFREEZE_COUNTER (SB WT),
+,700,24,55,1,0,0,,2202C2,6202C2,ff,vSB_SMALLDEFAULT_NEAR_COUNT (SB SS),
+,700,24,55,1,0,0,,2202C3,6202C3,ff,vSB_MEDIUMDEFAULT_NEAR_COUNT (SB SS),
+,700,24,55,1,0,0,,2202C4,6202C4,ff,vSB_HIGHDEFAULT_NEAR_COUNT (SB SS),
+,700,24,55,1,0,0,,2202C7,6202C7,ff,vVMC_PT_TRQ_LMT_ACT_COUNTER,
+,700,24,55,1,0,0,,2202C9,6202C9,ff,vVMC_YLE_ACT_COUNTER,
+,700,24,55,1,0,0,,2202CF,6202CF,ff,vVMC_ADAS_BRK_ACT_COUNTER,
+,700,24,55,1,0,0,,2202D0,6202D0,ff,vVMC_CCSL_BRK_ACT_COUNTER,
+,700,24,55,1,0,0,,2202D1,6202D1,ff,vVMC_GBL_YAW_ACT_COUNTER,
+,700,24,55,1,0,0,,2202D2,6202D2,ff,vVMC_GBL_BRK_ACT_COUNTER,
+,700,24,151,1,0,0,,2202D3,6202D3,4ff,vVMC_YLE_YAW_RNG_COUNTER,
+,700,24,151,1,0,0,,2202D9,6202D9,4ff,vVMC_ADAS_BRK_RNG_COUNTER,
+,700,24,151,1,0,0,,2202DA,6202DA,4ff,vVMC_CCSL_BRK_RNG_COUNTER,
+,700,24,151,1,0,0,,2202DC,6202DC,4ff,vVMC_GBL_YAW_RNG_COUNT,
+,700,24,151,1,0,0,,2202DD,6202DD,4ff,vVMC_GBL_BRK_RNG_COUNT,
+,700,24,31,1,0,0,,2202F0,6202F0,ff,VMC active test execution status,0:VMC not active;1:VMC active
+,700,24,31,1,0,0,,2202FA,6202FA,ff,4WS_Roller Bench Mode Activation,0:Roller Bench not active;1:Roller Becnh Mode Activate
+,700,24,31,1,0,0,,2202FB,6202FB,ff,4WS_Roller Bench Mode Manual Inhibition,0:Roller Bench Mode Manual Inhibition not active;1:Roller Bench Mode Manual Inhibition Activate
+,700,24,39,0.001,0,2,A,220300,620300,1ff,ESA_Actual_Current_FR,
+,700,24,39,0.001,0,2,A,220301,620301,1ff,ESA_Actual_Current_FL,
+,700,24,39,0.001,0,2,A,220302,620302,1ff,ESA_Actual_Current_RR,
+,700,24,39,0.001,0,2,A,220303,620303,1ff,ESA_Actual_Current_RL,
+,700,24,55,0.001,0,2,A,220304,620304,1ff,ESA_Current_Command_FR,
+,700,24,55,0.001,0,2,A,220305,620305,1ff,ESA_Current_Command_FL,
+,700,24,55,0.001,0,2,A,220306,620306,1ff,ESA_Current_Command_RR,
+,700,24,55,0.001,0,2,A,220307,620307,1ff,ESA_Current_Command_RL,
+,700,24,39,0.0001,0,2,,220308,620308,ff,ESA_Duty_Command_FR,
+,700,24,39,0.0001,0,2,,220309,620309,ff,ESA_Duty_Command_FL,
+,700,24,39,0.0001,0,2,,22030A,62030A,ff,ESA_Duty_Command_RR,
+,700,24,39,0.0001,0,2,,22030B,62030B,ff,ESA_Duty_Command_RL,
+,700,24,31,1,0,0,,22030C,62030C,ff,ESA_Control_Status,0:ABS control-initial state (control application not activated);1:Not Used;2:ABS control-normal control 2;3:ABS control-normal control 3;4:ABS control-normal control 4;9:ABS control-CAN input signal abnormality detection
+,700,24,31,1,0,0,,220320,620320,ff,ESA_dGi_susp_setting,0:MODE1;1:MODE2;2:MODE3
+,700,24,24,1,0,0,,220321,620321,ff,ESA_Status1.ESA_ACT,0:ABS control-initial state (ESA control application operation request not required);1:ABS control-ESA control app operation request
+,700,25,25,1,0,0,,220321,620321,ff,ESA_Status1.ESA_EWAN_BM_ESTM,0:ABS control-horizontal motion estimation accuracy decrease undetected state;1:ABS control-horizontal motion estimation accuracy decrease detection state
+,700,26,26,1,0,0,,220321,620321,ff,ESA_Status1.ESA_ESTM_WARN_FLAG,0:ABS control-estimated accuracy drop undetected state;1:ABS control-estimated accuracy drop detection status
+,700,27,27,1,0,0,,220321,620321,ff,ESA_Status1.ESA_VSP_FLAG,0:ABS control-Vehicle speed estimation accuracy decrease undetected state;1:ABS control-Vehicle speed estimation accuracy drop detection status
+,700,28,28,1,0,0,,220321,620321,ff,ESA_Status1.ESA_ISS_FLAG,0:ABS control-Stop judgment control No cut request;1:ABS control-Stop judgment control Cut request
+,700,24,55,1,0,0,A,220323,620323,1ff,Target command current FL for arbitration,
+,700,24,55,1,0,0,A,220324,620324,1ff,Target command current FR for arbitration,
+,700,24,55,1,0,0,A,220325,620325,1ff,Target command current RL for arbitration,
+,700,24,55,1,0,0,A,220326,620326,1ff,Target command current RR for arbitration,
+,700,24,55,0.001,0,2,A,220327,620327,1ff,Command current FL after deactivation,
+,700,24,55,0.001,0,2,A,220328,620328,1ff,Command current FR after deactivation,
+,700,24,55,0.001,0,2,A,220329,620329,1ff,Command current RL after deactivation,
+,700,24,55,0.001,0,2,A,22032A,62032A,1ff,Command current RR after deactivation,
+,700,24,39,1,0,0,,22032B,62032B,ff,Fixed current active test execution state,
+,700,24,31,1,0,0,,2203F0,6203F0,ff,ESA active test 1,0:no ESA Active test activated;1:ESA Active test1 activated
+,700,28,29,1,0,0,,220400,620400,ff,SSA.EPB status flag,0:brake released;1:brake tightened;2:Not used;3:Unvailable
+,700,30,31,1,0,0,,220400,620400,ff,SSA.VDC Stand still status,0:Vehicle not hold;1:Vehicle hold;2:Vehicle hold not possible;3:Not used
+,700,24,31,1,0,0,,220403,620403,ff,Wheel speed pulse during Hold (F/R),
+,700,24,31,1,0,0,,220404,620404,ff,Wheel speed pulse during Hold (F/L),
+,700,24,31,1,0,0,,220405,620405,ff,Wheel speed pulse during Hold (R/R),
+,700,24,31,1,0,0,,220406,620406,ff,Wheel speed pulse during Hold (R/L),
+,700,28,31,1,0,0,,220407,620407,ff,SSA_ADAS control state,0:ACC OFF;1:ACC in take off;2:ACC in stop;3:ACC waiting;4:ACC suspended;5:ACC in brake only mode;6:ACC regulation;7:ACC driver overrid;8:ACC in failure state;9:Not used;10:Not Used;11:Not USED;12:NOT USED;13:not used;14:not useD;15:Unvailable
+,700,29,29,1,0,0,,220411,620411,ff,Step on brake notice request flag,0:No warning Vehicle not immobilized display request(00h);1:Warning Vehicle not immobilized display request(01h)
+,700,24,55,1,0,0,N·m,220413,620413,1ff,Global_BrakeWheelTorqueRequest,
+,700,26,27,1,0,0,,220420,620420,ff,SSA_MS_SW_STAT.Select state flag of SSA ON / OFF,0:SSA OFF select state(00h);1:Not used;2:SSA AUTO mode select state(02h);3:(TBD)reserved(03h)
+,700,28,28,1,0,0,,220420,620420,ff,SSA_MS_SW_STAT.SSA stand still state flag (latch),0:SSA no maintenance state;1:SSA stand still state (latch)
+,700,29,29,1,0,0,,220420,620420,ff,SSA_MS_SW_STAT.SSA stand still state flag,0:SSA no maintenance state;1:SSA stand still state
+,700,30,30,1,0,0,,220420,620420,ff,SSA_MS_SW_STAT.SSA EPB migration request flag,0:without SSA EPB migration request;1:with SSA EPB migration request
+,700,31,31,1,0,0,,220420,620420,ff,SSA_MS_SW_STAT.SSA stand still request flag,0:SSA stand still prohibition;1:SSA stand still permission
+,700,28,28,1,0,0,,220421,620421,ff,SSA_VDC_HOLD_FAIL_TJP.TJP stand still state flag (latch),0:TJP not maintained state;1:TJP stand still state (latch)
+,700,29,29,1,0,0,,220421,620421,ff,SSA_VDC_HOLD_FAIL_TJP.TJP stand still state flag,0:TJP not maintained state;1:TJP stand still state
+,700,30,30,1,0,0,,220421,620421,ff,SSA_VDC_HOLD_FAIL_TJP.TJP EPB migration request flag,0:without TJP EPB migration request;1:with TJP EPB migration request
+,700,31,31,1,0,0,,220421,620421,ff,SSA_VDC_HOLD_FAIL_TJP.TJP stand still request flag,0:without TJP stand still reques;1:with TJP stand still request
+,700,24,24,1,0,0,,220430,620430,ff,SSA_Switch.CDM controller input switch,0:No Push;1:Push
+,700,26,26,1,0,0,,220430,620430,ff,SSA_Switch.SSA LED2 (In hard LED3) lighting request,0:Extinction;1:Lighting
+,700,24,31,1,0,0,,2204F0,6204F0,ff,SSA active test 1 (SSA lamp driving force execution state,0:no SSA Active test activated;1:SSA Active test1 activated
+,700,24,31,1,0,0,,2204F1,6204F1,ff,SSA active test 2 (SSA switch lamp execution state,0:no SSA Active test activated;1:SSA Active test1 activated
+,700,24,31,1,0,0,,220500,620500,ff,Digital assistant mode,0:Mode0(00h);1:Mode1(01h);2:Mode2(02h);3:Mode3(03h);4:Mode4(04h);5:Mode5(05h);6:Mode6(06h);7:Mode7(07h);8:Mode8(08h);9:Mode9(09h);10:Mode10(0Ah);11:Mode11(0Bh);12:Mode12(0Ch);13:Mode13(0Dh);14:Mode14(0Eh);15:Mode15(0Fh);16:Mode16(10h);17:Mode17(11h);18:Mode18(12h);19:Mode19(13h);20:Mode20(14h);21:Mode21(15h);22:Mode22(16h);23:Mode23(17h);24:Mode24(18h);25:Mode25(19h);26:Mode26(1Ah);27:Mode27(1Bh);28:Mode28(1Ch);29:Mode29(1Dh);30:Mode30(1Eh);31:Unavailable(1Fh);32:Unavailable(20h);33:Unavailable(21h);34:Unavailable(22h);35:Unavailable(23h);36:Unavailable(24h);37:Unavailable(25h);38:Unavailable(26h);39:Unavailable(27h);40:Unavailable(28h);41:Unavailable(29h);42:Unavailable(2Ah);43:Unavailable(2Bh);44:Unavailable(2Ch);45:Unavailable(2Dh);46:Unavailable(2Eh);47:Unavailable(2Fh);48:Unavailable(30h);49:Unavailable(31h);50:Unavailable(32h);51:Unavailable(33h);52:Unavailable(34h);53:Unavailable(35h);54:Unavailable(36h);55:Unavailable(37h);56:Unavailable(38h);57:Unavailable(39h);58:Unavailable(3Ah);59:Unavailable(3Bh);60:Unavailable(3Ch);61:Unavailable(3Dh);62:Unavailable(3Eh);63:Unavailable(3Fh);64:Unavailable(40h);65:Unavailable(41h);66:Unavailable(42h);67:Unavailable(43h);68:Unavailable(44h);69:Unavailable(45h);70:Unavailable(46h);71:Unavailable(47h);72:Unavailable(48h);73:Unavailable(49h);74:Unavailable(4Ah);75:Unavailable(4Bh);76:Unavailable(4Ch);77:Unavailable(4Dh);78:Unavailable(4Eh);79:Unavailable(4Fh);80:Unavailable(50h);81:Unavailable(51h);82:Unavailable(52h);83:Unavailable(53h);84:Unavailable(54h);85:Unavailable(55h);86:Unavailable(56h);87:Unavailable(57h);88:Unavailable(58h);89:Unavailable(59h);90:Unavailable(5Ah);91:Unavailable(5Bh);92:Unavailable(5Ch);93:Unavailable(5Dh);94:Unavailable(5Eh);95:Unavailable(5Fh);96:Unavailable(60h);97:Unavailable(61h);98:Unavailable(62h);99:Unavailable(63h);100:Unavailable(64h);101:Unavailable(65h);102:Unavailable(66h);103:Unavailable(67h);104:Unavailable(68h);105:Unavailable(69h);106:Unavailable(6Ah);107:Unavailable(6Bh);108:Unavailable(6Ch);109:Unavailable(6Dh);110:Unavailable(6Eh);111:(Unavailable(6Fh);112:Unavailable(70h);113:Unavailable(71h);114:Unavailable(72h);115:Unavailable(73h);116:Unavailable(74h);117:Unavailable(75h);118:Unavailable(76h);119:Unavailable(77h);120:Unavailable(78h);121:Unavailable(79h);122:Unavailable(7Ah);123:Unavailable(7Bh);124:Unavailable(7Ch);125:Unavailable(7Dh);126:Unavailable(7Eh);127:Unavailable(7Fh);128:Unavailable(80h);129:Unavailable(81h);130:Unavailable(82h);131:Unavailable(83h);132:Unavailable(84h);133:Unavailable(85h);134:Unavailable(86h);135:Unavailable(87h);136:Unavailable(88h);137:Unavailable(89h);138:Unavailable(8Ah);139:Unavailable(8Bh);140:Unavailable(8Ch);141:Unavailable(8Dh);142:Unavailable(8Eh);143:Unavailable(8Fh);144:Unavailable(90h);145:Unavailable(91h);146:Unavailable(92h);147:Unavailable(93h);148:Unavailable(94h);149:Unavailable(95h);150:Unavailable(96h);151:Unavailable(97h);152:Unavailable(98h);153:Unavailable(99h);154:Unavailable(9Ah);155:Unavailable(9Bh);156:Unavailable(9Ch);157:Unavailable(9Dh);158:Unavailable(9Eh);159:Unavailable(9Fh);160:Unavailable(A0h);161:Unavailable(A1h);162:Unavailable(A2h);163:Unavailable(A3h);164:Unavailable(A4h);165:Unavailable(A5h);166:Unavailable(A6h);167:Unavailable(A7h);168:Unavailable(A8h);169:Unavailable(A9h);170:Unavailable(AAh);171:Unavailable(ABh);172:Unavailable(ACh);173:Unavailable(ADh);174:Unavailable(AEh);175:Unavailable(AFh);176:Unavailable(B0h);177:Unavailable(B1h);178:Unavailable(B2h);179:Unavailable(B3h);180:Unavailable(B4h);181:Unavailable(B5h);182:Unavailable(B6h);183:Unavailable(B7h);184:Unavailable(B8h);185:Unavailable(B9h);186:Unavailable(BAh);187:Unavailable(BBh);188:Unavailable(BCh);189:Unavailable(BDh);190:Unavailable(BEh);191:Unavailable(BFh);192:Unavailable(C0h);193:Unavailable(C1h);194:Unavailable(C2h);195:Unavailable(C3h);196:Unavailable(C4h);197:Unavailable(C5h);198:Unavailable(C6h);199:Unavailable(C7h);200:Unavailable(C8h);201:Unavailable(C9h);202:Unavailable(CAh);203:Unavailable(CBh);204:Unavailable(CCh);205:Unavailable(CDh);206:Unavailable(CEh);207:Unavailable(CFh);208:Unavailable(D0h);209:Unavailable(D1h);210:Unavailable(D2h);211:Unavailable(D3h);212:Unavailable(D4h);213:Unavailable(D5h);214:Unavailable(D6h);215:Unavailable(D7h);216:Unavailable(D8h);217:Unavailable(D9h);218:Unavailable(DAh);219:Unavailable(DBh);220:Unavailable(DCh);221:Unavailable(DDh);222:Unavailable(DEh);223:Unavailable(DFh);224:Unavailable(E0h);225:Unavailable(E1h);226:Unavailable(E2h);227:Unavailable(E3h);228:Unavailable(E4h);229:Unavailable(E5h);230:Unavailable(E6h);231:Unavailable(E7h);232:Unavailable(E8h);233:Unavailable(E9h);234:Unavailable(EAh);235:Unavailable(EBh);236:Unavailable(ECh);237:Unavailable(EDh);238:Unavailable(EEh);239:Unavailable(EFh);240:Unavailable(F0h);241:Unavailable(F1h);242:Unavailable(F2h);243:Unavailable(F3h);244:Unavailable(F4h);245:Unavailable(F5h);246:Unavailable(F6h);247:Unavailable(F7h);248:Unavailable(F8h);249:Unavailable(F9h);250:Unavailable(FAh);251:Unavailable(FBh);252:Unavailable(FCh);253:Unavailable(FDh);254:Unavailable(FEh);255:Unavailable(FFh)
+,700,24,26,1,0,0,,220501,620501,ff,Current user status,0:Guest(00h);1:User1(01h);2:User2(02h);3:User3(03h);4:User4(04h);5:User5(05h);6:Not Used(06h);7:Unavailable(07h)
+,700,24,31,1,0,0,,220502,620502,ff,CAN_DRV_MODE_ROT_SW_STATE.Rotary switch status,0:(TBD)Switch position0(00h);1:(TBD)Switch position1(01h);2:(TBD)Switch position2(02h);3:(TBD)Switch position3(03h);4:(TBD)Switch position4(04h);5:(TBD)Switch position5(05h);6:(TBD)Switch position6(06h);7:(TBD)Switch position7(07h);8:(TBD)Switch position8(08h);9:(TBD)Switch position9(09h);10:(TBD)Switch position10(0Ah);11:(TBD)Switch position11(0Bh);12:(TBD)Switch position12(0Ch);13:(TBD)Switch position13(0Dh);14:(TBD)Switch position14(0Eh);15:(TBD)Switch position15(0Fh);16:(TBD)Switch position16(10h);17:(TBD)Switch position17(11h);18:(TBD)Switch position18(12h);19:(TBD)Switch position19(13h);20:(TBD)Switch position20(14h);21:(TBD)Switch position21(15h);22:(TBD)Switch position22(16h);23:(TBD)Switch position23(17h);24:(TBD)Switch position24(18h);25:(TBD)Switch position25(19h);26:(TBD)Switch position26(1Ah);27:(TBD)Switch position27(1Bh);28:(TBD)Switch position28(1Ch);29:(TBD)Switch position29(1Dh);30:(TBD)Switch position30(1Eh);31:(TBD)Switch position31(1Fh);32:(TBD)Switch position32(20h);33:(TBD)Switch position33(21h);34:(TBD)Switch position34(22h);35:(TBD)Switch position35(23h);36:(TBD)Switch position36(24h);37:(TBD)Switch position37(25h);38:(TBD)Switch position38(26h);39:(TBD)Switch position39(27h);40:(TBD)Switch position40(28h);41:(TBD)Switch position41(29h);42:(TBD)Switch position42(2Ah);43:(TBD)Switch position43(2Bh);44:(TBD)Switch position44(2Ch);45:(TBD)Switch position45(2Dh);46:(TBD)Switch position46(2Eh);47:(TBD)Switch position47(2Fh);48:(TBD)Switch position48(30h);49:(TBD)Switch position49(31h);50:(TBD)Switch position50(32h);51:(TBD)Switch position51(33h);52:(TBD)Switch position52(34h);53:(TBD)Switch position53(35h);54:(TBD)Switch position54(36h);55:(TBD)Switch position55(37h);56:(TBD)Switch position56(38h);57:(TBD)Switch position57(39h);58:(TBD)Switch position58(3Ah);59:(TBD)Switch position59(3Bh);60:(TBD)Switch position60(3Ch);61:(TBD)Switch position61(3Dh);62:(TBD)Switch position62(3Eh);63:(TBD)Switch position63(3Fh);64:(TBD)Switch position64(40h);65:(TBD)Switch position65(41h);66:(TBD)Switch position66(42h);67:(TBD)Switch position67(43h);68:(TBD)Switch position68(44h);69:(TBD)Switch position69(45h);70:(TBD)Switch position70(46h);71:(TBD)Switch position71(47h);72:(TBD)Switch position72(48h);73:(TBD)Switch position73(49h);74:(TBD)Switch position74(4Ah);75:(TBD)Switch position75(4Bh);76:(TBD)Switch position76(4Ch);77:(TBD)Switch position77(4Dh);78:(TBD)Switch position78(4Eh);79:(TBD)Switch position79(4Fh);80:(TBD)Switch position80(50h);81:(TBD)Switch position81(51h);82:(TBD)Switch position82(52h);83:(TBD)Switch position83(53h);84:(TBD)Switch position84(54h);85:(TBD)Switch position85(55h);86:(TBD)Switch position86(56h);87:(TBD)Switch position87(57h);88:(TBD)Switch position88(58h);89:(TBD)Switch position89(59h);90:(TBD)Switch position90(5Ah);91:(TBD)Switch position91(5Bh);92:(TBD)Switch position92(5Ch);93:(TBD)Switch position93(5Dh);94:(TBD)Switch position94(5Eh);95:(TBD)Switch position95(5Fh);96:(TBD)Switch position96(60h);97:(TBD)Switch position97(61h);98:(TBD)Switch position98(62h);99:(TBD)Switch position99(63h);100:(TBD)Switch position100(64h);101:(TBD)Switch position101(65h);102:(TBD)Switch position102(66h);103:(TBD)Switch position103(67h);104:(TBD)Switch position104(68h);105:(TBD)Switch position105(69h);106:(TBD)Switch position106(6Ah);107:(TBD)Switch position107(6Bh);108:(TBD)Switch position108(6Ch);109:(TBD)Switch position109(6Dh);110:(TBD)Switch position110(6Eh);111:(TBD)Switch position111(6Fh);112:(TBD)Switch position112(70h);113:(TBD)Switch position113(71h);114:(TBD)Switch position114(72h);115:(TBD)Switch position115(73h);116:(TBD)Switch position116(74h);117:(TBD)Switch position117(75h);118:(TBD)Switch position118(76h);119:(TBD)Switch position119(77h);120:(TBD)Switch position120(78h);121:(TBD)Switch position121(79h);122:(TBD)Switch position122(7Ah);123:(TBD)Switch position123(7Bh);124:(TBD)Switch position124(7Ch);125:(TBD)Switch position125(7Dh);126:(TBD)Switch position126(7Eh);127:(TBD)Switch position127(7Fh);128:(TBD)Switch position128(80h);129:(TBD)Switch position129(81h);130:(TBD)Switch position130(82h);131:(TBD)Switch position131(83h);132:(TBD)Switch position132(84h);133:(TBD)Switch position133(85h);134:(TBD)Switch position134(86h);135:(TBD)Switch position135(87h);136:(TBD)Switch position136(88h);137:(TBD)Switch position137(89h);138:(TBD)Switch position138(8Ah);139:(TBD)Switch position139(8Bh);140:(TBD)Switch position140(8Ch);141:(TBD)Switch position141(8Dh);142:(TBD)Switch position142(8Eh);143:(TBD)Switch position143(8Fh);144:(TBD)Switch position144(90h);145:(TBD)Switch position145(91h);146:(TBD)Switch position146(92h);147:(TBD)Switch position147(93h);148:(TBD)Switch position148(94h);149:(TBD)Switch position149(95h);150:(TBD)Switch position150(96h);151:(TBD)Switch position151(97h);152:(TBD)Switch position152(98h);153:(TBD)Switch position153(99h);154:(TBD)Switch position154(9Ah);155:(TBD)Switch position155(9Bh);156:(TBD)Switch position156(9Ch);157:(TBD)Switch position157(9Dh);158:(TBD)Switch position158(9Eh);159:(TBD)Switch position159(9Fh);160:(TBD)Switch position160(A0h);161:(TBD)Switch position161(A1h);162:(TBD)Switch position162(A2h);163:(TBD)Switch position163(A3h);164:(TBD)Switch position164(A4h);165:(TBD)Switch position165(A5h);166:(TBD)Switch position166(A6h);167:(TBD)Switch position167(A7h);168:(TBD)Switch position168(A8h);169:(TBD)Switch position169(A9h);170:(TBD)Switch position170(AAh);171:(TBD)Switch position171(ABh);172:(TBD)Switch position172(ACh);173:(TBD)Switch position173(ADh);174:(TBD)Switch position174(AEh);175:(TBD)Switch position175(AFh);176:(TBD)Switch position176(B0h);177:(TBD)Switch position177(B1h);178:(TBD)Switch position178(B2h);179:(TBD)Switch position179(B3h);180:(TBD)Switch position180(B4h);181:(TBD)Switch position181(B5h);182:(TBD)Switch position182(B6h);183:(TBD)Switch position183(B7h);184:(TBD)Switch position184(B8h);185:(TBD)Switch position185(B9h);186:(TBD)Switch position186(BAh);187:(TBD)Switch position187(BBh);188:(TBD)Switch position188(BCh);189:(TBD)Switch position189(BDh);190:(TBD)Switch position190(BEh);191:(TBD)Switch position191(BFh);192:(TBD)Switch position192(C0h);193:(TBD)Switch position193(C1h);194:(TBD)Switch position194(C2h);195:(TBD)Switch position195(C3h);196:(TBD)Switch position196(C4h);197:(TBD)Switch position197(C5h);198:(TBD)Switch position198(C6h);199:(TBD)Switch position199(C7h);200:(TBD)Switch position200(C8h);201:(TBD)Switch position201(C9h);202:(TBD)Switch position202(CAh);203:(TBD)Switch position203(CBh);204:(TBD)Switch position204(CCh);205:(TBD)Switch position205(CDh);206:(TBD)Switch position206(CEh);207:(TBD)Switch position207(CFh);208:(TBD)Switch position208(D0h);209:(TBD)Switch position209(D1h);210:(TBD)Switch position210(D2h);211:(TBD)Switch position211(D3h);212:(TBD)Switch position212(D4h);213:(TBD)Switch position213(D5h);214:(TBD)Switch position214(D6h);215:(TBD)Switch position215(D7h);216:(TBD)Switch position216(D8h);217:(TBD)Switch position217(D9h);218:(TBD)Switch position218(DAh);219:(TBD)Switch position219(DBh);220:(TBD)Switch position220(DCh);221:(TBD)Switch position221(DDh);222:(TBD)Switch position222(DEh);223:(TBD)Switch position223(DFh);224:(TBD)Switch position224(E0h);225:(TBD)Switch position225(E1h);226:(TBD)Switch position226(E2h);227:(TBD)Switch position227(E3h);228:(TBD)Switch position228(E4h);229:(TBD)Switch position229(E5h);230:(TBD)Switch position230(E6h);231:(TBD)Switch position231(E7h);232:(TBD)Switch position232(E8h);233:(TBD)Switch position233(E9h);234:(TBD)Switch position234(EAh);235:(TBD)Switch position235(EBh);236:(TBD)Switch position236(ECh);237:(TBD)Switch position237(EDh);238:(TBD)Switch position238(EEh);239:(TBD)Switch position239(EFh);240:(TBD)Switch position240(F0h);241:(TBD)Switch position241(F1h);242:(TBD)Switch position242(F2h);243:(TBD)Switch position243(F3h);244:(TBD)Switch position244(F4h);245:(TBD)Switch position245(F5h);246:(TBD)Switch position246(F6h);247:(TBD)Switch position247(F7h);248:(TBD)Switch position248(F8h);249:(TBD)Switch position249(F9h);250:(TBD)Switch position250(FAh);251:(TBD)Switch position251(FBh);252:(TBD)Switch position252(FCh);253:(TBD)Switch position253(FDh);254:(TBD)Switch position254(FEh);255:(TBD)Switch position255(FFh)
+,700,24,27,1,0,0,,220503,620503,ff,CAN_PT_SET_STATE.PT characteristic,0:Mode 1;1:Mode 2;2:Mode 3;3:Mode 4;4:Mode 5;5:Mode 6;6:Mode 7;7:Mode 8;8:Mode 9;9:Mode 10;10:Mode 11;11:Mode 12;12:Mode 13;13:Mode 14;14:Not Used;15:Not Used(0Fh)
+,700,28,31,1,0,0,,220503,620503,ff,CAN_PT_SET_STATE.STRG_characteristic,0:Mode 1;1:Mode 2;2:Mode 3;3:Mode 4;4:Mode 5;5:Mode 6;6:Mode 7;7:Mode 8;8:Mode 9;9:Mode 10;10:Mode 11;11:Mode 12;12:Mode 13;13:Mode 14;14:Not Used;15:Not Used(0Fh)
+,700,24,26,1,0,0,,220504,620504,ff,CAN_AWD_SET_STATE.4WD characteristic,0:Mode1;1:Mode2;2:Mode3;3:Mode4;4:Mode5;5:Mode6;6:Not Used;7:Not used
+,700,24,24,1,0,0,,220505,620505,ff,CAN_ASA_ACT_STATE.ASA characteristic,0:On;1:Off
+,700,25,25,1,0,0,,220505,620505,ff,CAN_ASA_ACT_STATE.ADA characteristic,0:On;1:Off
+,700,28,30,1,0,0,,220505,620505,ff,CAN_ASA_ACT_STATE.Characteristic of electric suspension,0:Mode1;1:Mode2;2:Mode3;3:Mode4;4:Mode5;5:Mode6;6:Not Used;7:Not used
+,700,24,24,1,0,0,,220506,620506,ff,dGi_Key_Link_status.Key interlock On/Off status,0:Activate;1:Desactivate
+,700,25,25,1,0,0,,220506,620506,ff,dGi_Key_Link_status.Login allowed state,0:Intialization in progress;1:Initialization completed
+,700,26,26,1,0,0,,220506,620506,ff,dGi_Key_Link_status.UP switch state,0:Not Pushed;1:Pushed
+,700,27,27,1,0,0,,220506,620506,ff,dGi_Key_Link_status.Down switch state,0:Not Pushed;1:Pushed
+,700,24,25,1,0,0,,220540,620540,ff,DCMC_Tire.FL Tire Effect,0:No Control;1:Low brake;2:High brake;3:Not used
+,700,26,27,1,0,0,,220540,620540,ff,DCMC_Tire.FR Tire Effect,0:No Control;1:Low brake;2:High brake;3:Not used
+,700,28,29,1,0,0,,220540,620540,ff,DCMC_Tire.RL Tire Effect,0:No Control;1:Low brake;2:High brake;3:Not used
+,700,30,31,1,0,0,,220540,620540,ff,DCMC_Tire.RR Tire Effect,0:No Control;1:Low brake;2:High brake;3:Not used
+,700,24,25,1,0,0,,220541,620541,ff,DCMC_Effect.Car Effect,0:No Display;1:No control;2:Low bounce control;3:High bounce control
+,700,28,29,1,0,0,,220541,620541,ff,DCMC_Effect.Turn Effect Right,0:No Display;1:Small angle (including straight);2:Middle angle;3:Large angle
+,700,30,31,1,0,0,,220541,620541,ff,DCMC_Effect.Turn Effect Left,0:No Display;1:Small angle (including straight);2:Middle angle;3:Large angle
+,700,25,25,1,0,0,,220542,620542,ff,DCMC_Operation.ADA operation,0:No Activate;1:Activate
+,700,26,26,1,0,0,,220542,620542,ff,DCMC_Operation.YLE operation,0:No Activate;1:Activate
+,700,27,27,1,0,0,,220542,620542,ff,DCMC_Operation.BSB operation,0:No Activate;1:Activate
+,700,24,24,1,0,0,,220543,620543,ff,DCMC_Operation2.SSA operation.SSA operation,0:No Activate;1:Activate
+,700,26,26,1,0,0,,220543,620543,ff,DCMC_Operation2.CBA accel operation,0:No Activate;1:Activate
+,700,27,27,1,0,0,,220543,620543,ff,DCMC_Operation2.CBA brake operation,0:No Activate;1:Activate
+,700,28,28,1,0,0,,220543,620543,ff,DCMC_Operation2.AVDC operation,0:No Activate;1:Activate
+,700,29,29,1,0,0,,220543,620543,ff,DCMC_Operation2.AUC operation,0:No Activate;1:Activate
+,700,24,31,1,0,0,,2205F0,6205F0,ff,DCMC active test execution status,0:DCMC not active;1:DCMC active
+,700,24,39,2,0,0,N·m,220600,620600,1ff,ADA2.Driver Request Torque,
+,700,24,39,0.5,0,1,N·m,220601,620601,1ff,ADA2.Slope Torque Estimation,
+,700,24,39,10,0,0,rpm,220602,620602,1ff,ADA2.Front Motor Rotating Speed,
+,700,24,39,10,0,0,rpm,220603,620603,1ff,ADA2.Rear Motor Rotating Speed,
+,700,24,39,2,0,0,N·m,220604,620604,ff,ADA2.Front Brake Wheel Torque,
+,700,24,39,2,0,0,N·m,220605,620605,ff,ADA2.Rear Brake Wheel Torque,
+,700,24,39,1,0,0,N·m,220606,620606,ff,ADA2.Brake Wheel Torque Estimation,
+,700,24,39,10,0,0,N·m,220607,620607,ff,ADA2.TargetBrakingForce,
+,700,24,26,1,0,0,,220608,620608,ff,ADA2_Status1.Torque Control Type from VDC,0:No torque request;1:Reserved 1;2:Reserved 2;3:Reserved 3;4:Reserved 4;5:ASR torque request;6:MSR torque request;7:Reserved 7
+,700,27,28,1,0,0,,220608,620608,ff,ADA2_Status1.Chassis Dynamometer Mode Status,0:No regulation (default);1:In regulation;2:Prohibited temporaly;3:Prohibited
+,700,29,29,1,0,0,,220608,620608,ff,ADA2_Status1.StopLamp Request,0:No request;1:Stop lamps ON request
+,700,30,30,1,0,0,,220608,620608,ff,ADA2_Status1.ADA2 WarningRequest,0:No Warning;1:Warning
+,700,31,31,1,0,0,,220608,620608,ff,ADA2_Status1.DECLMT Torque Output Request to ARB,0:No request;1:Request
+,700,24,27,1,0,0,,220609,620609,ff,ADA2_Status2.GearLeverPosition,0:Parking - P;1:Reverse - R;2:Neutral - N;3:Drive - D;4:Manual mode - M;5:L;6:Ds;7:Confirmed lever position (no switch signal);8:B (Brake);15:Not Not available (init or lever switched failure)
+,700,24,39,1,0,0,N·m,220610,620610,ff,ADA2.ASA Request Brake Torque,
+,700,24,24,1,0,0,,220611,620611,ff,ADA2_Status3.ADA2 VCM Fail Flag,0:No Failure;1:Failure
+,700,25,25,1,0,0,,220611,620611,ff,ADA2_Status3.ADA2 ONOFF SW Flag,0:e-Pedal OFF;1:e-Pedal ON
+,700,28,28,1,0,0,,220611,620611,ff,ADA2_Status3.ADA2 IDM Fail Flag,0:No failure;1:Failure
+,700,29,29,1,0,0,,220611,620611,ff,ADA2_Status3.Slope Estimation Permittion Flag,0:Not autorised;1:Autorised
+,700,24,39,2.5,0,1,N·m,220612,620612,ff,ADA2.Decel Limit Target Torque,
+,700,24,25,1,0,0,,220614,620614,ff,ADA2_Status4.Parking Status,0:Not used;1:Park not engaged;2:Park engaged;3:Unavailable
+,700,26,26,1,0,0,,220614,620614,ff,ADA2_Status4.ParkingBrake Malfunction,0:No parking brake malfunction;1:Parking brake malfunction
+,700,24,27,1,0,0,,220701,620701,ff,MEX_Status.MexModeState_v3,0:Unvailable;1:MEX MODE ECO;2:MEX MODE COMFORT;3:MEX MODE MYSENSE;4:MEX MODE SPORT;5:Reserved;6:MEX MODE ECOPLUS;7:MEX MODE SNOW;8:MEX MODE OFFROAD;9:MEX MODE ALLROADS;10:MEX MODE VITAMIN;11:MEX MODE CITY;12:MEX MODE RACE;13:MEX MODE NORMAL;14:MEX MODE 14;15:MEX MODE 15
+,700,28,31,1,0,0,,220701,620701,ff,MEX_Status.PowerTrainSettingRequest2,0:NO Request;1:Mode Standard;2:Mode Sport;3:Mode ECO;4:Mode SNOW;5:Mode 5;6:Mode 6;7:Mode 7;8:Mode 8;9:Mode 9;10:Mode 10;11:Mode 11;12:Mode 12;13:Mode 13;14:Mode 14;15:Reset Request
+,700,24,27,1,0,0,,220702,620702,ff,MEX_Status2.SteeringSettingRequest2_v2,0:No request;1:Mode EPS 1 Normal / Normal;2:Mode EPS 2 Normal / Confort;3:Mode EPS 3 Normal / Sport;4:Mode EPS 4;5:Mode EPS 5 Casual / Normal;6:Mode EPS 6 Casual / Confort;7:Mode EPS 7 Casual / Sport;8:Mode EPS 8;9:Mode EPS 9 Quick / Normal;10:Mode EPS 10 Quick / Confort;11:Mode EPS 9 Quick / Sport;12:Mode EPS 12;13:Mode EPS 13;14:According to DriveMode;15:Reset request
+,700,28,30,1,0,0,,220702,620702,ff,MEX_Status2.SuspensionSettingRequest2,0:No request;1:Mode VADA 1 Normal;2:Mode VADA 2 Confort;3:Mode VADA 3 Sport;4:Mode VADA 4;5:Mode VADA 5;6:Mode VADA 6 Race;7:Reset Request
+,700,24,27,1,0,0,,220703,620703,ff,MEX_Status3.VMCSettingRequest,0:No request;1:Mode1;2:Mode 2;3:Mode 3;4:Mode 4;5:Mode 5;6:Mode 6;7:Mode 7;8:Mode 8;9:Mode 9;10:Mode 10;11:Mode 11;12:Mode 12;13:Mode 13;14:Mode 14;15:Reset request
+,700,28,29,1,0,0,,220703,620703,ff,MEX_Status3.AirConditioningRequest,0:No request;1:Mode HVAC 1 Normal;2:Mode HVAC 2 ECO;3:Unvailable
+,700,24,27,1,0,0,,220704,620704,ff,MEX_Status4.VDCSettingRequest,0:No request;1:Mode1;2:Mode 2;3:Mode 3;4:Mode 4;5:Mode 5;6:Mode 6;7:Mode 7;8:Mode 8;9:Mode 9;10:Mode 10;11:Mode 11;12:Mode 12;13:Mode 13;14:Mode 14;15:Reset request
+,700,28,30,1,0,0,,220704,620704,ff,MEX_Status4.ADBSettingRequest,0:No request;1:Mode 1 Normal;2:Mode 2 Sport;3:Mode 3;4:Mode 4;5:Mode 5;6:Mode 6;7:Reset Request
+,700,24,26,1,0,0,,220705,620705,ff,MEX_Status5.RST_PedalMappingRequest,0:No request;1:Pedal mapping 1 requested;2:Pedal mapping 2 requested;3:Pedal mapping 3 requested;4:Pedal mapping 4 requested;5:Not Used;6:Not used;7:Unvailable
+,700,27,29,1,0,0,,220705,620705,ff,MEX_Status5.Global_SteeringAngleOrder,0:No control request;1:LCA control request;2:HFPB/FullAPK control request;3:not used;4:not  used;5:Not Used;6:Not used;7:Not USED
+,700,24,27,1,0,0,,220706,620706,ff,vCAN_MULTI_DRV.MODE_EPS_OUT,
+,700,28,31,1,0,0,,220706,620706,ff,vCAN_MULTI_DRV.MODE_ECM_OUT,
+,700,24,27,1,0,0,,220707,620707,ff,vCAN_MULTI_DRV2.MODE_AWD_OUT,
+,700,28,31,1,0,0,,220707,620707,ff,vCAN_MULTI_DRV2.MODE_AT_OUT,
+,700,24,27,1,0,0,,220708,620708,ff,vCAN_MULTI_DRV3.MODE_VDC_OUT,
+,700,28,30,1,0,0,,220708,620708,ff,vCAN_MULTI_DRV3.vFO_MULTI_DRV_MODE_ADB_OUT,
+,700,24,27,1,0,0,,220709,620709,ff,vCAN_MULTI_DRV4.MODE_ADAS_OUT,
+,700,28,30,1,0,0,,220709,620709,ff,vCAN_MULTI_DRV4.vFO_RST_MULTI_DRV_PEDAL_OUT,
+,700,24,26,1,0,0,,220710,620710,ff,vCAN_MULTI_DRV5.MODE_HVAC_OUT,
+,700,24,31,1,0,0,,220711,620711,ff,vVMC_SETTING_REQUEST_OUT,
+,700,24,31,1,0,0,,220712,620712,ff,vCDM_MULTI_DRV_MODE_AWD_OU,
+,700,24,31,1,0,0,,220713,620713,1ff,vVMC_MULTIDRIVEMODE_RAS_OUT,
+,700,24,39,1,0,0,,220714,620714,ff,vSB_WHLTRQFREEZE_COUNTER,
+,700,24,39,1,0,0,,220715,620715,ff,Counter_SteeringWheelAngleError,
+,700,24,39,1,0,0,,220716,620716,ff,Counter_Filt2_SteeringWheelAngleError,
+,700,24,39,1,0,0,,220716,620716,ff,Counter_Filt1_SteeringWheelAngleError,
+,700,24,39,1,0,0,,220717,620717,ff,Counter_Filt3_SteeringWheelAngleError,
+,700,24,39,1,0,0,,220718,620718,ff,Counter_SteeringWheelRotationSpeedError,
+,700,24,31,1,0,0,,220721,620721,ff,vLAST_DRIVE_MODE_STATE_IN,
+,700,24,31,1,0,0,,220722,620722,ff,vCAN_MEX_RST_MULTI_DRV_PDL_OUT,
+,700,24,31,1,0,0,,220723,620723,ff,vCAN_MEX_MULTI_DRV_BPFEEL_OUT,
+,700,24,31,1,0,0,,220724,620724,ff,vESA_DGI_DRV_MODE_SUSP_OUT,
+,700,24,31,1,0,0,,220726,620726,ff,vCAN_MEX_MULTI_AMB_EXHAUST_OUT,
+,700,24,31,1,0,0,,220727,620727,ff,vVADA_MEX_SUSP_SET_RQT_OUT,
+,700,24,26,1,0,0,,220800,620800,ff,AD2_Status1.Global_BrakeWheelTorqueOrder,0:No brake request;1:ACC/AD brake request;2:HFPB/FullAPK brake request
+,700,27,29,1,0,0,,220800,620800,ff,AD2_Status1.Global_SteeringAngleOrder_ASD,0:No control request;1:LCA control request;2:HFPB/FullAPK control request
+,700,30,30,1,0,0,,220800,620800,ff,AD2_Status1.NominalPathFailure,0:No Failure;1:Failure
+,700,24,39,1,0,0,N·m,220801,620801,ff,AD2.Global_BrakeWheelTorqueRequest,
+,700,24,47,0.01,0,2,°,220802,620802,ff,AD2.Global_SteeringAngleRequest_ASD,
+,700,24,31,0.008,0,2,,220803,620803,ff,AD2.LCA_SteeringGain_k1_ASD,
+,700,24,27,1,0,0,,220804,620804,ff,AD2_Status2.SubAD_ACC_Status,0:ACC OFF;1:ACC in take off;2:HFPB/FullAPK brake request;3:ACC waiting;4:ACC suspended;5:ACC in brake only mode;6:ACC regulation;7:ACC driver override;8:ACC in failure State;15:Unavailable
+,700,24,39,1,0,0,N·m,220805,620805,ff,AD2.SubAD_BrakeWheelTorqueRequest,
+,700,24,26,1,0,0,,220806,620806,ff,AD2_Status3.SubAD_BrakeWheelTorqueOrder,0:No brake request;1:ACC/AD brake request;2:HFPB/FullAPK brake request
+,700,27,27,1,0,0,,220806,620806,ff,AD2_Status3.SubAD_SteeringAngleOrder,0:No request;1:Request
+,700,24,31,0.008,0,2,,220807,620807,ff,AD2.SubAD_LCA_SteeringGain_k1,
+,700,24,47,0.01,0,2,°,220808,620808,ff,AD2.SubAD_SteeringAngleRequest,
+,700,24,26,1,0,0,,220809,620809,ff,AD2_Status4.ADmodeStatus,0:AD/RPK OFF;1:AD2 L2 regulation;2:AD1 L3 regulation;3:RPK regulation;4:AD/RPK OFF + TD or MRM in regulation;5:AD2 L2 regulation + TD or MRM in regulation;6:AD1 L3 regulation + TD or MRM in regulation;7:RPK regulation + TD or MRM in regulation
+,700,27,29,1,0,0,,220809,620809,ff,AD2_Status4.SubAD_ADmodeStatus,0:AD/RPK OFF;1:AD2 L2 regulation;2:AD1 L3 regulation;3:RPK regulation;4:AD/RPK OFF + TD or MRM in regulation;5:AD2 L2 regulation + TD or MRM in regulation;6:AD1 L3 regulation + TD or MRM in regulation;7:RPK regulation + TD or MRM in regulation
+,700,24,24,1,0,0,,22080A,62080A,ff,AD2_Status5.EPS_ControlledByLCA,0:Not Controlled;1:Controlled
+,700,25,25,1,0,0,,22080A,62080A,ff,AD2_Status5.LongitudinalControlStatus_VDC,0:Impossible to execute Longtudinal request;1:Longtudinal Braking Fully Operational
+,700,24,39,2,0,0,,22080B,62080B,ff,AD2.GlobalBrakeTorqueRequest,
+,700,24,25,1,0,0,,22080C,62080C,ff,AD2.GlobalBrakeTorqueOrder,0:no brake torque request;1:brake torque request;2:Not used;3:Unavailable
+,700,24,47,0.01,0,2,°,22080D,62080D,ff,AD2.VMC_SteeringAngleRequest_ASD,
+,700,24,31,0.008,0,2,,22080E,62080E,ff,AD2.VMC_SteeringGain_k1_ASD,
+,700,24,26,1,0,0,,22080F,62080F,ff,AD2.Global_ADmodeStatus,0:AD/RPK OFF;1:AD2 L2 regulation;2:AD1 L3 regulation;3:RPK regulation;4:AD/RPK OFF + TD or MRM in regulation;5:AD2 L2 regulation + TD or MRM in regulation;6:AD1 L3 regulation + TD or MRM in regulation;7:RPK regulation + TD or MRM in regulation
+,700,24,24,1,0,0,,220810,620810,ff,AD2_Status6.PathChangeRequest,0:No Request;1:Request
+,700,25,27,1,0,0,,220810,620810,ff,AD2_Status6.PathControl_Status,0:Nominal Path;1:MainAD Path Failure;2:SubAD Path Failure;3:MainAct Path Failure;7:Unavailable
+,700,28,30,1,0,0,,220810,620810,ff,AD2_Status6.PathControl_Status_RD2,0:Nominal Path;1:MainAD Path Failure;2:SubAD Path Failure;3:MainAct Path Failure;7:Unavailable
+,700,24,26,1,0,0,,220811,620811,ff,AD2_Status7.ACCBrakingPerformanceStatus,0:Unavailable;1:Not used;2:Impossible to execute request;5:ACC Braking Fully Operational
+,700,27,29,1,0,0,,220811,620811,ff,AD2_Status7.ACCBrakingPerformanceStatus_RD2,0:Unavailable;1:Not used;2:Impossible to execute request;5:ACC Braking Fully Operational
+,700,30,31,1,0,0,,220811,620811,ff,AD2_Status7.APA_BrakingPerformanceStatus,0:Unavailable;1:Impossible to execute request;2:Braking fully operational;3:Not Used
+,700,24,24,1,0,0,,220812,620812,ff,AD2_Status8.ESCMalfunction,0:No VDC (ESC) malfunction;1:VDC (ESC) malfunction
+,700,25,25,1,0,0,,220812,620812,ff,AD2_Status8.LongitudinalControlStatus,0:Impossible to execute Longtudinal request;1:Longtudinal Braking Fully Operational
+,700,26,27,1,0,0,,220812,620812,ff,AD2_Status8.VDC_StandStillStatus,0:Vehicle not hold;1:Vehicle hold;2:Vehicle hold not possible;3:Not used
+,700,24,31,1,0,0,,2208F0,6208F0,ff,AD2 active test 1,0:no AD2 Active test activated;1:AD2 Active test1 activated
+,700,24,31,1,0,0,,22A005,62A005,ff,CFG_GEARBOX_TYPE,0:MANUAL GEARBOX (00h);2:AUTOMATIC GEARBOX (02h)
+,700,24,31,1,0,0,,22A010,62A010,ff,CFG_TYPES_OF_RADIOS,0:dGi FUNCTION NOT AVAILABLE (00h);1:dGi FUNCTION AVAILABLE (01h)
+,700,24,31,1,0,0,,22A012,62A012,ff,CFG_DRIVING_MODE_CONTROL,0:NO MULTIPLE DRIVING MODE;1:WITH MULTIPUL DRIVING MODE (01h)
+,700,24,31,1,0,0,,22A030,62A030,ff,CFG_TYPE_OF_PARK_BRAKE,0:SSA ENABLE(00h);1:SSA DISABLE(01h)
+,700,24,31,1,0,0,,22A041,62A041,ff,CFG_WHEEL_SIZE_AND_MATERIAL,0:17 INCH WHEEL(00h);1:18 INCH WHEEL(01h);2:19 INCH WHEEL(02h);3:20 INCH WHEEL(03h)
+,700,24,31,1,0,0,,22A042,62A042,ff,CFG_TYPE_OF_TYRES,0:FIXED TO ZERO FOR RENAULT (00h)
+,700,24,31,1,0,0,,22A051,62A051,ff,CFG_REAR_SUSPENSION_TYPE,0:FIXED TO ZERO FOR RENAULT (00h)
+,700,24,31,1,0,0,,22A052,62A052,ff,CFG_SUSPENSION_CONTROL,0:NO SUSPENSION CONTROL(00h);1:WITH SUSPENSION CONTROL(01h)
+,700,24,31,1,0,0,,22A060,62A060,ff,CFG_CRUISE_CONTROL_SPEED_LIMITER,0:NO ICC FUNCTION(00h);1:INTELLIGENT CRUISE CONTROL(01h);2:ICC + ADJUSTABLE SPEED LIMITER(02h)
+,700,24,31,1,0,0,,22A061,62A061,ff,CFG_AUTONOMOUS_DRIVING,0:NO AUTONOMOUS DRIVING(00h);1:AD1 (01h)
+,700,24,31,1,0,0,,22A062,62A062,ff,CFG_LANE_KEEP,0:NO LANE KEEP ASSIST(00h);2:WITH LANE SUPPORT SYSTEM(02h)= enable
+,700,24,31,1,0,0,,22A063,62A063,ff,CFG_BLIND_SPOT_DETECTION,0:FIXED TO ZERO FOR RENAULT (00h)
+,700,24,31,1,0,0,,22A064,62A064,ff,CFG_PARKING_ASSIST_SYSTEM,0:NO PARKING ASSIST SYSTEM(00h);1:FR+RR SENSORS+APS(01h);2:FR+RR SENSORS + APS + FKP(02h);3:FR + RR SENSORS + IPA + PSM + FKP(03h);4:FR + RR SENSORS + FKP(04h)
+,700,24,31,1,0,0,,22A065,62A065,ff,CFG_DRIVER_ATTENTION_ALERT,0:WITHOUT DRIVER ATTENTION ALERT(00h);1:DRIVER ATTENTION ALERT(01h)
+,700,24,31,1,0,0,,22A066,62A066,ff,CFG_FRONT_COLLISION_WARNING,0:NO FORWARD COLLISION WARNING(00h);1:PREDICTIVE FRONT COLLISION WARNING(01h)
+,700,24,31,1,0,0,,22A067,62A067,ff,CFG_FORWARD_EMERGENCY_BRAKING,0:NO FORWARD EMERGENCY BRAKING(00h);1:WITH FORWARD EMERGENCY BRAKING (01h);2:FORWARD EMERGENCY BRAKING   (CITY + INTER URBAN) + PEDESTRIAN(02h);3:FORWARD EMERGENCY BRAKING + CYCLIST(03h);4:FORWARD EMERGENCY BRAKING + JUNCTION ASSIST  + HEAD ON(04h);5:FORWARD EMERGENCY BRAKING + JUNCTION ASSIST(05h)
+,700,24,31,1,0,0,,22A068,62A068,ff,CFG_EMERGENCY_ASSIST_FOR_PEDAL_MISAPPLICATION,0:NO EMERGENCY ASSIST FOR PEDAL MISAPPLICATION(00h);1:WITH EMERGENCY ASSIST FOR PEDAL MISAPPLICATION(01h)
+,700,24,31,1,0,0,,22A069,62A069,ff,CFG_TRAFIC_SIGN_RECOGNITION,0:NO TRAFFIC SIGN RECOGNITION(00h);1:WITH TRAFFIC SIGN RECOGNITION(01h);2:WITH TSR+OVER SPEED PREVENTION(02h)
+,700,24,31,1,0,0,,22A06A,62A06A,ff,CFG_AUTO_PARKING_REMOTE_CONTROL,0:DISABLE;1:ENABLE
+,700,24,31,1,0,0,,22A06B,62A06B,ff,CFG_FOUR_WHEELS_STEERING,0:2 WHEELS STEERING;1:4 WHEELS STEERING
+,700,24,151,1,0,0,,22F010,62F010,2ff,Fingerprint,
+,700,24,103,1,0,0,,22F011,62F011,2ff,IndexSrvData,
+,700,24,103,1,0,0,,22F012,62F012,2ff,OperationnalReference,
+,700,24,71,1,0,0,,22F054,62F054,2ff,MAC ARC,
+,700,24,47,1,0,0,km,22F0D0,62F0D0,ff,Mileage,
+,700,24,31,1,0,0,,22F0D1,62F0D1,ff,DTC_Occurence_Counter,
+,700,24,279,1,0,0,,22F180,62F180,2ff,BootVersion,
+,700,24,103,1,0,0,,22F187,62F187,2ff,vehicleManufacturerSparePartNumber,
+,700,24,103,1,0,0,,22F188,62F188,2ff,vehicleManufacturerECUSoftwareNumber,
+,700,24,55,1,0,0,,22F18A,62F18A,2ff,systemSupplierIdentifier,
+,700,24,183,1,0,0,,22F18C,62F18C,2ff,ECUSerialNumber,
+,700,24,159,1,0,0,,22F190,62F190,2ff,VIN,
+,700,24,103,1,0,0,,22F191,62F191,2ff,vehicleManufacturerECUHardwareNumber,
+,700,24,103,1,0,0,,22F194,62F194,2ff,systemSupplierECUSoftwareNumber,
+,700,24,55,1,0,0,,22F195,62F195,2ff,systemSupplierECUSoftwareVersionNumber,
+,700,24,31,1,0,0,,22F1A0,62F1A0,ff,diagnosticVersion,
+,700,24,103,1,0,0,,22F1A1,62F1A1,2ff,vehicleManufacturerSparePartNumber_N,
+,700,24,103,1,0,0,,22F1A2,62F1A2,2ff,ConfigurationDataReferenceAfterConfigurationProcess,
+,700,24,183,1,0,0,,22FD01,62FD01,4ff,Digest_HASH_LogicalBlock0,
+,700,24,183,1,0,0,,22FD02,62FD02,4ff,Digest_HASH_LogicalBlock1,
+,700,24,2071,1,0,0,,22FD03,62FD03,4ff,Digest_HASH_LogicalBlock2,
+,700,24,2071,1,0,0,,22FD04,62FD04,4ff,Digest_HASH_LogicalBlock3,

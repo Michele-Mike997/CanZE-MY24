@@ -1,0 +1,54 @@
+560c,VIN not programmed
+560b,Torque Sensor Not Calibrated
+5624,Very_soft_ramp_down
+c073,Primary CAN network failure
+563d,Missing or unreliable control requests for APA( AVM failure)
+562a,CAN METER communication fault
+5637,Missing frame UserPreference signal (IVI)
+563e,Invalid data from CDM
+5617,ADAS control request diagnosis
+5604,EPS_Torque Sensor internal failure
+5606,EPS_Motor failure
+5618,EPS_ECU_SAM
+5608,EPS_ECU
+d22d,SWADiagFailure
+5616,EPS Fault - Derating (H)EPS thermal protection Motor
+5615,EPS Fault - Derating (H)EPS thermal protection ECU
+d321,EPS Fault - ECU Not configured
+e154,DTCMux - CAN IVI Fault
+e165,DTCMux - CAN HFP Fault
+e14f,DIAGMux-BCM_A113
+e152,DIAGMux-ADAS_EPS
+e148,DIAGMux- VDC_A113
+e15b,DIAGMux- USM_A101
+e156,DIAGMux- STRG_A1
+e14e,DIAGMux- METER_UserSetPref_A2
+e157,DIAGMux- IVI_UserSetPref_A2
+e140,DIAGMux- ECM_A110
+e176,DAG MUX CDM_A101
+561d,CAN_WheelSp_ADAS
+561a,CAN VDC Communication fault
+5629,Lost communication with USM
+5603,CAN Steering Wheel Angle Fault (STRG) Calibration Fault)
+5634,CAN Steering Wheel Angle Fault (STRG) (Signal Fault)
+561c,CAN Steering Wheel Angle Fault (STRG)
+5639,CAN LKA/LDW Fault 2 (FrCamera)
+5627,CAN LKA/LDW Fault 1 (FrCamera)
+5638,CAN LCA Fault (Signal Fault 2)
+5636,CAN IVI communication fault
+561f,CAN IVI Fault 1
+5628,CAN IPA Fault
+5626,CAN HFP Fault
+5632,CAN G-sensor Fault1 (Signal Fault) - SWA Corrected
+5633,CAN G-sensor Fault 2 - Transversal Acceleration
+561e,CAN G-sensor Fault 1- Yaw Rate
+5635,CAN ECM Fault2
+5623,CAN ECM Fault1
+5620,CAN CDM Communication fault
+5630,CAN BUSS OFF fault for functional DTC
+c078,CAN BUSS OFF Fault - ADAS
+5621,CAN BCM Fault
+561b,CAN ABS/VDC Fault (Vehicle speed)
+5601,Battery Voltage Fault
+563a,ADAS failure
+e26b,DTCMux - CAN LKA/LDW fault (FrCamera)

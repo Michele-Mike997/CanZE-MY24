@@ -1,0 +1,107 @@
+a0b5,2ND_SIGNAL_GROUND
+e18e,AAM_Communication_Failure
+e150,ACU_Communication_Failure
+a0c7,AC_Clutch
+a0c8,AC_valve
+e152,ADAS_Communication_Failure
+e13d,ADB_Communication_Failure
+92a4,aIBS
+e141,AT_Communication Failure
+922d,Auto_Stop_Wiper
+923a,BATTERY_PART1
+923b,BATTERY_PART2
+923c,BATTERY_PART3
+923d,BATTERY_PART4
+923e,BATTERY_PART5
+e14f,BCM_Communication Failure
+e18b,BMS_Communication_failure
+d000,CAN_failure
+c073,CAN_failure_BUS_OFF
+e18c,CGW_Communication_Failure
+e112,EBA_Communication_Failure
+e140,ECM_Communication Failure
+e159,EPS_Communication Failure
+a0b4,FL_BAT_1
+a0b6,FL_BAT_2
+e16b,FrCamera_Communication_Failure
+a0f8,Front_Emblem_Failure
+e143,HEVC_Communication_Failure
+e153,HVAC_Communication Failure
+92a7,HV_light_charge_abuse
+921f,IGNITION
+a0de,IGN_RLY_ON_OFF_STUCK
+a0dd,IGN_RLY_ON_STUCK
+e154,IVI_Communication Failure
+a0bd,I_CURRENT_SENSOR
+9c01,I_HEIGHT_FRONT
+9c02,I_HEIGHT_REAR
+922f,I_LIGHT_REVERSE_SW
+a0be,I_TEMP_SENSOR
+a0f1,LDU_HEADLAMP_Failure_Left
+a0f0,LDU_HEADLAMP_Failure_Right
+a0f2,LDU_HEADLAMP_FAN_Failure_Left
+a0f3,LDU_HEADLAMP_FAN_Failure_Right
+a0a4,Left_LDU_Communication_Failure
+9c13,Levellizer_actuator_failure_left
+9c14,Levellizer_actuator_failure_right
+a0db,Levellizer_app_conf
+9c11,Levellizer_front_sensor
+9c10,Levellizer_MANUAL_SW
+9c12,Levellizer_rear_sensor
+9272,LIGHTS
+9200,LIN2_configuration_failure
+92a0,LI_HOOD_SW
+a0e2,LI_LED_Detection_1
+a0e3,LI_LED_Detection_2
+922e,LI_NEUTRAL_SW
+a0bf,LI_STARTER_SWITCH1
+92a2,LO_FAN_RELAY1
+9240,LO_FAN_RELAY2_PWM
+922b,LO_FR_WINDOW_WASHER_RLY
+922c,LO_LIDAR_WASHER_RLY
+922a,LO_RR_WINDOW_WASHER_RLY
+921c,LO_WASHER
+e166,MBL_Communication_Failure
+e14e,METER_ Communication_Failure
+920f,NETWORK_14V
+a0a3,O_ACTUATOR_5
+a0a1,O_ACTUATOR_ON
+a0d8,O_FBL_LH
+a0d9,O_FBL_RH
+a0b2,O_FR_WIPER
+92a3,O_FUEL_PUMP
+9c00,O_HEIGHT_SENSOR_SUPPLY
+9c07,O_LEVELIZER_DC_MOTOR
+a0d2,O_LIGHT_CLEARANCE_FR_RH_LH
+a0cb,O_LIGHT_DTRL_LH
+9231,O_LIGHT_DTRL_RH
+921a,O_LIGHT_FR_FOG_LAMPS_LH
+9256,O_LIGHT_FR_FOG_LAMPS_RH
+a0ce,O_LIGHT_HBEAM_LH
+a0cf,O_LIGHT_HBEAM_RH
+a0d0,O_LIGHT_LBEAM_LH
+a0d1,O_LIGHT_LBEAM_RH
+a0d5,O_LIGHT_LICENCE_PLATE
+a0d4,O_LIGHT_POSITION_REAR_LH_RH
+9230,O_STARTER
+92a5,PRIMARY_STORAGE_1
+92a6,PRIMARY_STORAGE_SOF_1
+a0f9,Rear_Emblem_Failure
+a0f5,Rear_fender_Failure_Left
+a0f4,Rear_fender_Failure_Right
+a0f6,Rear_trunk_failure_Left
+a0f7,Rear_trunk_failure_Right
+a0a2,Right_LDU_Communication_Failure
+a0fa,Side_Markers_Failure_Left
+a0fb,Side_Markers_Failure_Right
+a0d7,SIGNAL GND
+9299,SS_STARTER_RELAY
+a0a9,Starter_RLY_External Failure_OC
+a0a8,Starter_RLY_External Failure_undervoltage
+a0df,Starter_RLY_OFF
+a10d,Starter_RLY_ON
+e156,SWA_Communication_Failure
+929a,TRAILER_RELAY
+920e,USM_ECU_failure
+e176,VADA_CDM_Communication_Failure
+e148,VDC_Communication Failure

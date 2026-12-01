@@ -1,0 +1,31 @@
+,761,0,0,1,0,0,,1001,5001,ff,StartDiagnosticSession.Default,
+,761,0,0,1,0,0,,1003,5003,ff,StartDiagnosticSession.Extended,
+,761,25,25,1,0,0,,224A00,624A00,ff,VSP Configuration Parameters.Sound Function,0:Nissan;1:Renault
+,761,26,26,1,0,0,,224A00,624A00,ff,VSP Configuration Parameters.START Sound,0:Absent;1:Present
+,761,27,27,1,0,0,,224A00,624A00,ff,VSP Configuration Parameters.D_R_Identical_sound,0:absent;1:present
+,761,28,28,1,0,0,,224A00,624A00,ff,VSP Configuration Parameters.CHARGING sound,0:absent;1:present
+,761,29,29,1,0,0,,224A00,624A00,ff,VSP Configuration Parameters.Neutral_Sound,0:Absent;1:Present
+,761,30,30,1,0,0,,224A00,624A00,ff,VSP Configuration Parameters.REVERSE sound,0:absent;1:present
+,761,31,31,1,0,0,,224A00,624A00,ff,VSP Configuration Parameters.Activation by switch,0:absent;1:present
+,761,32,39,1,0,0,,224A00,624A00,ff,VSP Configuration Parameters.VS_Stop_Thershold,
+,761,40,47,1,0,0,,224A00,624A00,ff,VSP Configuration Parameters.VS_Start_Thershold,
+,761,48,55,1,0,0,,224A00,624A00,ff,VSP Configuration Parameters.VS_Hysteresis,
+,761,56,63,1,0,0,,224A00,624A00,ff,VSP Configuration Parameters.Frequency_Shift,
+,761,24,151,1,0,0,,22F010,62F010,4ff,programmingOperationFingerPrint,
+,761,24,103,1,0,0,,22F011,62F011,4ff,IndexSrvData,
+,761,24,103,1,0,0,,22F012,62F012,2ff,Operational Reference,
+,761,24,47,1,0,0,km,22F0D0,62F0D0,ff,DTC Mileage,
+,761,24,31,1,0,0,,22F0D1,62F0D1,ff,DTC Occurrence Counter,
+,761,24,279,1,0,0,,22F180,62F180,4ff,bootSoftwareIdentification,
+,761,24,103,1,0,0,,22F182,62F182,2ff,CalibrationNumber,
+,761,24,103,1,0,0,,22F187,62F187,2ff,vehicleManufacturerSparePartNumber,
+,761,24,103,1,0,0,,22F188,62F188,2ff,vehicleManufacturerECUSoftwareNumber,
+,761,24,47,1,0,0,,22F18A,62F18A,2ff,systemSupplierIdentifier,
+,761,24,183,1,0,0,,22F18C,62F18C,2ff,ECUSerialNumber,
+,761,24,159,1,0,0,,22F190,62F190,2ff,VIN,
+,761,24,103,1,0,0,,22F191,62F191,2ff,vehicleManufacturerECUHardwareNumber,
+,761,24,63,1,0,0,,22F194,62F194,2ff,systemSupplierECUSoftwareNumber,
+,761,24,79,1,0,0,,22F195,62F195,2ff,systemSupplierECUSoftwareVersionNumber,
+,761,24,31,1,0,0,,22F1A0,62F1A0,ff,diagnosticVersion,
+,761,24,103,1,0,0,,22F1A1,62F1A1,2ff,vehicleManufacturerSparePartNumber_N,
+,761,24,103,1,0,0,,22F1A2,62F1A2,2ff,ConfigurationDataReferenceAfterConfigurationProcess,

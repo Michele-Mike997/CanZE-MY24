@@ -1,0 +1,324 @@
+,732,0,0,1,0,0,,1001,5001,ff,StartDiagnosticSession.Default,
+,732,0,0,1,0,0,,1003,5003,ff,StartDiagnosticSession.Extended,
+,732,28,28,1,0,0,,220101,620101,ff,LIN_IN.MuteTCU,0:Otherwise;1:If Muted
+,732,24,31,0.2,0,1,V,220131,620131,ff,SupplyVoltage,
+,732,24,39,0.1,0,1,°C,220138,620138,ff,Internal_Temperature,
+,732,24,31,0.2,0,1,V,220200,620200,ff,VAL_BAT,
+,732,26,26,1,0,0,,220300,620300,ff,BTN_SWRC.6,0:Not pressed;1:Pressed
+,732,27,27,1,0,0,,220300,620300,ff,BTN_SWRC.5,0:Not pressed;1:Pressed
+,732,28,28,1,0,0,,220300,620300,ff,BTN_SWRC.4,0:Not pressed;1:Pressed
+,732,29,29,1,0,0,,220300,620300,ff,BTN_SWRC.3,0:Not pressed;1:Pressed
+,732,30,30,1,0,0,,220300,620300,ff,BTN_SWRC.2,0:Not pressed;1:Pressed
+,732,31,31,1,0,0,,220300,620300,ff,BTN_SWRC.1,0:Not pressed;1:Pressed
+,732,24,24,1,0,0,,220301,620301,ff,BTN_SWRR.UpToDown,0:Not pressed;1:Rotary switch increase
+,732,25,25,1,0,0,,220301,620301,ff,BTN_SWRR.DownToUp,0:Not pressed;1:Rotary switch decrease
+,732,26,26,1,0,0,,220302,620302,ff,BTN_OSW.PTT,0:Not pressed;1:Pressed
+,732,27,27,1,0,0,,220302,620302,ff,BTN_OSW.Phone,0:Not pressed;1:Pressed
+,732,29,29,1,0,0,,220304,620304,ff,BTN_RAD.rotary1Anticlockwise,0:Not Turned;1:Turned
+,732,30,30,1,0,0,,220304,620304,ff,BTN_RAD.rotary1Clockwise,0:Not Turned;1:Turned
+,732,31,31,1,0,0,,220304,620304,ff,BTN_RAD.rotary1OnOff,0:Not pressed;1:Pressed
+,732,32,32,1,0,0,,220304,620304,ff,BTN_RAD.anticlockwise_rotary 2,0:Not turned;1:turned
+,732,33,33,1,0,0,,220304,620304,ff,BTN_RAD.clockwise_rotary 2,0:Not turned;1:turned
+,732,34,34,1,0,0,,220304,620304,ff,BTN_RAD.rotary 2_rotary,0:Not pressed;1:Pressed
+,732,38,38,1,0,0,,220304,620304,ff,BTN_RAD.RADIO/MEDIA button,0:Not pressed;1:Pressed
+,732,39,39,1,0,0,,220304,620304,ff,BTN_RAD.TEL button,0:Not pressed;1:Pressed
+,732,40,40,1,0,0,,220304,620304,ff,BTN_RAD.BACKbutton,0:Not pressed;1:Pressed
+,732,41,41,1,0,0,,220304,620304,ff,BTN_RAD.SETUP/TEXT button,0:Not pressed;1:Pressed
+,732,42,42,1,0,0,,220304,620304,ff,BTN_RAD.button6,0:Not pressed;1:Pressed
+,732,43,43,1,0,0,,220304,620304,ff,BTN_RAD.button5,0:Not pressed;1:Pressed
+,732,44,44,1,0,0,,220304,620304,ff,BTN_RAD.button4,0:Not pressed;1:Pressed
+,732,45,45,1,0,0,,220304,620304,ff,BTN_RAD.button3,0:Not pressed;1:Pressed
+,732,46,46,1,0,0,,220304,620304,ff,BTN_RAD.button2,0:Not pressed;1:Pressed
+,732,47,47,1,0,0,,220304,620304,ff,BTN_RAD.button1,0:Not pressed;1:Pressed
+,732,24,55,1,0,0,,221000,621000,ff,VID,
+,732,24,47,1,0,0,,221003,621003,ff,BT_HW_identifier,
+,732,24,47,1,0,0,,221004,621004,ff,BT_SW_identifier,
+,732,31,31,1,0,0,,221005,621005,ff,Radio_State,0:Off user;1:On user
+,732,24,71,1,0,0,,221006,621006,4ff,BT_ECU_address,
+,732,24,39,1,0,0,,221100,621100,ff,History.NumberOfReprogramming,
+,732,24,31,1,0,0,,221102,621102,ff,HistoricZone0.Year,
+,732,32,39,1,0,0,,221102,621102,ff,HistoricZone0.Month,
+,732,40,47,1,0,0,,221102,621102,ff,HistoricZone0.Day,
+,732,48,55,1,0,0,,221102,621102,ff,HistoricZone0.Hour,
+,732,56,63,1,0,0,,221102,621102,ff,HistoricZone0.Minute,
+,732,64,71,1,0,0,,221102,621102,ff,HistoricZone0.Second,
+,732,72,79,1,0,0,,221102,621102,ff,HistoricZone0.Status,0:Reprogramming succeed;1:Reprogramming failed;255:No log recorded
+,732,80,95,1,0,0,,221102,621102,ff,HistoricZone0.Index,
+,732,96,111,1,0,0,,221102,621102,ff,HistoricZone0.SoftwareNumber,
+,732,112,127,1,0,0,,221102,621102,ff,HistoricZone0.Software Index Number,
+,732,128,143,1,0,0,,221102,621102,ff,HistoricZone0.BootNumber,
+,732,144,159,1,0,0,,221102,621102,ff,HistoricZone0.Boot Index Number,
+,732,24,31,1,0,0,,221103,621103,ff,HistoricZone1.Year,
+,732,32,39,1,0,0,,221103,621103,ff,HistoricZone1.Month,
+,732,40,47,1,0,0,,221103,621103,ff,HistoricZone1.Day,
+,732,48,55,1,0,0,,221103,621103,ff,HistoricZone1.Hour,
+,732,56,63,1,0,0,,221103,621103,ff,HistoricZone1.Minute,
+,732,64,71,1,0,0,,221103,621103,ff,HistoricZone1.Second,
+,732,72,79,1,0,0,,221103,621103,ff,HistoricZone1.Status,0:Reprogramming succeed;1:Reprogramming failed;255:No log recorded
+,732,80,95,1,0,0,,221103,621103,ff,HistoricZone1.Index,
+,732,96,111,1,0,0,,221103,621103,ff,HistoricZone1.SoftwareNumber,
+,732,112,127,1,0,0,,221103,621103,ff,HistoricZone1.Software Index Number,
+,732,128,143,1,0,0,,221103,621103,ff,HistoricZone1.BootNumber,
+,732,144,159,1,0,0,,221103,621103,ff,HistoricZone1.BootIndexNumber,
+,732,24,31,1,0,0,,221110,621110,ff,HistoricZoneX0.Year,
+,732,32,39,1,0,0,,221110,621110,ff,HistoricZoneX0.Month,
+,732,40,47,1,0,0,,221110,621110,ff,HistoricZoneX0.Day,
+,732,48,55,1,0,0,,221110,621110,ff,HistoricZoneX0.Hour,
+,732,56,63,1,0,0,,221110,621110,ff,HistoricZoneX0.Minute,
+,732,64,71,1,0,0,,221110,621110,ff,HistoricZoneX0.Second,
+,732,72,79,1,0,0,,221110,621110,ff,HistoricZoneX0.Status,0:Reprogramming succeed;1:Reprogramming failed;255:No log recorded
+,732,80,95,1,0,0,,221110,621110,ff,HistoricZoneX0.Index,
+,732,96,111,1,0,0,,221110,621110,ff,HistoricZoneX0.SoftwareNumber,
+,732,112,127,1,0,0,,221110,621110,ff,HistoricZoneX0.Software IndexNumber,
+,732,128,143,1,0,0,,221110,621110,ff,HistoricZoneX0.BootNumber,
+,732,144,159,1,0,0,,221110,621110,ff,HistoricZoneX0.BootIndexNumber,
+,732,24,31,1,0,0,,221111,621111,ff,HistoricZoneX1.Year,
+,732,32,39,1,0,0,,221111,621111,ff,HistoricZoneX1.Month,
+,732,40,47,1,0,0,,221111,621111,ff,HistoricZoneX1.Day,
+,732,48,55,1,0,0,,221111,621111,ff,HistoricZoneX1.Hour,
+,732,56,63,1,0,0,,221111,621111,ff,HistoricZoneX1.Minute,
+,732,64,71,1,0,0,,221111,621111,ff,HistoricZoneX1.Second,
+,732,72,79,1,0,0,,221111,621111,ff,HistoricZoneX1.Status,0:Reprogramming succeed;1:Reprogramming failed;255:No log recorded
+,732,80,95,1,0,0,,221111,621111,ff,HistoricZoneX1.Index,
+,732,96,111,1,0,0,,221111,621111,ff,HistoricZoneX1.SoftwareNumber,
+,732,112,127,1,0,0,,221111,621111,ff,HistoricZoneX1.SoftwareIndexNumber,
+,732,128,143,1,0,0,,221111,621111,ff,HistoricZoneX1.BootNumber,
+,732,144,159,1,0,0,,221111,621111,ff,HistoricZoneX1.Boot Index Number,
+,732,24,31,1,0,0,,221112,621112,ff,HistoricZoneX2.Year,
+,732,32,39,1,0,0,,221112,621112,ff,HistoricZoneX2.Month,
+,732,40,47,1,0,0,,221112,621112,ff,HistoricZoneX2.Day,
+,732,48,55,1,0,0,,221112,621112,ff,HistoricZoneX2.Hour,
+,732,56,63,1,0,0,,221112,621112,ff,HistoricZoneX2.Minute,
+,732,64,71,1,0,0,,221112,621112,ff,HistoricZoneX2.Second,
+,732,72,79,1,0,0,,221112,621112,ff,HistoricZoneX2.Status,0:Reprogramming succeed;1:Reprogramming failed;255:No log recorded
+,732,80,95,1,0,0,,221112,621112,ff,HistoricZoneX2.Index,
+,732,96,111,1,0,0,,221112,621112,ff,HistoricZoneX2.SoftwareNumber,
+,732,112,127,1,0,0,,221112,621112,ff,HistoricZoneX2.SoftwareIndexNumber,
+,732,128,143,1,0,0,,221112,621112,ff,HistoricZoneX2.BootNumber,
+,732,144,159,1,0,0,,221112,621112,ff,HistoricZoneX2.BootIndexNumber,
+,732,24,31,1,0,0,,221113,621113,ff,HistoricZoneX3.Year,
+,732,32,39,1,0,0,,221113,621113,ff,HistoricZoneX3.Month,
+,732,40,47,1,0,0,,221113,621113,ff,HistoricZoneX3.Day,
+,732,48,55,1,0,0,,221113,621113,ff,HistoricZoneX3.Hour,
+,732,56,63,1,0,0,,221113,621113,ff,HistoricZoneX3.Minute,
+,732,64,71,1,0,0,,221113,621113,ff,HistoricZoneX3.Second,
+,732,72,79,1,0,0,,221113,621113,ff,HistoricZoneX3.Status,0:Reprogramming succeed;1:Reprogramming failed;255:No log recorded
+,732,80,95,1,0,0,,221113,621113,ff,HistoricZoneX3.Index,
+,732,96,111,1,0,0,,221113,621113,ff,HistoricZoneX3.SoftwareNumber,
+,732,112,127,1,0,0,,221113,621113,ff,HistoricZoneX3.SoftwareIndexNumber,
+,732,128,143,1,0,0,,221113,621113,ff,HistoricZoneX3.BootNumber,
+,732,144,159,1,0,0,,221113,621113,ff,HistoricZoneX3.BootIndexNumber,
+,732,24,31,1,0,0,,221114,621114,ff,HistoricZoneX4.Year,
+,732,32,39,1,0,0,,221114,621114,ff,HistoricZoneX4.Month,
+,732,40,47,1,0,0,,221114,621114,ff,HistoricZoneX4.Day,
+,732,48,55,1,0,0,,221114,621114,ff,HistoricZoneX4.Hour,
+,732,56,63,1,0,0,,221114,621114,ff,HistoricZoneX4.Minute,
+,732,64,71,1,0,0,,221114,621114,ff,HistoricZoneX4.Second,
+,732,72,79,1,0,0,,221114,621114,ff,HistoricZoneX4.Status,0:Reprogramming succeed;1:Reprogramming failed;255:No log recorded
+,732,80,95,1,0,0,,221114,621114,ff,HistoricZoneX4.Index,
+,732,96,111,1,0,0,,221114,621114,ff,HistoricZoneX4.SoftwareNumber,
+,732,112,127,1,0,0,,221114,621114,ff,HistoricZoneX4.SoftwareIndexNumber,
+,732,128,143,1,0,0,,221114,621114,ff,HistoricZoneX4.BootNumber,
+,732,144,159,1,0,0,,221114,621114,ff,HistoricZoneX4.BootIndexNumber,
+,732,24,31,1,0,0,,221115,621115,ff,HistoricZoneX5.Year,
+,732,32,39,1,0,0,,221115,621115,ff,HistoricZoneX5.Month,
+,732,40,47,1,0,0,,221115,621115,ff,HistoricZoneX5.Day,
+,732,48,55,1,0,0,,221115,621115,ff,HistoricZoneX5.Hour,
+,732,56,63,1,0,0,,221115,621115,ff,HistoricZoneX5.Minute,
+,732,64,71,1,0,0,,221115,621115,ff,HistoricZoneX5.Second,
+,732,72,79,1,0,0,,221115,621115,ff,HistoricZoneX5.Status,0:Reprogramming succeed;1:Reprogramming failed;255:No log recorded
+,732,80,95,1,0,0,,221115,621115,ff,HistoricZoneX5.Index,
+,732,96,111,1,0,0,,221115,621115,ff,HistoricZoneX5.SoftwareNumber,
+,732,112,127,1,0,0,,221115,621115,ff,HistoricZoneX5.Software Index Number,
+,732,128,143,1,0,0,,221115,621115,ff,HistoricZoneX5.BootNumber,
+,732,144,159,1,0,0,,221115,621115,ff,HistoricZoneX5.Boot Index Number,
+,732,24,31,1,0,0,,221116,621116,ff,HistoricZoneX6.Year,
+,732,32,39,1,0,0,,221116,621116,ff,HistoricZoneX6.Month,
+,732,40,47,1,0,0,,221116,621116,ff,HistoricZoneX6.Day,
+,732,48,55,1,0,0,,221116,621116,ff,HistoricZoneX6.Hour,
+,732,56,63,1,0,0,,221116,621116,ff,HistoricZoneX6.Minute,
+,732,64,71,1,0,0,,221116,621116,ff,HistoricZoneX6.Second,
+,732,72,79,1,0,0,,221116,621116,ff,HistoricZoneX6.Status,0:Reprogramming succeed;1:Reprogramming failed;255:No log recorded
+,732,80,95,1,0,0,,221116,621116,ff,HistoricZoneX6.Index,
+,732,96,111,1,0,0,,221116,621116,ff,HistoricZoneX6.SoftwareNumber,
+,732,112,127,1,0,0,,221116,621116,ff,HistoricZoneX6.SoftwareIndexNumber,
+,732,128,143,1,0,0,,221116,621116,ff,HistoricZoneX6.BootNumber,
+,732,144,159,1,0,0,,221116,621116,ff,HistoricZoneX6.Boot IndextNumber,
+,732,24,31,1,0,0,,221117,621117,ff,HistoricZoneX7.Year,
+,732,32,39,1,0,0,,221117,621117,ff,HistoricZoneX7.Month,
+,732,40,47,1,0,0,,221117,621117,ff,HistoricZoneX7.Day,
+,732,48,55,1,0,0,,221117,621117,ff,HistoricZoneX7.Hour,
+,732,56,63,1,0,0,,221117,621117,ff,HistoricZoneX7.Minute,
+,732,64,71,1,0,0,,221117,621117,ff,HistoricZoneX7.Second,
+,732,72,79,1,0,0,,221117,621117,ff,HistoricZoneX7.Status,0:Reprogramming succeed;1:Reprogramming failed;255:No log recorded
+,732,80,95,1,0,0,,221117,621117,ff,HistoricZoneX7.Index,
+,732,96,111,1,0,0,,221117,621117,ff,HistoricZoneX7.SoftwareNumber,
+,732,112,127,1,0,0,,221117,621117,ff,HistoricZoneX7.SoftwareIndexNumber,
+,732,128,143,1,0,0,,221117,621117,ff,HistoricZoneX7.BootNumber,
+,732,144,159,1,0,0,,221117,621117,ff,HistoricZoneX7.BootIndexNumber,
+,732,24,31,1,0,0,,221118,621118,ff,HistoricZoneX8.Year,
+,732,32,39,1,0,0,,221118,621118,ff,HistoricZoneX8.Month,
+,732,40,47,1,0,0,,221118,621118,ff,HistoricZoneX8.Day,
+,732,48,55,1,0,0,,221118,621118,ff,HistoricZoneX8.Hour,
+,732,56,63,1,0,0,,221118,621118,ff,HistoricZoneX8.Minute,
+,732,64,71,1,0,0,,221118,621118,ff,HistoricZoneX8.Second,
+,732,72,79,1,0,0,,221118,621118,ff,HistoricZoneX8.Status,0:Reprogramming succeed;1:Reprogramming failed;255:No log recorded
+,732,80,95,1,0,0,,221118,621118,ff,HistoricZoneX8.Index,
+,732,96,111,1,0,0,,221118,621118,ff,HistoricZoneX8.SoftwareIndexNumber,
+,732,112,127,1,0,0,,221118,621118,ff,HistoricZoneX8.SoftwareNumber,
+,732,128,143,1,0,0,,221118,621118,ff,HistoricZoneX8.BootNumber,
+,732,144,159,1,0,0,,221118,621118,ff,HistoricZoneX8.BootIndexNumber,
+,732,24,31,1,0,0,,221119,621119,ff,HistoricZoneX9.Year,
+,732,32,39,1,0,0,,221119,621119,ff,HistoricZoneX9.Month,
+,732,40,47,1,0,0,,221119,621119,ff,HistoricZoneX9.Day,
+,732,48,55,1,0,0,,221119,621119,ff,HistoricZoneX9.Hour,
+,732,56,63,1,0,0,,221119,621119,ff,HistoricZoneX9.Minute,
+,732,64,71,1,0,0,,221119,621119,ff,HistoricZoneX9.Second,
+,732,72,79,1,0,0,,221119,621119,ff,HistoricZoneX9.Status,0:Reprogramming succeed;1:Reprogramming failed;255:No log recorded
+,732,80,95,1,0,0,,221119,621119,ff,HistoricZoneX9.Index,
+,732,96,111,1,0,0,,221119,621119,ff,HistoricZoneX9.SoftwareNumber,
+,732,112,127,1,0,0,,221119,621119,ff,HistoricZoneX9.Software Index Number,
+,732,128,143,1,0,0,,221119,621119,ff,HistoricZoneX9.BootNumber,
+,732,144,159,1,0,0,,221119,621119,ff,HistoricZoneX9.BootIndexNumber,
+,732,24,31,1,0,0,,222001,622001,ff,MMILanguage,0:French;1:UK English;2:German;3:Spanish (Castillan);4:Italian;5:Portuguese (for Portugal);6:Dutch;7:Turkish;8:Russian;9:Polish;10:Korean;11:Chinese (mandarin);12:Portuguese ( for Brazil);13:Czech;14:Danish;15:Swedish;16:English (US);17:Japanese;18:Arabic;19:Croatian;20:Romanian;21:Slovenian;22:Hebrew;23:Spanish (america latina);24:Chinese (Cantonese);25:Greek;26:Bulgarian;27:Estonian;28:Finnish;29:Hungarian;30:Latvian;31:Lithuanian;32:Slovak;33:English (Australian);34:Albanese;35:Hindi;36:Indonesian(Bahasa);37:Norwegian;38:Persian (Farsi/Iranian);39:Serbian;41:Thai;42:Ukrainian;43:Vietnamese
+,732,24,31,1,0,0,,222002,622002,ff,Temperature display,0:No Temp to be displayed;1:Temp to be displayed
+,732,24,31,1,0,0,,222003,622003,ff,Time display,0:No time displayed;1:Time displayed in 12H format;2:Time displayed in 24H format
+,732,24,31,1,0,0,,222008,622008,ff,Radio country,0:Europe & Northern Asia;1:South Asia & Pacific;2:Africa & Middle East;3:Japan;4:South & Central America;5:North America;6:South Korea;7:Australia / NZ;8:China;9:Brasil
+,732,112,112,1,0,0,,222100,622100,ff,ADAS Configuration.byte9.CFG_ADAS_LKA,0:LKA not present;1:LKA present
+,732,120,124,1,10,0,,222100,622100,1ff,ADAS Configuration.byte8. ParkingAids_PSM_gain,
+,732,125,127,1,0,0,,222100,622100,ff,ADAS Configuration.byte8.ParkingAids_PSM_default_UserVolume,0:OFF;1:Very low;2:Low;3:Medium;4:High;5:Very High
+,732,128,128,1,0,0,,222100,622100,ff,ADAS Configuration.byte7.CFG_ADAS_PSM,0:PSM not present;1:PSM sound
+,732,136,140,1,10,0,,222100,622100,1ff,ADAS Configuration.byte6.LateralADAS_LDW_gain,
+,732,141,143,1,0,0,,222100,622100,ff,ADAS Configuration.byte6.LateralADAS_LDW_default_UserVolume,0:OFF;1:Very low;2:Low;3:Medium;4:High;5:Very High
+,732,144,145,1,0,0,,222100,622100,ff,ADAS Configuration.byte5.CFG_ADAS_LDW,0:LDW not present;1:LDW sound
+,732,152,156,1,10,0,,222100,622100,1ff,ADAS Configuration.byte4.ParkingAids_UPA_gain,
+,732,157,159,1,0,0,,222100,622100,ff,ADAS Configuration.byte4.ParkingAids_UPA_default_UserVolume,0:OFF;1:Very low;2:Low;3:Medium;4:High;5:Very High
+,732,160,161,1,0,0,,222100,622100,ff,ADAS Configuration.byte3.CFG_ADAS_UPA_Audio,0:UPA audio not present;1:UPA audio without settings;2:UPA audio with settings
+,732,162,164,1,3,0,,222100,622100,1ff,ADAS Configuration.byte3.ParkingAids_UPA_FL,
+,732,165,167,1,3,0,,222100,622100,1ff,ADAS Configuration.byte3.ParkingAids_UPA_FR,
+,732,168,170,1,3,0,,222100,622100,1ff,ADAS Configuration.byte2.ParkingAids_UPA_F,
+,732,171,173,1,3,0,,222100,622100,1ff,ADAS Configuration.byte2.ParkingAids_UPA_RL,
+,732,176,178,1,3,0,,222100,622100,1ff,ADAS Configuration.byte1.ParkingAids_UPA_RR,
+,732,179,181,1,3,0,,222100,622100,1ff,ADAS Configuration.byte1.ParkingAids_UPA_R,
+,732,55,55,1,0,0,,222110,622110,ff,Car Configuration.DisplayHebrewLanguage,0:Not Activated;1:Activited (default value)
+,732,56,63,1,0,0,,222110,622110,ff,Car Configuration.GearBox,0:BVM;1:BVA
+,732,64,71,1,0,0,,222110,622110,ff,Car Configuration.Vehicle environment,0:Default messaging;1:XFK (C1A);2:XJI (C1A LS);3:XJF (C1A LS);4:HBC (T4VS);5:X82ph2 (C1A);6:XDD (C1A HS Evo);7:P1310 (C1A HS Evo);8:BJAph2 (C1A);9:BBG LL;10:XJI GSR2
+,732,72,79,1,0,0,,222110,622110,ff,Car Configuration.Engine type,0:Diesel;1:Gasoline;2:GPL;3:Electric
+,732,80,87,1,0,0,,222110,622110,ff,Car Configuration.Car manufacturer,0:Renault;1:Nissan;2:RSM;3:Dacia;4:Daimler
+,732,88,95,1,0,0,,222110,622110,ff,Car Configuration.Hand_drive,0:Left hand drive;1:Right hand drive
+,732,96,103,1,0,0,,222110,622110,ff,Car Configuration.Speed curve,0:speed 0;1:Speed 1;2:Speed 2;3:Speed 3;4:Speed 4;5:Speed 5
+,732,40,45,1,0,0,,222111,622111,ff,ECU Configuration.byte8.MaxvolumeStartup,
+,732,48,51,1,0,0,,222111,622111,ff,ECU Configuration.byte7.Minimum_volume_set_by_user,
+,732,56,61,1,0,0,,222111,622111,ff,ECU Configuration.byte6.Cluster_Sound_Level,
+,732,62,62,1,0,0,,222111,622111,ff,ECU Configuration.byte6.Loudness,0:Disabled;1:Enabled
+,732,64,69,1,0,0,,222111,622111,ff,ECU Configuration.byte5.Beep level,
+,732,70,70,1,0,0,,222111,622111,ff,ECU Configuration.byte5. E-call,0:not present;1:present
+,732,73,73,1,0,0,,222111,622111,ff,ECU Configuration.byte4. Rear loudspeakers,0:not fitted;1:fitted
+,732,74,76,1,0,0,,222111,622111,ff,ECU Configuration.byte4.Output_Information,0:Internal AMP (2channels) / Head-unit alone (2channels);1:Internal AMP (4channels) / Head-unit alone (4channels)
+,732,80,81,1,0,0,,222111,622111,ff,ECU Configuration.byte3.AM/FM1 antenna,0:passive;1:active;2:No tuner
+,732,82,84,1,0,0,,222111,622111,ff,ECU Configuration.byte3.PTT configuration,0:PTT on V_CAN;1:Not present
+,732,85,87,1,0,0,,222111,622111,ff,ECU Configuration.byte3.SWRC,0:XFK;1:XJF/XJI Type SBX;2:SWRC not present
+,732,89,89,1,0,0,,222111,622111,ff,ECU Configuration.byte2.MCH,0:Not present;1:Present
+,732,90,90,1,0,0,,222111,622111,ff,ECU Configuration.byte2.WCBS,0:Not present;1:Present
+,732,91,92,1,0,0,,222111,622111,ff,ECU Configuration.byte2.ARC Type,0:not present;1:reserved;2:OSW CAN-V
+,732,97,97,1,0,0,,222111,622111,ff,ECU Configuration.byte1.Digital radio activation,0:dectivated;1:activated
+,732,98,99,1,0,0,,222111,622111,ff,ECU Configuration.byte1.AM tuner activation,"0:AM (LW & MW) activated;2:LW deactivated, MW activated;3:AM (LW & MW) deactivated"
+,732,100,100,1,0,0,,222111,622111,ff,ECU Configuration.byte1.Simulcast,0:Deactivated;1:Activated
+,732,101,101,1,0,0,,222111,622111,ff,ECU Configuration.byte1.Simulcast default value,0:OFF;1:ON
+,732,102,102,1,0,0,,222111,622111,ff,ECU Configuration.byte1.DAB Priority,0:Deactivated;1:Activated
+,732,103,103,1,0,0,,222111,622111,ff,ECU Configuration.byte1.DAB Priority default value,0:OFF;1:ON
+,732,24,4375,1,0,0,,222120,622120,4ff,Radio_reception.AMFM,
+,732,24,31,1,0,0,s,222124,622124,ff,Unballast configuration.Unballast warning time,
+,732,32,39,30,0,0,s,222124,622124,ff,Unballast configuration.Min time before unballast,
+,732,24,31,1,0,0,,222125,622125,ff,Clock in Cluster,0:Deactivate;1:Activate
+,732,24,119,1,0,0,,222127,622127,4ff,Radio_reception.DR,
+,732,24,4023,1,0,0,,222135,622135,4ff,Phone_acoustic_parameters.NB 1,
+,732,24,4023,1,0,0,,222136,622136,4ff,Phone_acoustic_parameters.NB 2,
+,732,24,4023,1,0,0,,222137,622137,4ff,Phone_acoustic_parameters.NB 3,
+,732,24,4023,1,0,0,,222138,622138,4ff,Phone_acoustic_parameters.NB 4,
+,732,24,3623,1,0,0,,222139,622139,4ff,Acoustic_Whole_Car1,
+,732,24,3623,1,0,0,,222140,622140,4ff,Acoustic_Whole_Car2,
+,732,24,3623,1,0,0,,222141,622141,4ff,Acoustic_Whole_Car3,
+,732,24,3623,1,0,0,,222142,622142,4ff,Acoustic_Whole_Car4,
+,732,24,4023,1,0,0,,222143,622143,4ff,Phone_acoustic_parameters.NB 5,
+,732,24,4023,1,0,0,,222144,622144,4ff,Phone_acoustic_parameters.NB 6,
+,732,24,4023,1,0,0,,222146,622146,4ff,Phone Acoustic parameters.WB 1,
+,732,24,4023,1,0,0,,222147,622147,4ff,Phone Acoustic parameters.WB 2,
+,732,24,4023,1,0,0,,222148,622148,4ff,Phone Acoustic parameters.WB 3,
+,732,24,4023,1,0,0,,222149,622149,4ff,Phone Acoustic parameters.WB 4,
+,732,24,4023,1,0,0,,222150,622150,4ff,Phone Acoustic parameters.WB 5,
+,732,24,4023,1,0,0,,222151,622151,4ff,Phone Acoustic parameters.WB 6,
+,732,24,3623,1,0,0,,222152,622152,4ff,Acoustic_Whole_Car5,
+,732,24,3623,1,0,0,,222153,622153,4ff,Acoustic_Whole_Car6,
+,732,24,31,1,0,0,,222201,622201,ff,Antitheft,0:Antitheft deactivated;1:Antitheft activated
+,732,24,31,1,0,0,,222203,622203,ff,Road compagnon licence,0:licence not active;1:licence active
+,732,24,103,1,0,0,,222C32,622C32,4ff,Apple bundle seed ID,
+,732,24,503,1,0,0,,222C33,622C33,4ff,Apple bundle ID,
+,732,24,4023,1,0,0,,222C34,622C34,4ff,SPVR Parameters 1,
+,732,24,4023,1,0,0,,222C35,622C35,4ff,SPVR Parameters 2,
+,732,24,4023,1,0,0,,222C36,622C36,4ff,SPVR Parameters 3,
+,732,24,4023,1,0,0,,222C38,622C38,4ff,SPVR Parameters 4,
+,732,25,25,1,0,0,,222C39,622C39,ff,RNGO parameters.AVRCP protocol,0:deactivated;1:Dynamic
+,732,26,26,1,0,0,,222C39,622C39,ff,RNGO parameters.Journey_recording,0:Not compatible;1:Compatible
+,732,27,27,1,0,0,,222C39,622C39,ff,RNGO parameters.MAP_protocol,0:Not compatible;1:Compatible
+,732,24,263,1,0,0,,222C40,622C40,4ff,Bluetooth name,
+,732,24,4023,1,0,0,,222C42,622C42,4ff,SPVR Parameters 5,
+,732,24,31,0.1,0,1,cd/m²,222C43,622C43,ff,Dimming.Byte9.Minimum brightness (buttons),
+,732,32,39,0.5,0,1,cd/m²,222C43,622C43,ff,Dimming.Byte8. Minimum brightness (display),
+,732,40,47,0.1,0,1,cd/m²,222C43,622C43,ff,Dimming.Byte7.Maximum brightness (buttons),
+,732,48,55,0.5,0,1,cd/m²,222C43,622C43,ff,Dimming.Byte6.Maximum brightness (display),
+,732,56,63,0.1,0,1,cd/m²,222C43,622C43,ff,Dimming.Byte5.Fixed Night brightness (buttons),
+,732,64,71,0.5,0,1,cd/m²,222C43,622C43,ff,Dimming.Byte4.Fixed Night brightness (display),
+,732,72,79,1,0,0,ms,222C43,622C43,ff,Dimming.Byte3.Sampling interval (Te),
+,732,80,87,0.01,0,2,,222C43,622C43,ff,Dimming.Byte2.Increase constant (k),
+,732,88,95,0.01,0,2,,222C43,622C43,ff,Dimming.Byte1.Decrease constant (j),
+,732,24,4023,1,0,0,,222C44,622C44,4ff,SPVR Parameters 6,
+,732,24,183,1,0,0,,223000,623000,2ff,BluetoothDevice.name1,
+,732,184,231,1,0,0,,223000,623000,4ff,BluetoothDevice.address1,
+,732,232,391,1,0,0,,223000,623000,2ff,BluetoothDevice.name2,
+,732,392,439,1,0,0,,223000,623000,4ff,BluetoothDevice.address2,
+,732,440,599,1,0,0,,223000,623000,2ff,BluetoothDevice.name3,
+,732,600,647,1,0,0,,223000,623000,4ff,BluetoothDevice.address3,
+,732,648,807,1,0,0,,223000,623000,2ff,BluetoothDevice.name4,
+,732,808,855,1,0,0,,223000,623000,4ff,BluetoothDevice.address4,
+,732,856,1015,1,0,0,,223000,623000,2ff,BluetoothDevice.name5,
+,732,1016,1063,1,0,0,,223000,623000,4ff,BluetoothDevice.address5,
+,732,24,31,1,0,0,,223001,623001,ff,ANT1.current level field,
+,732,32,39,1,0,0,,223001,623001,ff,ANT1.Multipath level,
+,732,40,47,1,0,0,,223001,623001,ff,ANT1.Noise level,
+,732,48,87,1,0,0,,223001,623001,2ff,ANT1.Frequency value,
+,732,88,95,1,0,0,,223001,623001,ff,ANT1.Band,0:Not used;1:FM;2:AM
+,732,24,31,1,0,0,,223003,623003,ff,ANT3.Antenna field RSSI,
+,732,32,47,1,0,0,,223003,623003,ff,ANT3.FIC_BER,
+,732,48,63,1,0,0,,223003,623003,ff,ANT3.MSC_BER,
+,732,64,103,1,0,0,,223003,623003,2ff,ANT3.ChannelNumber,
+,732,104,167,1,0,0,,223003,623003,2ff,ANT3.ChannelName,
+,732,168,183,1,0,0,,223003,623003,ff,ANT3.EnsembleID,
+,732,184,215,1,0,0,,223003,623003,ff,ANT3.ServiceID,
+,732,216,231,1,0,0,,223003,623003,ff,ANT3.CompID,
+,732,232,239,1,0,0,,223003,623003,ff,ANT3.Band,3:DAB+;4:DAB;5:DMB-A;6:DMB-BSAC
+,732,24,31,1,0,0,,229001,629001,ff,Tuner,0:Control in progress;1:Control complete and OK;2:Control complete and NOK
+,732,24,31,1,0,0,,229002,629002,ff,Loudspeaker,0:Control in progress;1:Control complete and OK;2:Control complete and NOK
+,732,24,31,1,0,0,,229005,629005,ff,IO.Graphic Display test,0:In progress;1:Done and OK;2:Done and NOK
+,732,24,31,1,0,0,,22900B,62900B,ff,IO.Speaker test.Output result,0:Control in progress;1:Control complete and OK;2:Control complete and NOK
+,732,24,151,1,0,0,,22F010,62F010,4ff,Fingerprint,
+,732,24,103,1,0,0,,22F011,62F011,2ff,IndexSrvData,
+,732,24,103,1,0,0,,22F012,62F012,2ff,Operational Reference,
+,732,24,103,1,0,0,,22F013,62F013,2ff,SecondaryOperationnalReference,
+,732,24,47,1,0,0,km,22F0D0,62F0D0,ff,Mileage,
+,732,24,31,1,0,0,,22F0D1,62F0D1,ff,DTC Occurrence Counter,
+,732,24,31,1,0,0,,22F180,62F180,ff,BootVersion.No of Modules,
+,732,32,279,1,0,0,,22F180,62F180,2ff,BootVersion.Supplier coding,
+,732,24,31,1,0,0,,22F182,62F182,ff,CalibrationNumber.No of Modules,
+,732,32,103,1,0,0,,22F182,62F182,4ff,CalibrationNumber.Supplier coding,
+,732,24,103,1,0,0,,22F187,62F187,2ff,vehicleManufacturerSparePartNumber,
+,732,24,103,1,0,0,,22F188,62F188,2ff,vehicleManufacturerECUSoftwareNumber,
+,732,24,63,1,0,0,,22F18A,62F18A,2ff,systemSupplierIdentifier,
+,732,24,183,1,0,0,,22F18C,62F18C,2ff,ECUSerialNumber,
+,732,24,159,1,0,0,,22F190,62F190,2ff,VIN,
+,732,24,103,1,0,0,,22F191,62F191,2ff,vehicleManufacturerECUHardwareNumber,
+,732,24,63,1,0,0,,22F194,62F194,2ff,systemSupplierECUSoftwareNumber,
+,732,24,63,1,0,0,,22F195,62F195,2ff,systemSupplierECUSoftwareVersionNumber,
+,732,24,31,1,0,0,,22F1A0,62F1A0,ff,diagnosticVersion,
+,732,24,103,1,0,0,,22F1A1,62F1A1,2ff,VehicleManufacturerSparePartNumber_N,
+,732,24,103,1,0,0,,22F1A2,62F1A2,2ff,ConfigurationDataReferenceAfterConfigurationProcess,

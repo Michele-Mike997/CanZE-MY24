@@ -1,0 +1,142 @@
+5040,AEBS function
+5041,Invalid function configuration
+5042,Isolating valve FR/RL axe fault
+5043,Isolating valve FL/RR axe fault
+5046,Electric shuttle valve FR/RL axe fault
+5047,Electric shuttle valve FL/RR axe fault
+5048,Valve relay
+5049,Inlet valve FL
+504a,Outlet valve FL
+504b,Inlet valve FR
+504c,Outlet valve FR
+504d,Inlet valve RL
+504e,Outlet valve RL
+504f,Inlet valve RR
+5050,Outlet valve RR
+5051,Pump motor control
+5052,Brake Booster Performance
+5053,CAN Receive Monitor
+5055,CAN Register
+5056,Supply Voltage
+5058,ECU failure
+5059,Feature Downgraded or TooLong Operation
+505a,Stability system active too long
+505b,HEVC not ready as actuator
+505c,Implausible control
+505d,Brake Fluid Level
+505e,EBA Failure
+505f,GCC commands
+5061,Front left wheel speed sensor
+5063,Front right wheel speed sensor
+5065,Rear left wheel speed sensor
+5067,Rear right wheel speed sensor
+5068,WSS Front Axle
+5069,WSS Rear Axle
+506a,WSS General
+506b,Brake pedal switch 
+506c,Master cylinder pressure sensor
+506d,Vacuum booster
+506e,SWAS
+506f,SWAS missing calibration
+5070,Lateral acceleration sensor
+5071,Longitudinal acceleration sensor
+5072,Yaw rate sensor
+5073,Vacuum sensor
+5074,Activation switch AYC/ASR
+5075,Activation HDC switch
+5076,Missing ABS or VDC calibration parameters
+5077,Invalid gearbox configuration
+5078,Invalid parking brake configuration
+5079,Invalid wheel circumference configuration
+507a,Invalid VDC Physical Implantatation Configuration
+507b,Important function deactivated
+507c,Secondary function deactivated
+507d,4WD
+507f,4WS stuck in critical position
+5080,ECM Invalid data
+5081,APB Invalid data
+5082,AT Invalid data
+5083,SWAS Invalid data
+5085,METER Invalid data
+5086,BCM Invalid data
+5087,USM Invalid data
+5088,IVI Invalid data
+5089,4WS Invalid data
+5090,ADAS Invalid data
+5091,RADAR Invalid data
+5092,4WD Invalid data
+5094,HEVC Invalid data
+5095,EBA Invalid data
+5096,CDM Invalid data
+5097,IDM Invalid data
+5098,AVM Invalid data
+50a0,TPW Under Inflated
+50a1,TPW INVALID INPUT DATA
+50a2,TPW Wheel Front Left
+50a3,TPW Wheel Front Right
+50a4,TPW Wheel Rear Right
+50a5,TPW Wheel Rear Left
+50a6,TPW ERROR
+50a7,TPW AUTOCALIBRATION FAILED
+50aa,LifeTimeCounter
+50ab,CoastStop/SailingStop Failure
+50ac,Acceleration sensor missing calibration
+50ae,Rotor Position Sensor
+50af,Pressure Sensor
+50b0,EPB_ACTUATOR_RIGHT
+50b1,EPB_ACTUATOR_LEFT
+50b2,EPB_SWITCH
+50b3,EPB_ELECTRONIC_ECU
+50b4,EPB_ACTUATOR_MOTOR_FAULT
+50b5,EPB_ASSEMBLY_CHECK_NOT_DONE
+50b6,EPB_MAX_BRAKING
+50b7,EPB_VOLTAGE
+50b8,EPB_BRAKE_INCOHERENT
+50b9,EPB_BRAKE_STATE_UNKNOWN
+50ba,EPB_VOLTAGE_VERY_LOW
+50bb,EPB_DURATION_APPLY
+50bc,EPB_HOST_PRESSURE_SUPPORT
+50bd,EPB_POWERDOWN_INIT
+50be,EPB_COOPERATIVE HYDRAULIC CONTROL FAILURE
+50dc,Vacuum Sensor 2
+50dd,Mastervac System
+50de,Vac Pump Threshold
+50df,MasterVac Control
+c073,CH2-FD CAN
+c076,CH2 CAN
+e101,Lost Communication with Add. Display on CH1 CAN
+e103,Lost communication with EDL on CH1
+e104,Lost Communication with 4WS on CH1
+e112,Lost Communication with EBA on CH1
+e140,Lost Communication with ECM on CH1
+e141,Lost Communication with ATCU on CH1
+e143,Lost Communication with HEVC on CH1
+e14a,Lost Communication with 4WD on CH1
+e14e,Lost Communication with METER on CH1
+e14f,Lost Communication with BCM on CH1
+e150,Lost communication with ACU (Airbag) on CH1
+e152,Lost communication with ADAS on CH1
+e154,Lost Communication with IVI on CH1
+e156,Lost Communication with STRG on CH1
+e159,Lost communication with EPS on CH1
+e15b,Lost communication with USM on CH1
+e176,Lost Communication with IDM/CDM on CH1
+e204,Lost Communication with FWS on Ch2
+e212,Lost Communication with EBA on Ch2
+e219,Lost communication with STBW on CH2
+e240,Lost communication with ECM on CH2
+e241,Lost communication with ATCU on CH2
+e243,Lost Communication with HEVC on Ch2 CAN
+e24a,Lost communication with FWD on CH2
+e24e,Lost communication with METER on CH2
+e250,Lost communication with ACU (Airbag) on CH2
+e252,Lost Communication with ADAS on CH2
+e255,Lost Communication with APB
+e256,Lost communication with STRG on CH2
+e259,Lost communication with EPS on CH2
+e25b,Lost communication with USM ON CH2
+e25f,Lost communication with RADAR on CH2
+e275,Lost communication with AVM on CH2
+e276,Lost Communication with CDM on CH2
+ea0b,BusOFF CH1
+ea0e,BusOff CH2 CAN

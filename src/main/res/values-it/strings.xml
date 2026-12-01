@@ -1,0 +1,859 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    
+    <!-- App -->
+    
+    <string name="app_name">CanZe MY24</string>
+    
+    <!-- Menus -->
+
+    <string name="action_settings">Impostazioni</string>
+
+
+    <!-- Generic -->
+    <string name="default_Yes">SI</string>
+    <string name="default_No">NO</string>
+    <string name="default_Ok">OK</string>
+    <string name="default_NotOk">Non OK</string>
+    <string name="default_Cancel">Annullare</string>
+    <string name="default_Reset">Reinizializzare</string>
+    <string name="default_Wait">Attendi</string>
+
+    <!-- Formats -->
+    <string name="format_NoView" formatted="false">Nessuna vista con id \'%s%s\'</string>
+   
+    <!-- Units -->
+  
+      
+    <!-- Debug (generic) -->
+    <string name="label_debug">Debug\u0020</string>
+    <string name="default_debug">#Debug</string>
+
+    <!-- *************************** SELECTION SCREENS (MAIN AND FRAGMENTS) *************************** -->
+
+    <!-- Mainactivity -->
+    <string name="toast_InitWidgets">Inizializzazione applicazione</string>
+    <string name="toast_BluetoothLost">Perdita connessione Bluetooth !</string>
+    
+    <string name="prompt_Accept">Accetto</string>
+    <string name="prompt_Decline">Rifiuto</string>
+    <string name="prompt_Disclaimer">Dichiarazione di responsabilità</string>
+    <string name="prompt_DisclaimerText" ><![CDATA[<html>CanZE ("il software") viene fornito così com\'è. Utilizza il software a piacimento e tuo
+                            rischio. Gli autori non forniscono alcuna garanzia in merito alle prestazioni o all\'idoneità per scopi particolari,
+                            o qualsiasi altra garanzia espressa o implicita. Nessuna comunicazione orale o scritta
+                            o informazioni, fornite dagli autori, costituiscono una garanzia. In nessun caso
+                            gli autori saranno responsabili per danni diretti, indiretti, speciali, incidentali o danni consequenziali
+                            derivanti dall\'uso, abuso o incapacità di utilizzo del software, anche se l\'autore
+                            è stato informato della possibilità di tali danni. Queste esclusioni e limitazioni potrebbero non essere
+                            applicate in tutte le giurisdizioni. Potresti avere diritti aggiuntivi e alcune di queste limitazioni potrebbero non essere
+                            applicate a te. Questo software è destinato esclusivamente all\'uso scientifico.
+                            <br>
+                            <br>
+                            <b>Utilizzando questo software stai interferendo con la tua auto e lo fai con l\'hardware e
+                            software fuori dal tuo controllo, software creato da un gruppo di dilettanti interessati in questo campo. Qualunque
+                            auto è un macchinario potenzialmente letale e potresti ferire o uccidere te stesso o altri durante l\'utilizzo
+                            anche solo prestando attenzione ai display invece di guardare la strada.</b></html></string>]]></string>	
+
+    <!-- CanZE -->
+    <string name="message_CantConnect">Impossibile connettersi. Bluetooth non ancora configurato ?</string>
+	
+    <string name="toast_Reconnecting">Riconnessione Bluetooth…</string>
+    <!-- <string name="toast_WaitingSettings">Bluetooth disattivato. Caricamento delle impostazioni. Attendi …</string> -->
+    <string name="toast_NotWhileDriving">Impossibile durante la guida …</string>
+    <string name="toast_AdjustSettings">Per favore, regola prima le impostazioni</string>
+
+    <!-- Main (fragment) -->
+    <string name="menu_Main">Principale</string>
+    <string name="help_Main">Fai scorrere il dito sullo schermo per passare dal menu principale a quello tecnico e a quello sperimentale</string>
+
+    <!-- Technical (fragment) -->
+    <string name="menu_Technical">Tecnico</string>
+
+    <!-- Experimental (fragment) -->
+    <string name="menu_Experimental">Sperimentale</string>
+	<string name="help_Experimental">Questi pulsanti sono a scopo sperimentale</string>
+
+    <!-- Custom (fragment) -->
+    <string name="menu_Custom">Personalizzato</string>
+
+    <string name="menu_Crash">Forza Arresto</string>
+    <!-- *************************** ACTIVITIES *************************** -->
+
+    <!-- Auxiliary battery -->
+    <string name="title_activity_auxbatt">Batteria Ausiliaria</string>
+    <string name="button_AuxBatt">Batteria Ausiliaria</string>
+    <string name="label_auxbat">Tensione, stato veicolo, stato di carica</string>
+    <string name="label_auxbatvolt">Tensione</string>
+    <string name="label_auxbatcurrent">Corrente utilizzo</string>
+    <string name="label_DcLoad">Carica DC-DC (%)</string>
+    <string name="label_AuxStatus">Stato batteria</string>
+    <string-array name="list_AuxStatus">
+        <item>No Init</item>
+        <item>In Corso</item>
+        <item>Normale</item>
+        <item>Limitato</item>
+        <item>Com.persa</item>
+        <item>Non comun.</item>
+        <item>6</item>
+        <item>7</item>
+        <item>Basso V</item>
+        <item>Sotto Tens.</item>
+        <item>10</item>
+        <item>11</item>
+        <item>12</item>
+        <item>13</item>
+        <item>15</item>
+    </string-array>
+    <string name="label_vehiclestate">Stato veicolo</string>
+    <string-array name="list_VehicleState">
+        <item>Attesa, Fermo</item>
+        <item>Attivo, Fermo</item>
+        <item>Motore attivo</item>
+        <item>Avvio</item>
+        <item>Attivo, Marcia</item>
+        <item>5</item>
+        <item>6</item>
+        <item>7</item>
+    </string-array>
+    <string-array name="list_VehicleStatePh2">
+        <item>Tutto spento</item>
+        <item>Alimentazione ECU</item>
+        <item>Attesa</item>
+        <item>Ecu Accese</item>
+        <item>4</item>
+        <item>Quadro acceso</item>
+        <item>Avvio</item>
+        <item>Motore acceso</item>
+        <item>Autostart</item>
+        <item>Stop Motore</item>
+        <item>10</item>
+        <item>11</item>
+        <item>12</item>
+        <item>13</item>
+        <item>14</item>
+        <item>15</item>
+    </string-array>
+    <string name="label_Voltage_Under_Load">Tensione di ricarica</string>
+    <string name="label_Current_Under_Load">Corrente di ricarica</string>
+    <string name="legend_aux_batt_tech">Tensione batteria, Stato veicolo</string>
+
+    <!-- Battery -->
+    <string name="title_activity_battery">Batteria di trazione</string>
+    <string name="button_Battery">Batteria di trazione</string>
+    <string name="graph_SOH">Stato di salute medio (%)</string>
+    <string name="graph_RealIndicatedSoc">Carica utile/visual.(%)</string>
+    <string name="help_QA"><![CDATA[Informazioni su questo tipo di dati possono essere lette alla sezione <a href=\'http://canze.fisch.lu/qa/\'>Q & A</a> del sito <a href=\'http://canze.fisch.lu/\'>CanZE </a>.]]></string>
+    <string name="graph_CellVoltages">Tensione celle (V)</string>
+    <string name="graph_ModuleTemperatures">Temperatura Pacchi Batt.(°C)</string>
+
+    <!-- Braking -->
+    <string name="title_activity_braking">Forza Coppia Motrice Nm</string>
+    <string name="button_Braking">Forza di Coppia</string>
+    <string name="label_driver_torque_request">Coppia richiesta</string>
+    <string name="label_ElecBrakeWheelsTorqueApplied">Coppia elettrica (rigenerazione)</string>
+    <string name="label_diff_friction_torque">Coppia di attrito applicata (perdite)</string>
+    <string name="help_AllTorques">Tutte le coppie sono riferite alle ruote motrici, non al motore.</string>
+    <string name="default_ZeroNm">0 Nm</string>
+    
+    <!-- BCB (integrated in ChargingTech) -->    
+    <!-- Charging and ChargingTech -->
+    <string name="title_activity_charging">Carica</string>
+    <string name="title_activity_chargingTech">Dati di ricarica</string>
+    <string name="button_Charging">Carica</string>
+    <string name="label_AvChPwr">Caricatore max (kW)</string>
+    <string name="label_max_charge">Limite Potenza Accettabile AC o DC (kW)</string>
+    <string name="label_DcPwr">Potenza Istantanea (kW)</string>
+    <string name="button_ChargingTech">Dati di ricarica</string>
+    <string name="header_Charging">Dettaglio di carica</string>
+    <string name="header_Battery">Parametri Batteria</string>
+    <string name="header_DrivingCh">In marcia</string>
+    <string name="header_CompTemp">Temperatura pacchi e Bit bilanciamento</string>
+    <string name="label_max_pilot">Corrente pilota (%)</string>
+    <string name="label_Phases">Fasi</string>
+    <string name="label_UserSOC">Carica Visualizzbile(%)</string>
+    <string name="label_RealSOC">Carica Effettiva (%)</string>
+    <string name="label_HvTemp">Temperatura media batteria (°C)</string>
+    <string name="label_SOH">Stato di salute (%)</string>
+    <string name="label_TTF">Tempo di carica al 100 % (min)</string>
+    <string name="label_ETF">Energia fino al 100 % (kWh)</string>
+    <string name="label_DISTA">Autonomia residua (km)</string>
+    <string name="label_Volt">Tensione batteria di trazione (V)</string>
+    <string name="label_Amps">Corrente batterie di trazione (A)</string>
+    <string name="label_AvEner">Potenza disponibile (kWh)</string>
+    <string name="label_12V">Tensione batteria 12 volts (V)</string>
+    <string name="label_12A">Corrente batteria 12 volts (A)</string>
+    <string name="label_HKM">Chilometri batteria di trazione</string>
+    <string name="label_Plug">Stato connessione</string>
+    <string-array name="list_PlugStatus">
+        <item>Assente</item>
+        <item>Connesso</item>
+    </string-array>
+    <string name="label_ChaStatus">Stato di carica</string>
+    <string-array name="list_ChargingStatus">
+        <item>Non in carica</item>
+        <item>In attesa, pianificata</item>
+        <item>Completata</item>
+        <item>In corso</item>
+        <item>Errore</item>
+        <item>In attesa</item>
+        <item>Portello aperto</item>
+        <item>Indisponibile</item>
+    </string-array>
+    <string-array name="list_ChargingStatus2">
+        <item>Non in carica</item>
+        <item>In attesa, pianificata</item>
+        <item>In corso</item>
+        <item>Completata</item>
+        <item>Errore</item>
+        <item>In attesa</item>
+        <item>Portello aperto</item>
+        <item>Indisponibile</item>
+    </string-array>
+    <string name="header_EVSEParameters">Parametri CCS</string>
+    <string name="EVSEStatus">Stato del caricabatterie</string>
+     <string-array name="list_EVSEStatus">
+        <item>Ok</item>
+        <item>EVSEnonPronto</item>
+        <item>EVSESpento</item>
+        <item>EVSE_EvetoInterrotto</item>
+        <item>EVSE_MonitorIsolamentoAttivo</item>
+        <item>EVSE_spegnimentoDiEmergenza</item>
+        <item>EVSE_Malfunzionamento</item>
+        <item>Riservato 8-C</item>
+        <item>Rinegoziato</item>
+    </string-array>   
+	<string name="EVSEFailureStatus">Stato di errore</string>
+    <string-array name="list_EVSEFailureStatus">
+        <item>Ok</item>
+        <item>OK_ScadenzaCertificatoABreve</item>
+        <item>FAILED_CertificatoScaduto</item>
+        <item>FAILED_ContrattoCancellato</item>
+        <item>FAILED_CertificatoRevocato</item>
+        <item>FAILED_CertificatoNonPermessoSuQuestoEVSE</item>
+        <item>FAILED_NessunCertificatoDisponibile</item>
+        <item>FAILED_ModalitàErrataTrasferimentoEnergia</item>
+        <item>FAILED_ParametriCaricaErrati</item>
+        <item>FAILED_ProfiloCaricaInvalido</item>
+        <item>FAILED_IDServizioInvalido</item>
+        <item>FAILED_SessioeSconosciuta</item>
+        <item>FAILED_ServizioSelezionatoInvalido</item>
+        <item>FAILED_TariffaSeleczionataInvalida</item>
+        <item>FAILED_PagamentoSeleczionatoInvalido</item>
+        <item>FAILED_ErroreCertChain</item>
+        <item>FAILED_ChallengeInvalido</item>
+        <item>FAILED_FirmaMeteringNonValida</item>
+        <item>FAILED_NessunServizioCaricaSeleczionato</item>
+        <item>FAILED_ErroreSequenza</item>
+        <item>FAILED_ErroreFirma</item>
+        <item>FAILED_NessunCertificatoDisponibile</item>
+        <item>FAILED_RichiestaPototenzaNonApplicata</item>
+        <item>FAILED</item>
+        <item>FAILED_ErroreContatore</item>
+    </string-array>	
+    <string name="EVReady">EV pronto</string>
+    <string-array name="list_EVReady">
+        <item>EV non pronto alla carica</item>
+        <item>EV è pronto alla carica</item>
+    </string-array>
+    <string name="CPLCComStatus">Stato di communicazione</string>
+    <string-array name="list_CPLCComStatus">
+        <item>Nessuna comunicazione HLC stabilita</item>
+        <item>inizializzazione Comunicazione HLC</item>
+        <item>Comunicazione HLC pronta - modalità sicura</item>
+        <item>Comunicazione HLC fermata</item>
+        <item>Errore Comunicazione HLC</item>
+        <item>Comunicazione HLC pronta - modalità non sicura</item>
+        <item>Not used</item>
+        <item>Volore Indisponibile[valore iniziale]</item>
+        <item>Comunicazione HLC non pronta - TLS setup fallito</item>
+        <item>Comunicazione HLC non pronta - TLS timeout</item>
+        <item>Comunicazione HLC non pronta - TLS non supportato</item>
+        <item>Comunicazione HLC non pronta - SDP timeout</item>
+        <item>Comunicazione HLC non pronta - not supportato versione ISO-2</item>
+        <item>Comunicazione HLC non pronta - V2G setup timeout</item>
+        <item>Comunicazione HLC non pronta - V2G fallito</item>
+    </string-array>	
+    <string name="EVRequestState">Stato richiesto EV</string>
+    <string name="EVSEState">Stato del caricabatterie</string>
+    <string-array name="list_EVSEState">
+        <item>Nessuna comunicazione stabilita con HLC (colonnina)</item>
+        <item>Communicazione e set servizio stabilita</item>
+        <item>Paramtri di carica acquisiti</item>
+        <item>Check cavo</item>
+        <item>Precarica</item>
+        <item>Erogazione potenza</item>
+        <item>Richiesta corrente</item>
+        <item>Misurazione</item>
+        <item>Rilevamento connessione</item>
+        <item>Stop sessione EVSE(carica stazione)</item>
+        <item>Stato Caricamento</item>
+    </string-array>	
+    <string name="EVSEMaxPower">Potenza di carico massima DC (W)</string>
+    <string name="EVSEPowerLimitReached">Potenza di carico massima DC effettiva</string>
+    <string name="EVSEMaxVoltage">Carica massima di tensione DC (V)</string>
+    <string name="EVSEPresentVoltage">Tensione di carico DC presente (V)</string>
+    <string name="EVSEVoltageLimitReached">Carica massima di tensione DC effettiva</string>
+    <string name="EVSEMaxCurrent">Massima corrente di carica DC (A)</string>
+    <string name="EVSEPresentCurrent">Corrente di carica DC effettiva (A)</string>
+    <string name="EVSECurrentLimitReached">Corrente massima di carica DC effettiva</string>
+    <string-array name="list_EVSELimitReached">
+        <item>No</item>
+        <item>Si</item>
+    </string-array>
+    <!-- ex BCB -->
+    <string name="header_GridParameters">Parametri di rete</string>
+    <string name="label_MainsCurrentType">Tipo di rete</string>
+    <string-array name="list_MainsCurrentType">
+        <item>N.D.</item>
+        <item>AC mono</item>
+        <item>AC bifase</item>
+        <item>AC trifase</item>
+        <item>-</item>
+    </string-array>
+    <string name="label_phaseCurrent">Corrente fase 1 (A)</string>
+    <string name="label_PhaseVoltage">Tensione di fase (V)</string>
+    <string name="label_InterPhaseVoltage">Tensione fasi 12/23/31 (V)</string>
+    <string name="label_MainsActivePowerConsumed">Potenza assorbita dalla rete (W)</string>
+    <string name="label_GroundResistanceOhm">Resistenza di terra (Ω)</string>
+    <string name="label_CompletionStatus">Stato d’avanzamento</string>
+    <string-array name="list_CompletionStatus">
+        <item>Non pronto/Inizializzazione</item>
+        <item>Pronto</item>
+        <item>Test in corso</item>
+        <item>Dif. di terra</item>
+        <item>-</item>
+        <item>Difetto in corto</item>
+        <item>-</item>
+        <item>-</item>
+        <item>-</item>
+        <item>Difetto di massa</item>
+        <item>-</item>
+        <item>-</item>
+        <item>-</item>
+        <item>-</item>
+        <item>-</item>
+        <item>-</item>
+        <item>-</item>
+        <item>Perdita resistenza DC</item>
+        <item>-</item>
+        <item>-</item>
+        <item>-</item>
+        <item>-</item>
+        <item>-</item>
+        <item>-</item>
+        <item>-</item>
+        <item>-</item>
+        <item>-</item>
+        <item>-</item>
+        <item>-</item>
+        <item>-</item>
+        <item>-</item>
+        <item>-</item>
+        <item>Perdita resistenza BF</item>
+        <item>-</item>
+        <item>-</item>
+        <item>-</item>
+        <item>-</item>
+        <item>-</item>
+        <item>-</item>
+        <item>-</item>
+        <item>-</item>
+        <item>-</item>
+        <item>-</item>
+        <item>-</item>
+        <item>-</item>
+        <item>-</item>
+        <item>-</item>
+        <item>-</item>
+        <item>-</item>
+        <item>Perdita resistenza DC+BF</item>
+        <item>-</item>
+        <item>-</item>
+        <item>-</item>
+        <item>-</item>
+        <item>-</item>
+        <item>-</item>
+        <item>-</item>
+        <item>-</item>
+        <item>-</item>
+        <item>-</item>
+        <item>-</item>
+        <item>-</item>
+        <item>-</item>
+        <item>-</item>
+        <item>-</item>
+        <item>Perdita resistenza HF</item>
+        <item>-</item>
+        <item>-</item>
+        <item>-</item>
+        <item>-</item>
+        <item>-</item>
+        <item>-</item>
+        <item>-</item>
+        <item>-</item>
+        <item>-</item>
+        <item>-</item>
+        <item>-</item>
+        <item>-</item>
+        <item>-</item>
+        <item>-</item>
+        <item>-</item>
+        <item>Perdita resistenza DC+HF</item>
+        <item>-</item>
+        <item>-</item>
+        <item>-</item>
+        <item>-</item>
+        <item>-</item>
+        <item>-</item>
+        <item>-</item>
+        <item>-</item>
+        <item>-</item>
+        <item>-</item>
+        <item>-</item>
+        <item>-</item>
+        <item>-</item>
+        <item>-</item>
+        <item>-</item>
+        <item>Perdita resistenza BF+HF</item>
+        <item>-</item>
+        <item>-</item>
+        <item>-</item>
+        <item>-</item>
+        <item>-</item>
+        <item>-</item>
+        <item>-</item>
+        <item>-</item>
+        <item>-</item>
+        <item>-</item>
+        <item>-</item>
+        <item>-</item>
+        <item>-</item>
+        <item>-</item>
+        <item>-</item>
+        <item>Perdita resistenza DC+BF+HF</item>
+    </string-array>
+    <string name="label_SupervisorState">Stato supervisione</string>
+    <string-array name="list_SupervisorState">
+        <item>Non in carica</item>
+        <item>Attesa temporizzata</item>
+        <item>Terminato</item>
+        <item>In corso</item>
+        <item>Anomalia</item>
+        <item>Attesa consenso</item>
+        <item>Sportello aperto</item>
+        <item>Interrotta</item>
+        <item>Fine Carica</item>
+        <item>V2G</item>
+        <item>V2L</item>
+        <item>Scar.V2G</item>
+        <item>Car.V2G </item>
+        <item>-</item>
+        <item>-</item>
+    </string-array>
+    <string-array name="list_SupervisorStatePh2">
+        <item>Non in carica</item>
+        <item>Attesa</item>
+        <item>ChiusuraS2</item>
+        <item>InizializzaTipo</item>
+        <item>InizializzaLkg</item>
+        <item>AttesaPowerOnSetup</item>
+        <item>Carica</item>
+        <item>Mod_ZeroAmp</item>
+        <item>FineCarica</item>
+        <item>AperturaRL</item>
+        <item>STestOK</item>
+        <item>-</item>
+        <item>STest_Attesa</item>
+        <item>STestAct</item>
+        <item>AttesaRLCHA</item>
+        <item>AttesaRLContactorTri</item>
+        <item>AperturaCapaMC</item>
+        <item>-</item>
+    </string-array>
+
+    <!-- Charging graph -->
+    <string name="title_activity_charging_graph">Grafici ricarica</string>
+    <string name="button_ChargingGraphs">Grafici di ricarica</string>
+    <string name="graph_PilotPower">Corrente pilota (A), Potenza di carica (kW)</string>
+    <string name="graph_MaxRealChPwr">Max Potenza accettata (kW) / Potenza di carica DC (kW)</string>
+    <string name="graph_EnergyTemperature">Energia disponibile (kWh), Temp. Batteria HV (°C)</string>
+
+    <!-- Charging history -->
+    <string name="title_activity_charging_history">Storico ricarica</string>
+    <string name="button_chargingHistory">Storico ricarica</string>
+    <string name="header_ChargingHistory">Ultime 10 sessioni</string>
+    <string name="label_distance">Km</string>
+    <string name="label_EndOfChargeStatus">Fine</string>
+    <string name="label_TypeOfCharge">Tipo</string>
+    <string name="label_EndSoc">SOC</string>
+    <string name="label_EndBatteryTemp">T°</string>
+    <string name="label_HistDuration">Minuti</string>
+    <string-array name="list_ChargingHistEnd">
+        <item>Inter.</item>
+        <item>Ragg.</item>
+        <item>Anom.</item>
+        <item>V2x</item>
+        <item>Flt0</item>
+        <item>Flt1</item>
+        <item>Flt2</item>
+        <item>Flt3</item>
+        <item>Flt4</item>
+        <item>Flt5</item>
+        <item>Flt6</item>
+    </string-array>
+    <string-array name="list_ChargingHistTyp">
+        <item>Nessuna</item>
+        <item>AC</item>
+        <item>DC</item>
+        <item>V2x</item>
+        <item>-</item>
+    </string-array>
+    <string name="header_ChargeSummary">Riepilogo cariche</string>
+    <string name="label_TotKwh">Cariche totali batteria (kWh)</string>
+    <string name="label_TotKwhRegen">Cariche in frenata rigenerativa (kWh)</string>
+    <string name="label_CountFull">Numero di cariche complete</string>
+    <string name="label_CountPartial">Numero di cariche parziali</string>
+
+     <!-- Clima tech -->
+    <string name="button_Climate">Condiz. Abitacolo</string>
+    <string name="title_activity_clima_tech">Condizionamento Abitacolo</string>
+    <string name="label_EngineFanSpeed">Velocità ventola (%)</string>
+    <string name="label_ThermalComfortPower">Potenza climatizz. utilizzata (W)</string>
+    <string name="label_HVCoolingState">Richiesta condizionamento</string>
+    <string name="label_HVEvaporationTemp">Temperatura scambiatore (°C)</string>
+    <string name="label_ACPressure">Pressione gas (bar)</string>
+    <string name="label_ClimaLoopMode">Condizionamento</string>
+    <string name="label_HVBatConditioningMode">Modalità condizionamento HV</string>
+
+    <string name="label_Temperatures">Temperatura</string>
+
+    <string name="label_ClimateBatteryInteraction">Interazione climatizzazione batteria</string>
+    <string-array name="list_CoolingStatus">
+        <item>Nessuna</item>
+        <item>Raffrescamento</item>
+        <item>Riscaldo</item>
+        <item>Pompa di calore</item>
+    </string-array>
+    <string-array name="list_ConditioningStatus">
+        <item>Assente</item>
+        <item>Richiesta raffredd.</item>
+        <item>Riscald.richiesto</item>
+        <item>Condition.non rich.</item>
+    </string-array>
+    <string-array name="list_ConditioningStatusPh2">
+        <item>Nessuno</item>
+        <item>Raffr.BattSoloAdAria</item>
+        <item>Reffr.BattAccoppAdAria</item>
+        <item>Raffr.BattSoloAria</item>
+        <item>Raffr.CabinAccopp</item>
+    </string-array> 
+    <string-array name="list_ClimateStatus">
+        <item>Spento</item>
+        <item>Avviato</item>
+        <item>Sbrinamento</item>
+        <item>-</item>
+        <item>Pompa calore</item>
+        <item>-</item>
+        <item>Spannaggio</item>
+        <item>Pronto</item>
+    </string-array>
+    <string-array name="list_ClimateStatusPh2">
+        <item>Spento</item>
+        <item>avviato</item>
+        <item>Sbrinamento</item>
+        <item>Pompa calore</item>
+        <item>Pompa calore</item>
+        <item>Pompa calore a cond.</item>
+        <item>-</item>
+        <item>Pronto</item>
+    </string-array>	
+    <string name="label_IH_ClimCompPWRStatus">Giri Compressore, Economy Mode (1=On-2=Off)</string>
+    <string name="graph_Climatech">Esterna (°C), Interna (°C), Impostato (°C), Batteria HV (°C)</string>
+    <string name="label_PtcRelay1">Relè PTC 1</string>
+    <string name="label_PtcRelay2">Relè PTC 2</string>
+    <string name="label_PtcRelay3">Relè PTC 3</string>
+    <string-array name="list_PtcRelay">
+        <item>Acceso</item>
+        <item>Spento</item>
+    </string-array>
+
+    <!-- Consumption -->
+    <string name="title_activity_consumption">Consumi</string>
+    <string name="button_Consumption">Consumi</string>
+    <string name="label_WheelTorque">Forza di Coppia (ruote motrici)</string>
+    <string name="label_InstantConsumption">Consumo istantaneo</string>
+    <string name="label_kWh100km">kWh/100km</string>
+    <string name="graph_PowerSoc">Potenza disponibile (kW), Stato di carica (%)</string>
+    <string name="graph_SpeedConsumption">Velocità (km/h), Consumo medio (kWh/100km)</string>
+    <string name="graph_DeltaRange">Delta realistico (km), Stima (km)</string>
+
+    <!-- Dash -->
+    <string name="title_activity_dash">Cruscotto</string>
+    <string name="button_Dash">Cruscotto</string>
+    <string name="label_Power">Potenza (kWh)</string>	
+    <string name="label_Speed">Velocità km/h)</string>
+    <string name="label_Consuption">Consumo Istant. kWh/100km)</string>
+
+    <!-- Datalogger -->
+    <string name="format_NoSid" formatted="false">%s: sid %s non esiste nella classe Fields</string>
+        
+    <!-- Driving -->
+    <string name="title_activity_driving">Informazioni di guida</string>
+    <string name="button_Driving">Guida</string>
+    <string name="label_pedal">Pedale acceleratore</string>
+    <string name="label_wheel_torque">Coppia (ruote motr.)</string>
+    <string name="label_DistToDest">Distanza destinazione</string>
+    <string name="label_DistAvailAtDest">Autonomia disponibile</string>
+    <string name="label_TripConsumption">Consumo tragitto</string>
+    <string name="label_TripDistance">Distanza tragitto</string>
+    <string name="label_TripEnergy">Potenza utilizzata (kWh)</string>
+    <string name="button_Double">Raddoppio</string>
+    <string name="prompt_Distance">Distanza Restante</string>
+    <string name="prompt_SetDistance">Inserisci la distanza dalla tua destinazione. L\'app stimerà l\'autonomia disponibile all\'arrivo.</string>
+
+    <!-- DTC -->
+    <string name="title_activity_dtc">Leggi Codici Errore DTC</string>
+    <string name="button_DtcReadout">Codici errore DTCs</string>
+    <string name="button_QueryDTCs">Leggi DTC</string>
+    <string name="button_ClearDTCs">Reset DTC</string>
+    <string name="help_DTC">Per consentire la cancellazione dei DTC:\n\nInserire la scheda nello slot\n\nPosizionare il selettore delle marce su D\n\nTenere premuto il pulsante Start per circa 5 secondi finché non viene visualizzato il messaggio "Rimuovi scheda"\n\nPosizionare la leva del cambio su P</string>
+    <string name="message_PollerStopping">\nAttendi la fine attività…\n</string>
+    <string name="message_GetDtcs">" Invio sequenza di avvio DTC;["</string>
+    <string name="message_NoGetDtcsField">Il campo di richiesta DTC non esiste</string>
+    <string name="message_NoActiveDtcs">\nNessun DTC attivo\n</string>
+    <string name="message_clear">"Cancellazione"</string>
+    <string name="message_NoClearDtcField">" Il campo di ripristino DTC non esiste "</string>
+    <string name="message_ClearSuccessful">La cancellazione sembra avvenuta con successo, interrogare i DTC.</string>
+	
+    <!-- All data -->
+    <string name="title_activity_alldata">Tutti gli indirizzi (1 ECU)</string>
+    <string name="button_AllData">Leggi indirizzi ECU</string>
+    <string name="message_NoEcuDefinition">\nImpossibile trovare definizioni per questa ECU. Vengono visualizzati solo i codici DTC\n</string>
+    <string name="message_SendingInit">\nInvio della sequenza di inizializzazione\n</string>
+    <string name="message_InitFailed">Inizializzazione non riuscita</string>
+    <string name="message_StartTestSession">" Invio inizio sequenza sessione del test"</string>
+    <string name="message_NoTestSessionField">Il campo di sessione test non esiste</string>
+    <string name="message_UnexpectedResult">Richiesta inviata, ma il risultato è inaspettato:[</string>
+    <string name="message_MessageNull">Il messaggio è nullo. L\'auto è in marcia ?</string>
+    <!-- Pulsante non trovato - doppione -->
+    <string name="button_alldata">Tutti gli indirizzi ECU</string>
+
+    <!-- Elm testing -->
+    <string name="title_activity_elm_test">Test Dongle ELM327</string>
+    <string name="button_ElmTesting">Test OBD</string>
+    <string name="message_ExpectedResult">Risultato previsto ricevuto\n==========\n</string>
+    <string name="message_FieldNotExists">"Il campo richiesto non esiste. Si tratta di un errore nella sequenza di test. "</string>
+    <string name="message_Ready">\nPronto</string>
+    <string name="message_ResultEmpty">Risultato vuoto. Il dongle non funziona.\n</string>
+    <string name="message_Problem">Problema:</string>
+    <string name="message_PrepIsoTp">" Elaborazione comando CLUSTER SW"</string>
+    <string name="message_Stress">\nElaborazione Test Affidabilità\n</string>
+    <string name="message_DevicePassed">\nIl tuo dongle ha superato tutti i test, dovrebbe funzionare correttamente.\n</string>
+    <string name="message_NoConnection">\nNessuna connessione. Chiudi questa schermata e assicurati che il dispositivo sia associato e connesso.\n</string>
+    <string name="message_HardResetFailed">Ripristino non riuscito, riavvio Bluetooth</string>
+    <string name="message_ELM13Ready">ELM pronto, version 1.3, dovrebbe funzionare</string>
+    <string name="message_ELM14Ready">ELM pronto, version 1.4, dovrebbe funzionare</string>
+    <string name="message_ELM20Ready">ELM pronto, version 2.x, dovrebbe funzionare</string>
+    <string name="message_ELM8015Ready">ELM pronto, version innocar, dovrebbe funzionare</string>
+    <string name="message_ELMReady">ELM ora è pronto</string>
+    <string name="message_ELMUnknown">ELM pronto, versione sconosciuta, probabilmente non funzionerà, per favore fateci sapere se funziona</string>
+
+    <!-- Field test -->
+    <string name="title_activity_fieldtest">Test Forza Motrice</string>
+    <string name="button_FieldTest">Test Forza Motrice</string>
+
+    <!-- Firmware -->
+    <string name="title_activity_firmware">Dettagli Firmware ECU</string>
+    <string name="button_Firmware">Firmware Centraline</string>
+    <string name="help_Ecus"><![CDATA[Clicca su una centralina per visualizzarne i dettagli. Ulteriori informazioni sulle centraline <a href="http://canze.fisch.lu/computers/">qui</a>.]]></string>
+    <string name="button_WriteCsv">Scrivi tutto su file csv</string>
+
+    <!-- Frames -->
+    <string name="format_NoAsset" formatted="false">Impossibile accedere à %s</string>
+
+    <!-- Heatmap battery modules -->
+    <string name="title_activity_heatmap_bat">Temperatura Pacchi Batt.</string>
+    <string name="button_HeatmapTemperature">T° pacchi - 6 celle</string>
+
+    <!-- Heatmap voltages -->
+    <string name="title_activity_heatmap_cellvoltage">Tensione celle</string>
+    <string name="button_HeatmapVoltage">Tensione celle</string>
+    <string name="label_CellVoltageTop">Massima tensione celle (V)</string>
+    <string name="label_CellVoltageBottom">Minima tensione celle (V)</string>
+    <string name="label_CellVoltageDelta">Differenza di tensione (mV)</string>
+    
+    <!-- LeakCurrents -->
+    <string name="title_activity_leakCurrents">Correnti armoniche</string>
+    <string name="button_LeakCurrents">Correnti di dispersione</string>
+    <string name="label_LeakCurrentDc">Corrente di dispersione CC (mA)</string>
+    <string name="label_LeakCurrentLf">Corrente di dispersione BF, 50 Hz (mA)</string>
+    <string name="label_LeakCurrentHf">Corrente di dispersione HF, 10 kHz (mA)</string>
+    <string name="label_LeakCurrentEhf">Corrente di dispersione THF, armoniche 10 kHz (mA)</string>
+
+    <!-- Prediction -->
+    <string name="title_activity_prediction">Previsione ricarica</string>
+    <string name="button_ChargingPrediction">Previsione ricarica</string>
+    <string name="label_StateAtThisMoment">Stato attuale</string>
+    <string name="label_BatteryTemperature">Temperatura batteria</string>
+    <string name="label_ACPower">Energia disponibile</string>
+    <string name="label_StateOfCharge">Stato di carica</string>
+    <string name="label_ChargingPrediction">Previsione tempi di ricarica</string>
+    <string name="label_Duration">Durata (hh:mm)</string>
+    <string name="label_Soc">SOC</string>
+    <string name="label_Range">Autonomia</string>
+    <string name="label_DcPower">Caric.kW</string>
+
+    <!-- Range -->
+    <string name="title_activity_range">Autonomia</string>
+    <string name="button_Range">Autonomia</string>
+    <string name="label_RangeRemaining">Autonomia data dall\' auto :</string>
+    <string name="label_RangeRemainingCanZE">Autonomia calcolata da CanZE :</string>
+    <string name="label_EstimatedDrivingStyleLoss">Stima della perdita di energia dovuta allo stile di guida :</string>
+    <string name="graph_DistanceEnergy">Autonomia (km), Potenza disponibile (kWh)</string>
+
+    <!-- Research -->
+    <string name="title_activity_research">_Research.csv (max 20)</string>
+    <string name="button_Research">Leggi campi</string>
+    <string name="prompt_NoSd">La scheda SD esterna non è disponibile o è protetta da scrittura o non ha spazio sufficiente per salvare i dati. L\'esportazione dei dati non può essere abilitata!</string>
+    <string name="prompt_Sorry">Spiacente…</string>
+
+    <!-- Speed control -->
+    <string name="title_activity_speedcontrol">Velocità media</string>
+    <string name="button_speedcontrol">Vel. media</string>
+    <string name="unit_ConsumptionKm">kWh/100km</string>
+    <string name="unit_ConsumptionMiAlt">mi/kWh</string>
+    <string name="unit_Nm">Nm</string>
+    <string name="unit_SpeedKm">km/h</string>
+    <string name="unit_SpeedMi">mi/h</string>
+    <string name="message_NoFreeTesting">" Non verificato frame liberi, perchè impostato 'Usa campi ISOTP' "</string>
+    <string name="label_TapToStart">Tocca un punto qualsiasi per avviare o reimpostare</string>
+    <string name="label_averageSpeed">Velocità media</string>
+    <string name="message_gotfirst">Primo valore ottenuto…</string>
+    <string name="message_gotsecond">Secondo valore ottenuto…</string>
+    <string name="message_waitsecond">Attesa secondo valore…</string>
+	
+    <!-- Tires -->
+    <string name="title_activity_tires">Info pneumatici</string>
+    <string name="button_Tires">Pneumatici</string>
+    <string name="help_PressuresMbar">Tutte le pressioni sono espresse in millibar. Vengono rilevate solo durante la guida.</string>
+    <string name="label_TireSpdPresMisadaption">Stato velocità-pressioni</string>
+    <string name="label_TireFL">Anteriore sinistro</string>
+    <string name="label_TireFR">Anteriore destro</string>
+    <string name="label_TireRL">Posteriore sinistro</string>
+    <string name="label_TireRR">Posteriore destro</string>
+    <string name="label_TireIDFL">ID Anteriore sinistro</string>
+    <string name="label_TireIDFR">ID Anteriore destro</string>
+    <string name="label_TireIDRL">ID Posteriore sinistro</string>
+    <string name="label_TireIDRR">ID Posteriore destro</string>
+    <string name="button_Tires_write">Scrivi</string>
+    <string name="button_Tires_read">Leggi</string>
+    <string name="button_saveA">SALVA A</string>
+    <string name="button_saveB">SALVA B</string>
+    <string name="button_loadA">CARICA A</string>
+    <string name="button_loadB">CARICA B</string>
+    <string name="button_swapAB">INVERTI Ant/Post</string>
+    <string-array name="list_TireStatus">
+        <item>Buono</item>
+        <item>Fallito</item>
+        <item>Sgonfio</item>
+        <item>-</item>
+        <item>Bucato</item>
+        <item>Sgonfio</item>
+        <item>Pressione sotto min</item>
+        <item>-</item>
+    </string-array>
+
+    <!-- Widgets only -->
+    <string name="title_activity_widget">Attività del widget</string>
+    <string name="hello_blank_fragment">Ciao! frammento vuoto</string>
+
+    <!-- Settings -->
+    <string name="title_activity_settings">Parametri</string>
+    <string name="label_Settings_Device">Periferica</string>
+    <string name="label_RemoteDevice">Dispositivo remoto</string>
+    <string name="label_DeviceAddress">Indirizzo del dispositivo</string>
+    <string name="label_DeviceType">Tipo di dispositivo</string>	
+    <string name="label_CanSeeSettings">Parametri Dongle CanSee</string>
+	
+    <string name="label_AltFields">Usa richieste ISO-TP (UDS)</string>
+
+    <string name="label_BluetoothBackgroundMode">Modalità Bluetooth persistente</string>
+    <string name="prompt_Attention">ATTENZIONE !</string>
+    <string name="prompt_WarningDriving">Guidare senza prestare la massima attenzione alla strada è estremamente rischioso e può mettere a repentaglio la propria vita e quella di chi ci circonda. Si sconsiglia vivamente di disattivare questa impostazione !\n\n Vuoi davvero disattivare il blocco funzioni durante la guida ?</string>
+    <string name="prompt_BluetoothOn">Lasciare il Bluetooth connesso mentre l\'app è in sottofondo può interferire con altre app che lo utilizzano. Inoltre, se dimentichi di arrestare CanZE o di disattivare questa opzione, potresti scaricare la batteria.<br /><br /><b>Se utilizzi questa funzione, la connessione rimarrà attiva anche se accendi e spegni il tuo dispositivo Android.</b><br /><br />Vuoi continuare ad abilitare il Bluetooth in background?</string>
+    <string name="prompt_NoThanks">No, grazie</string>
+    <string name="prompt_YesIKnow">Si, lo so.</string>
+
+    <string name="label_Car">Veicolo</string>
+    <string name="label_CarModel">Modello</string>
+    <string name="label_DistanceUnit">Unità di distanza</string>
+    <string name="label_Miles">Miglia</string>
+    <string name="label_Kilometers">Chilometri</string>
+
+    <string name="label_Security">Sicurezza</string>
+    <string name="label_SafeDrivingMode">Blocco durante la guida</string>	
+    <string name="prompt_NoSecureWay">Meglio di No!</string>
+
+    <string name="label_Display">Schermo</string>
+    <string name="label_Theme">Tema</string>
+    <string name="label_ThemeFollowSystem">Uguale al sistema</string>
+    <string name="label_ThemeDark">Scuro</string>
+    <string name="label_ThemeLight">Chiaro</string>
+
+    <string name="label_LogLevel">Livello di Avvisi</string>
+    <string name="label_LogLevelSummary">Determina la quantità di Avvisi visualizzati</string>
+    <string name="label_Options">Opzioni</string>
+    <string name="label_ToastLevelNone">Nessuno</string>
+    <string name="label_ToastLevelElm">Periferica</string>
+    <string name="label_ToastLevelElmCar">Tutto</string>
+
+    <string name="label_StartupActivity">Pagina iniziale</string>
+
+    <string name="label_Logging">Rapporto</string>
+    <string name="label_LoggingSettings">Scelta Campi da monitorare</string>
+	
+    <string name="label_Debug">Dati</string>
+    <string name="label_LogToSdcard1">Rapporto su SD</string>
+    <string name="label_SaveLog">Salva i Dati Tecnici in memoria</string>
+
+    <string name="label_Fields">Valori</string>
+    <string name="help_Fields">Salva Valori dei Campi monitorati</string>
+
+    <string name="label_Actions">Azioni</string>
+    <string name="label_ClearCachedData">Cancella i dati memorizzati nella cache</string>
+
+    <string name="message_DumpDone">Fatto. File di registro creato.</string>
+    <string name="format_DumpWriting" formatted="false">Attendere, scrittura %s</string>
+
+    <string name="title_activity_logging">Campi da interrogare</string>
+
+    <string name="toast_CacheCleared">La cache è stata cancellata…</string>
+    <string name="toast_NoBluetooth">Questo dispositivo non ha un adattatore Bluetooth.\n\nSpiacente…</string>
+
+    <!-- SettingsCustom -->
+    <string name="label_ConfigureCustomFragment">Configurazione del menu personalizzato</string>
+    <string name="title_activity_settingscustom">Scelta menu personalizzato</string>
+    <string name="title_choicecustom">Pulsanti disponibili</string>
+    <string name="title_selectedcustom">Pulsanti selezionati</string>
+    <string name="button_add">Aggiungi</string>
+    <string name="button_remove">Rimuovi</string>
+    <string name="button_up">Su</string>
+    <string name="button_down">Giu</string>
+    <string name="button_delete">Cancella</string>	
+    <string name="title_field">Scelta campi</string>
+    <string name="title_interval">Intervallo</string>
+    <string name="title_sel_field">Campi selezionati</string>
+    <string name="label_Info">Informazioni</string>
+    <string name="version">Versione :</string>
+    <string name="build">Build :</string>
+    <string name="lblAbout">Info: CanZe Model Year 2024 (Spring Phase2) - rielaborato da Michele Martino sulla base dell\'app CanZE http://canze.fisch.lu creata da Bob Fisch e Jeroen Meijer per auto elettriche Renault ZOE</string>
+
+    <!-- not used -->
+    <string name="label_SdCardLogging">Salva su SD card</string>    
+	<string name="label_Darkmode">Modalità scura</string>
+    <!-- <string name="toast_WaitingSettings">Arresto del Bluetooth. Caricamento delle impostazioni. Attendi...</string> -->
+    <!-- <string name="toast_PleaseUseTop">Per uscire dalle impostazioni, utilizzare i pulsanti qui sopra...</string> -->
+    <!-- <string name="message_PrepFree">Elaborazione del frame FRENO DI STAZIONAMENTO</string> -->
+    <string name="title_activity_ZE50Test">ZE50 test</string>
+
+</resources>

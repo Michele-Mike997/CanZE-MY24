@@ -1,0 +1,108 @@
+,18daf1df,0,0,1,0,0,,1001,5001,ff,StartDiagnosticSession.Default,
+,18daf1df,0,0,1,0,0,,1003,5003,ff,StartDiagnosticSession.Extended,
+,18daf1df,24,31,1,0,0,,221002,621002,ff,Vbx_swlk_dgn_avl_20ms,0:Immobilizer diagnosis is unavailable;1:Immobilizer diagnosis is available
+,18daf1df,24,31,1,0,0,,221003,621003,ff,Vbx_swlk_prot_ecu_dgn_20ms,0:Works normally;1:ECM is staying protected because of itself
+,18daf1df,24,31,1,0,0,,221004,621004,ff,Vbx_swlk_prot_bcm_secu_mod_dgn_20ms,0:Works normally;1:ECM is staying protected because of a learning failure
+,18daf1df,24,31,1,0,0,,221005,621005,ff,Vbx_swlk_prot_bcm_no_resp_dgn_20ms,0:Works normally;1:ECM is staying protected because of BCM
+,18daf1df,24,31,1,0,0,,221006,621006,ff,Vbx_swlk_prot_frm_can_dgn_20ms,0:Works normally;1:ECM is staying protected because of BCM CAN network
+,18daf1df,24,31,1,0,0,,221007,621007,ff,Vnx_swlk_data_1_dgn_20ms,0:No false authentications counter;1:False authentications counter =1;2:False authentications counter =2;3:False authentications counter =3;4:False authentications counter =4;5:False authentications counter =5
+,18daf1df,24,31,1,0,0,,221008,621008,ff,Vnx_swlk_data_2_dgn_20ms,0:Immobiliser automaton phase:Nsx_swlk_ini - initialization;1:Immobiliser automaton phase:Nsx_swlk_key_req - serect key request;2:Nsx_swlk_id - Challenge/Response;3:Nsx_swlk_wait;4:Nsx_swlk_prot;5:Nsx_swlk_sf
+,18daf1df,24,31,1,0,0,,221009,621009,ff,Vnx_swlk_data_3_dgn_20ms,1:Information indicating engine running authorization dependent on the anti-theft strategy;2:Information indicating the RES exchange status;4:Information indicating that the ECM is in serial production;8:Information indicating a need of security tool;16:Information indicating the secret key memory area (lsb);32:Information indicating the secret key memory area (msb);64:Information indicating the protected state of the ECM;128:Information indicating if the secret key area is operational
+,18daf1df,24,47,1,0,0,,222181,622181,ff,Vehicle_Identification_Number,
+,18daf1df,24,31,1,0,0,,223001,623001,ff,VerlogStatus,0:Vehicle Unlocked;1:Vehicle Locked
+,18daf1df,24,39,1,0,0,°,223002,623002,ff,MtrInitAngle_u16,
+,18daf1df,24,31,1,0,0,,223004,623004,ff,Power relay state by wire,85:Closed status;170:Opened status
+,18daf1df,24,31,1,0,0,,223006,623006,ff,Interlock OBC,1:Opened status;2:Closed status
+,18daf1df,24,31,1,0,0,,223007,623007,ff,InterlockBatt,1:Opened status;2:Closed status
+,18daf1df,24,55,1,0,0,km,223008,623008,1ff,DistanceTotalizer,
+,18daf1df,24,39,0.01,0,2,V,22300A,62300A,ff,Batt_voltage_mes,
+,18daf1df,24,31,1,0,0,,22300B,62300B,ff,APCStatus,1:APC  OFF on CAN;2:APC  ON on CAN
+,18daf1df,24,31,1,0,0,,22300C,62300C,ff,Volt_APCPEB_veh_status,1:APC wire OFF;2:APC wire ON
+,18daf1df,24,39,0.01,0,2,V,22300D,62300D,ff,OnboardPowerSupply,
+,18daf1df,24,39,0.5,0,1,V,22300E,62300E,1ff,Udc_Filt,
+,18daf1df,24,31,1,0,0,,22301C,62301C,ff,InverterActivation,1:Inverter Off;2:Inverter On
+,18daf1df,24,39,0.5,1000,1,A,22301D,62301D,1ff,PowerTrainCurrent,
+,18daf1df,24,39,0.5,1600,1,A,22301E,62301E,1ff,la Current,
+,18daf1df,24,39,0.5,1600,1,A,22301F,62301F,1ff,lb Current,
+,18daf1df,24,39,0.5,1600,1,A,223021,623021,1ff,lc Current,
+,18daf1df,24,39,0.1,2000,1,N·m,223024,623024,1ff,TorqueRequest,
+,18daf1df,24,39,0.1,2000,1,N·m,223025,623025,1ff,PEBTorque,
+,18daf1df,24,39,1,0,0,N·m,223026,623026,1ff,ElecMachineMaxMotorTorque_withDamping,
+,18daf1df,24,39,1,200,0,N·m,223027,623027,1ff,ElecMachineMaxGenTorque_withDamping,
+,18daf1df,24,39,1,15000,0,rpm,223028,623028,1ff,ElecMachineSpeed,
+,18daf1df,24,31,1,0,0,%,223029,623029,ff,InverterTemp,
+,18daf1df,24,31,1,0,0,%,22302A,62302A,ff,ElecMachineTemp,
+,18daf1df,24,39,0.5,100,1,°C,22302B,62302B,1ff,InverterTempOrder,
+,18daf1df,24,39,0.5,100,1,°C,22302C,62302C,1ff,Stator temperature,
+,18daf1df,24,31,1,0,0,,22302D,62302D,ff,B_PebDischarge_sch_req,1:Discharge not requested;2:Discharge requested
+,18daf1df,24,31,1,0,0,,22302E,62302E,ff,PEBActiveDischarge,0:active discharge not in process;1:active discharge in process
+,18daf1df,24,31,1,0,0,,22302F,62302F,ff,ElecMAchineWorkingMode,1:Motor Mode;2:Generator Mode
+,18daf1df,24,31,1,0,0,,223030,623030,ff,ElecMachineDefault,0:No Fault Type;1:Fault Type 1;2:Fault Type 2;3:Safety Reserved;4:Fault Type 3;5:Fault Type 4;6:Fault Type 5;7:Fault Type 6
+,18daf1df,24,39,0.005494505494505495,0,2,°,223034,623034,ff,Rotor_PositionSensor Supply,
+,18daf1df,24,31,1,0,0,,223041,623041,1ff,Interlock PTC_AC,1:Opened status;2:Closed status
+,18daf1df,24,31,1,0,0,,223042,623042,ff,Interlock Cover,1:Opened status;2:Closed status
+,18daf1df,24,31,1,0,0,,223043,623043,ff,Read_Position_Refreshed_flag,0:Position not succeed refresh;1:Position succeed refresh
+,18daf1df,24,31,1,0,0,,223044,623044,ff,result_Refreshed_flag,0:E2P_OK;1:E2P_WRITE_FAULT;2:E2P_READ_FAULT;3:E2P_WRITE_STATE_FAULT;4:E2P_READ_STATE_FAULT;5:E2P_STATE_FAULT;6:E2P_TEST_FAULT;7:E2P_IDLE;8:E2P_BUSY;9:E2P_PROTECT;10:E2P_UNPROTECT;11:E2P_OK_TO_END
+,18daf1df,24,31,1,0,0,,223045,623045,ff,Read_Position_CRC,
+,18daf1df,24,31,1,0,0,,223046,623046,ff,result_Position_CRC,0:E2P_OK;1:E2P_WRITE_FAULT;2:E2P_READ_FAULT;3:E2P_WRITE_STATE_FAULT;4:E2P_READ_STATE_FAULT;5:E2P_STATE_FAULT;6:E2P_TEST_FAULT;7:E2P_IDLE;8:E2P_BUSY;9:E2P_PROTECT;10:E2P_UNPROTECT;11:E2P_OK_TO_END
+,18daf1df,24,39,1,0,0,,223047,623047,ff,Read_Position,
+,18daf1df,24,31,1,0,0,,223048,623048,ff,result_Position_Read,0:E2P_OK;1:E2P_WRITE_FAULT;2:E2P_READ_FAULT;3:E2P_WRITE_STATE_FAULT;4:E2P_READ_STATE_FAULT;5:E2P_STATE_FAULT;6:E2P_TEST_FAULT;7:E2P_IDLE;8:E2P_BUSY;9:E2P_PROTECT;10:E2P_UNPROTECT;11:E2P_OK_TO_END
+,18daf1df,24,31,1,0,0,,223049,623049,ff,Error_code,1:rdc_error_L;2:rdc_error_H;3:power_bus_ov;4:power_bus_lv;5:hardware_phase_oc;6:power_bat_ov;7:power_bat_lv;8:power_5V_lv;9:power_5V_ov;10:power_15V_lv;11:power_15V_ov;17:a_current_sensor_error_L;18:a_current_sensor_error_H;19:c_current_sensor_error_L;20:c_current_sensor_error_H;21:motor_overheat;22:IGBT_overheat;23:c_overcurrent;24:a_overcurrent;25:IGBT_T_sensor_error_H;26:IGBT_T_sensor_error_L;27:MT_sensor_error_H;28:MT_sensor_error_L;29:inv_fo_c;30:inv_fo_b;31:inv_fo_a;32:Torque_error;35:system_disable;36:PWM_Block;37:motor_overspeed;38:Torque_error_zero;39:Torque_error_BMS;40:hardware_bus_ov
+,18daf1df,24,31,1,0,0,,22304A,62304A,ff,Warning_code,4:power_limit_IGBT_overheat;5:power_limit_motor_overheat;6:power_limit_inv_overheat;7:power_limit_inv_overspeed;8:block;9:power_limit_c_overcurrent;10:power_limit_a_overcurrent;11:power_limit_bus_lv;12:power_limit_bus_ov;13:Interlock4_off(cover);14:Interlock3_off(PTC/AC);15:Interlock2_off(Battery);16:Interlock1_off(OBC/DCDC);17:hardware_bus_ov;18:discharge_fail;19:can_busoff;20:rdc_cos_out_range_H;21:rdc_sin_out_range_H;22:rdc_cos_out_range_L;23:rdc_sin_out_range_L;24:overspeed_neg;25:overspeed_pos;26:main_relay_error;27:InitPos_crc_error;29:TorqueReq_invalid;31:BMS_CAN_timeout;32:EVC_CAN_timeout;33:Crc_err_RN117;34:Clk_err_RN117;35:Crc_err_RN105;36:Clk_err_RN105;37:Crc_err_RN102;38:Clk_err_RN102;39:Crc_err_RN112;40:Clk_err_RN112;41:Crc_err_RN118;42:Clk_err_RN118;43:Crc_err_RN108;44:Clk_err_RN108;45:Torque_error_BMS;46:message_crc_err;47:message_clk_err;48:Hardware_phase_overcurrent
+,18daf1df,24,25,1,0,0,,22304B,62304B,ff,Mil_lamp,0:MIL lamp off request;1:MIL Lamp on request;2:MIL lamp flash request;3:MIL lamp auto-test
+,18daf1df,24,39,0.1,10000,1,,22304C,62304C,1ff,idr_tc,
+,18daf1df,24,39,0.1,10000,1,,22304D,62304D,1ff,id_LF_out,
+,18daf1df,24,39,0.1,10000,1,,22304E,62304E,1ff,iqr_tc,
+,18daf1df,24,39,0.1,10000,1,,22304F,62304F,1ff,iq_LF_out,
+,18daf1df,24,31,1,0,0,,223050,623050,ff,Rdc_Amp_feedback,
+,18daf1df,24,39,0.1,2000,1,N·m,223051,623051,1ff,torque_r,
+,18daf1df,24,39,0.1,10000,1,,223052,623052,1ff,damping_control_verr,
+,18daf1df,24,39,0.1,10000,1,,223053,623053,1ff,damping_control_tcomp,
+,18daf1df,24,31,1,0,0,,223054,623054,ff,pwm_freq,1:3PO;2:3PS;3:ON;4:OFF
+,18daf1df,24,39,0.1,10000,1,,223055,623055,1ff,ud_LF_out,
+,18daf1df,24,39,0.1,10000,1,,223056,623056,1ff,uq_LF_out,
+,18daf1df,24,31,1,0,0,,223057,623057,ff,Debug frame status,0:Not activate;1:Activate
+,18daf1df,24,39,1,0,0,,223064,623064,ff,la Current Offset,
+,18daf1df,24,47,1,0,0,,223065,623065,ff,lb Current Offset,
+,18daf1df,24,39,1,0,0,,223066,623066,ff,lc Current Offset,
+,18daf1df,24,39,1,0,0,,223067,623067,ff,la Current Offset D,
+,18daf1df,24,39,1,0,0,,223068,623068,ff,lb Current Offset D,
+,18daf1df,24,39,1,0,0,,223069,623069,ff,lc Current Offset D,
+,18daf1df,24,39,0.5,1600,1,,22306A,62306A,1ff,la Current D,
+,18daf1df,24,39,0.5,1600,1,,22306B,62306B,1ff,lb Current D,
+,18daf1df,24,39,0.5,1600,1,,22306C,62306C,1ff,lc Current D,
+,18daf1df,24,31,1,0,0,,22306E,62306E,ff,Invtr_Run,
+,18daf1df,24,31,1,0,0,,22306F,62306F,ff,RunSM_CtrlMode,
+,18daf1df,24,39,0.1,0,1,,223070,623070,1ff,Vlot_A15,
+,18daf1df,24,39,0.1,0,1,,223071,623071,1ff,Vlot_Vcc,
+,18daf1df,24,39,0.1,0,1,,223072,623072,1ff,Vlot_V2p5,
+,18daf1df,24,39,0.1,0,1,,223073,623073,1ff,Vlot_V1p3,
+,18daf1df,24,39,0.1,0,1,,223074,623074,1ff,Vlot_Vbat,
+,18daf1df,24,39,0.5,100,1,,223075,623075,1ff,Udc1_D,
+,18daf1df,24,39,0.5,400,1,,223076,623076,1ff,TrqEst_D,
+,18daf1df,24,39,0.01,0,2,,223077,623077,1ff,Rdc_Amp1,
+,18daf1df,24,39,0.01,0,2,,223078,623078,1ff,Rdc_Amp_2,
+,18daf1df,24,39,0.1,0,1,,223079,623079,1ff,ExcSig_Period,
+,18daf1df,24,39,0.1,0,1,,22307A,62307A,1ff,ExcSig_Duty,
+,18daf1df,24,31,1,0,0,,22307B,62307B,ff,BUSVerlogStatus,
+,18daf1df,24,31,1,0,0,,22307C,62307C,ff,KL15_Sta,
+,18daf1df,24,151,1,0,0,,22F010,62F010,2ff,Fingerprint,
+,18daf1df,24,103,1,0,0,,22F011,62F011,2ff,IndexSrvData,
+,18daf1df,24,103,1,0,0,,22F012,62F012,2ff,Operational Reference,
+,18daf1df,24,55,0.01,0,2,km,22F0D0,62F0D0,1ff,Mileageoftheoccurrencecounter,
+,18daf1df,24,31,1,0,0,,22F0D1,62F0D1,ff,DTCoccurrenceCounter,
+,18daf1df,24,47,1,0,0,,22F0D3,62F0D3,4ff,Date first and last occurrence,
+,18daf1df,24,279,1,0,0,,22F180,62F180,2ff,BootVersion,
+,18daf1df,24,103,1,0,0,,22F182,62F182,4ff,CalibrationNumber,
+,18daf1df,24,103,1,0,0,,22F187,62F187,2ff,vehicleManufacturerSparePartNumber,
+,18daf1df,24,103,1,0,0,,22F188,62F188,2ff,vehicleManufacturerECUSoftwareNumber,
+,18daf1df,24,103,1,0,0,,22F18A,62F18A,2ff,systemSupplierIdentifier,
+,18daf1df,24,183,1,0,0,,22F18C,62F18C,2ff,ECUSerialNumber,
+,18daf1df,24,55,1,0,0,,22F18E,62F18E,ff,VehicleManufacturerKitAssemblyPartNumber,
+,18daf1df,24,159,1,0,0,,22F190,62F190,2ff,VIN,
+,18daf1df,24,103,1,0,0,,22F191,62F191,2ff,vehicleManufacturerECUHardwareNumber,
+,18daf1df,24,55,1,0,0,,22F194,62F194,2ff,systemSupplierECUSoftwareNumber,
+,18daf1df,24,55,1,0,0,,22F195,62F195,2ff,systemSupplierECUSoftwareVersionNumber,
+,18daf1df,24,31,1,0,0,,22F1A0,62F1A0,ff,diagnosticVersion,
+,18daf1df,24,103,1,0,0,,22F1A1,62F1A1,2ff,vehicleManufacturerSparePartNumber_N,
+,18daf1df,24,103,1,0,0,,22F1A2,62F1A2,2ff,ConfigurationDataReferenceAfterConfigurationProcess,
